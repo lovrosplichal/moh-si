@@ -5,7 +5,7 @@ import { CertBadges } from "./ui";
 import { localizedPath } from "../i18n";
 
 type FooterDict = {
-  nav: { services: string; industries: string; quality: string; about: string; contact: string };
+  nav: { services: string; machines: string; industries: string; quality: string; about: string; contact: string };
   footer: {
     tagline: string;
     navigationTitle: string;
@@ -55,7 +55,7 @@ export function Footer({ lang, dict }: { lang: string; dict: FooterDict }) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={dict.footer.linkedinAria}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-border bg-background text-muted transition-colors hover:text-brand"
+              className="inline-flex h-9 w-9 items-center justify-center border border-border bg-background text-muted transition-colors hover:text-brand"
             >
               <LinkedInIcon className="h-4 w-4" />
             </a>
@@ -66,6 +66,7 @@ export function Footer({ lang, dict }: { lang: string; dict: FooterDict }) {
           <h3 className="text-sm font-semibold tracking-wide uppercase">{dict.footer.navigationTitle}</h3>
           <ul className="mt-4 space-y-2 text-sm text-muted">
             <li><Link href={localizedPath(lang, "services")} className="hover:text-foreground">{dict.nav.services}</Link></li>
+            <li><Link href={localizedPath(lang, "machines")} className="hover:text-foreground">{dict.nav.machines}</Link></li>
             <li><Link href={localizedPath(lang, "industries")} className="hover:text-foreground">{dict.nav.industries}</Link></li>
             <li><Link href={localizedPath(lang, "quality")} className="hover:text-foreground">{dict.nav.quality}</Link></li>
             <li><Link href={localizedPath(lang, "about")} className="hover:text-foreground">{dict.nav.about}</Link></li>

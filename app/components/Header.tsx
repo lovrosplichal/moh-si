@@ -10,7 +10,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 import { localizedPath, pathInfo, type RouteKey } from "../i18n";
 
 type HeaderDict = {
-  nav: { home: string; services: string; industries: string; quality: string; about: string; contact: string };
+  nav: { home: string; services: string; machines: string; industries: string; quality: string; about: string; contact: string };
   cta: { inquiry: string; sendRfq: string; menuOpen: string; ariaHome: string };
   topbar: { address: string; hours: string };
   languages: { switcherLabel: string; sl: string; en: string; de: string; it: string };
@@ -25,6 +25,7 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
   const NAV: { key: RouteKey; label: string }[] = [
     { key: "home", label: dict.nav.home },
     { key: "services", label: dict.nav.services },
+    { key: "machines", label: dict.nav.machines },
     { key: "industries", label: dict.nav.industries },
     { key: "quality", label: dict.nav.quality },
     { key: "about", label: dict.nav.about },
@@ -95,7 +96,7 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
         <div className="flex items-center gap-2">
           <Link
             href={localizedPath(lang, "contact")}
-            className="hidden rounded-md bg-brand px-4 py-2 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-brand-hover md:inline-flex"
+            className="hidden bg-brand px-4 py-2 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-brand-hover md:inline-flex"
           >
             {dict.cta.inquiry}
           </Link>
@@ -104,7 +105,7 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
             type="button"
             aria-label={dict.cta.menuOpen}
             onClick={() => setOpen((v) => !v)}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-border md:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center border border-border md:hidden"
           >
             {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -119,7 +120,7 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
                 key={item.key}
                 href={localizedPath(lang, item.key)}
                 onClick={() => setOpen(false)}
-                className="rounded-md px-3 py-2 text-sm text-muted hover:bg-foreground/5 hover:text-foreground"
+                className="px-3 py-2 text-sm text-muted hover:bg-foreground/5 hover:text-foreground"
               >
                 {item.label}
               </Link>
@@ -130,7 +131,7 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
             <Link
               href={localizedPath(lang, "contact")}
               onClick={() => setOpen(false)}
-              className="mt-2 rounded-md bg-foreground px-3 py-2 text-center text-sm font-medium text-background"
+              className="mt-2 bg-foreground px-3 py-2 text-center text-sm font-medium text-background"
             >
               {dict.cta.sendRfq}
             </Link>

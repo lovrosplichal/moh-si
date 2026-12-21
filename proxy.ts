@@ -10,9 +10,6 @@ import {
 } from "./app/i18n";
 
 const LEGACY: Record<string, { key: RouteKey; hash?: string }> = {
-  "strojni-park": { key: "home", hash: "strojni-park" },
-  "machine-fleet": { key: "home", hash: "strojni-park" },
-  maschinenpark: { key: "home", hash: "strojni-park" },
   "kontrola-kakovosti": { key: "quality" },
   "quality-control": { key: "quality" },
   qualitatskontrolle: { key: "quality" },

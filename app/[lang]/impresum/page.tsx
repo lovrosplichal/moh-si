@@ -50,13 +50,13 @@ export default async function ImpresumPage({
         <Container className="py-16 sm:py-20">
           <div className="mx-auto max-w-3xl">
             <h2 className="text-xl font-semibold tracking-tight">{t.companyTitle}</h2>
-            <dl className="mt-6 divide-y divide-border rounded-xl border border-border bg-surface">
+            <dl className="mt-6 divide-y divide-border border border-border bg-surface">
               {t.items.map((item) => (
                 <div
                   key={item.label}
                   className="grid gap-2 px-5 py-4 sm:grid-cols-[1fr_2fr] sm:items-center sm:gap-6"
                 >
-                  <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">
+                  <dt className="text-sm font-semibold text-muted">
                     {item.label}
                   </dt>
                   <dd className="text-base font-medium">{item.value}</dd>

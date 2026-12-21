@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import { Sora } from "next/font/google";
 import "../globals.css";
 import { ThemeProvider } from "../components/ThemeProvider";
 import { Header } from "../components/Header";
@@ -8,16 +8,10 @@ import { Footer } from "../components/Footer";
 import { DEFAULT_LOCALE, LOCALES, getDictionary, hasLocale } from "./dictionaries";
 import { localizedPath } from "../i18n";
 
-const ibmPlexMono = IBM_Plex_Mono({
-  variable: "--font-ibm-plex-mono",
-  weight: ["400", "500", "600"],
-  subsets: ["latin", "latin-ext"],
-  display: "swap",
-});
-
-const ibmPlexSans = IBM_Plex_Sans({
-  variable: "--font-ibm-plex-sans",
-  weight: ["400", "500", "600", "700"],
+// Sora — the typeface of the previous moh.si, kept for recognisability.
+const sora = Sora({
+  variable: "--font-sora",
+  weight: ["300", "400", "500", "600", "700"],
   subsets: ["latin", "latin-ext"],
   display: "swap",
 });
@@ -33,25 +27,25 @@ const META_BY_LOCALE: Record<
   sl: {
     title: "MOH — serijsko CNC struženje, Škofja Loka",
     description:
-      "Serijsko CNC struženje od 500 do 150.000 kosov na leto. Ø82 mm s palice, Ø220 mm v vpenjalni glavi, 10 CNC strojev, ISO 9001 in 14001. Ponudba v 48 urah.",
+      "Serijsko CNC struženje od 500 do 300.000 kosov na leto. Ø82 mm s palice, Ø220 mm v vpenjalni glavi, 10 CNC strojev, ISO 9001 in 14001. Ponudba v 48 urah.",
     ogLocale: "sl_SI",
   },
   en: {
     title: "MOH — CNC series turning from Slovenia",
     description:
-      "CNC series turning from 500 to 150,000 parts a year. Ø82 mm bar-fed, Ø220 mm chuck work, 10 CNC machines, ISO 9001 and 14001. Quote within 48 hours.",
+      "CNC series turning from 500 to 300,000 parts a year. Ø82 mm bar-fed, Ø220 mm chuck work, 10 CNC machines, ISO 9001 and 14001. Quote within 48 hours.",
     ogLocale: "en_US",
   },
   de: {
     title: "MOH — CNC-Seriendrehteile aus Slowenien",
     description:
-      "CNC-Seriendrehen von 500 bis 150.000 Teilen pro Jahr. Ø82 mm von der Stange, Ø220 mm im Futter, 10 CNC-Maschinen, ISO 9001 und 14001. Angebot in 48 Stunden.",
+      "CNC-Seriendrehen von 500 bis 300.000 Teilen pro Jahr. Ø82 mm von der Stange, Ø220 mm im Futter, 10 CNC-Maschinen, ISO 9001 und 14001. Angebot in 48 Stunden.",
     ogLocale: "de_DE",
   },
   it: {
     title: "MOH — Tornitura CNC in serie, Slovenia",
     description:
-      "Tornitura CNC in serie da 500 a 150.000 pezzi all'anno. Ø82 mm da barra, Ø220 mm in autocentrante, 10 macchine CNC, ISO 9001 e 14001. Offerta entro 48 ore.",
+      "Tornitura CNC in serie da 500 a 300.000 pezzi all'anno. Ø82 mm da barra, Ø220 mm in autocentrante, 10 macchine CNC, ISO 9001 e 14001. Offerta entro 48 ore.",
     ogLocale: "it_IT",
   },
 };
@@ -109,14 +103,14 @@ const jsonLd = {
   legalName: "MOH, obdelava kovinskih izdelkov, d.o.o.",
   alternateName: "MOH CNC",
   description:
-    "CNC series turning from 500 to 150,000 parts a year: Ø82 mm bar-fed, Ø220 mm chuck work, 10 CNC machines, ISO 9001 and ISO 14001.",
+    "CNC series turning from 500 to 300,000 parts a year: Ø82 mm bar-fed, Ø220 mm chuck work, 10 CNC machines, ISO 9001 and ISO 14001.",
   url: "https://www.moh.si",
   logo: "https://www.moh.si/img/moh-logo.png",
   image: "https://www.moh.si/opengraph-image",
   telephone: "+386 41 639 099",
   email: "info@moh.si",
   vatID: "SI21221685",
-  slogan: "Serijsko CNC struženje · od 500 do 150.000 kosov na leto",
+  slogan: "Serijsko CNC struženje · od 500 do 300.000 kosov na leto",
   foundingDate: "2016-02-04",
   numberOfEmployees: { "@type": "QuantitativeValue", value: 14 },
   foundingLocation: {
@@ -197,7 +191,7 @@ export default async function RootLayout({
     <html
       lang={lang}
       suppressHydrationWarning
-      className={`${ibmPlexSans.variable} ${ibmPlexMono.variable} h-full`}
+      className={`${sora.variable} h-full`}
     >
       <body className="flex min-h-full flex-col antialiased">
         <script

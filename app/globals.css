@@ -4,14 +4,14 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #0f172a;
-  --muted: #64748b;
+  --foreground: #212529;
+  --muted: #5c636a;
   --border: #e5e7eb;
-  --surface: #f7f8fa;
+  --surface: #f2f2f2;
   /* MOH brand teal (iz logotipa) */
-  --brand: #1aa8b2;
-  --brand-hover: #158a93;
-  --brand-soft: #e6f7f8;
+  --brand: #12b0be;
+  --brand-hover: #0e95a1;
+  --brand-soft: #e4f6f8;
 }
 
 .dark {
@@ -34,8 +34,8 @@
   --color-brand: var(--brand);
   --color-brand-hover: var(--brand-hover);
   --color-brand-soft: var(--brand-soft);
-  --font-sans: var(--font-ibm-plex-sans);
-  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+  --font-sans: var(--font-sora);
+  --font-mono: var(--font-sora);
 }
 
 html {
@@ -89,25 +89,11 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-ibm-plex-sans), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sora), system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
-  letter-spacing: -0.005em;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
 }
 
-/* Subtle grid pattern for backgrounds */
-.bg-grid {
-  background-image:
-    linear-gradient(to right, rgb(15 23 42 / 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(15 23 42 / 0.05) 1px, transparent 1px);
-  background-size: 48px 48px;
-}
-
-.dark .bg-grid {
-  background-image:
-    linear-gradient(to right, rgb(148 163 184 / 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(148 163 184 / 0.08) 1px, transparent 1px);
-}

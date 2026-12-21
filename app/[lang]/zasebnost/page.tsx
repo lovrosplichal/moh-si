@@ -49,7 +49,7 @@ export default async function ZasebnostPage({
       <section>
         <Container className="py-16 sm:py-20">
           <div className="mx-auto max-w-3xl">
-            <p className="text-xs font-medium uppercase tracking-widest text-muted">
+            <p className="text-sm font-medium text-muted">
               {t.updatedLabel}: <span className="text-foreground">{t.updatedDate}</span>
             </p>
             <div className="mt-10 space-y-10">

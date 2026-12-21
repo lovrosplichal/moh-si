@@ -2,6 +2,7 @@
   "nav": {
     "home": "Startseite",
     "services": "Leistungen",
+    "machines": "Maschinenpark",
     "industries": "Branchen",
     "quality": "Qualität",
     "about": "Über uns",
@@ -25,7 +26,7 @@
     "buttonPrimary": "RFQ senden"
   },
   "footer": {
-    "tagline": "Präzisions-CNC-Drehen und Serienfertigung komplexer Bauteile. Tier-2-Zulieferer für Tier-1-Partner in der Automobilindustrie.",
+    "tagline": "CNC-Seriendrehen in Škofja Loka, Slowenien — 500 bis 300.000 Teile pro Jahr, für Kunden in der ganzen EU.",
     "navigationTitle": "Navigation",
     "contactTitle": "Kontakt",
     "address": "Kidričeva cesta 101\n4220 Škofja Loka, Slowenien",
@@ -233,8 +234,8 @@
     },
     "hero": {
       "eyebrow": "Branchen",
-      "title": "Wo jeder Mikrometer zählt",
-      "intro": "Wir bedienen die Automobilindustrie (als Tier-2-Partner), Möbelbeschläge, Motorsport und Hydraulik-Baugruppen — Bereiche, in denen Fehler nicht erlaubt sind."
+      "title": "Branchen",
+      "intro": "Die meisten unserer Teile gehen in die Automobilindustrie. Außerdem fertigen wir für Motorsport, Hydraulik sowie Beschläge und Architektur."
     },
     "featured": {
       "eyebrow": "Unser Hauptsegment",
@@ -639,7 +640,7 @@
       "hoursValue": "Mo–Fr, 8:00–17:00",
       "companyLabel": "Unternehmen",
       "companyValue": "MOH",
-      "companyMeta": "Tier-2-Partner · ISO 9001 · ISO 14001",
+      "companyMeta": "ISO 9001 · ISO 14001",
       "vatLabel": "USt-IdNr.",
       "vatValue": "SI21221685"
     }

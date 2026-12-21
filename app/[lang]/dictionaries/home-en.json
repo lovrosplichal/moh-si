@@ -2,7 +2,7 @@
   "hero": {
     "kicker": "MOH d.o.o. — Škofja Loka, Slovenia",
     "title": "Series CNC turning.",
-    "titleSub": "From 500 to 150,000 parts a year.",
+    "titleSub": "From 500 to 300,000 parts a year.",
     "lead": "Turned parts in steel, stainless, brass, aluminium and titanium — for customers in Slovenia and across the EU. Send a drawing and your annual quantity; you get price and lead time within 48 hours.",
     "ctaPrimary": "Send a drawing",
     "ctaSecondary": "Machine park"
@@ -54,7 +54,7 @@
       },
       {
         "k": "Batch sizes",
-        "v": "500 to 150,000+ parts per year"
+        "v": "500 to 300,000 parts per year"
       },
       {
         "k": "Technology",
@@ -88,7 +88,8 @@
       "vertical": "vertical lathe",
       "milling": "machining centre (milling)"
     },
-    "barFeeders": "Bar feeders"
+    "barFeeders": "Bar feeders",
+    "more": "Full machine park"
   },
   "process": {
     "label": "How it works",
@@ -117,8 +118,7 @@
     "title": "14 people, one shop in Škofja Loka.",
     "quote": "Our aim is not to be the biggest. Our aim is to be reliable.",
     "name": "Matevž Boh",
-    "role": "managing director",
-    "teamCaption": "The MOH team on the shop floor in Škofja Loka."
+    "role": "managing director"
   },
   "industries": {
     "label": "Who we work for",
@@ -144,7 +144,8 @@
         "t": "Hardware and architecture",
         "b": "Stainless rosettes, spacers and door-handle components."
       }
-    ]
+    ],
+    "more": "More"
   },
   "gallery": {
     "label": "Production",

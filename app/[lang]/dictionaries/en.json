@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "services": "Services",
+    "machines": "Machine park",
     "industries": "Industries",
     "quality": "Quality",
     "about": "About us",
@@ -25,7 +26,7 @@
     "buttonPrimary": "Send RFQ"
   },
   "footer": {
-    "tagline": "Precision CNC turning and serial production of complex components. Tier 2 supplier to Tier 1 partners in the automotive industry.",
+    "tagline": "CNC series turning in Škofja Loka, Slovenia — from 500 to 300,000 parts a year, for customers across the EU.",
     "navigationTitle": "Navigation",
     "contactTitle": "Contact",
     "address": "Kidričeva cesta 101\n4220 Škofja Loka, Slovenia",
@@ -233,8 +234,8 @@
     },
     "hero": {
       "eyebrow": "Industries",
-      "title": "Where every micrometre counts",
-      "intro": "We cover the automotive industry (as a Tier 2 partner), furniture hardware, motorsport and hydraulic assemblies — areas where mistakes are not an option."
+      "title": "Industries",
+      "intro": "Most of our parts go to the automotive industry. We also make parts for motorsport, hydraulics, and hardware and architecture."
     },
     "featured": {
       "eyebrow": "Our main segment",
@@ -639,7 +640,7 @@
       "hoursValue": "Mon–Fri, 8:00–17:00",
       "companyLabel": "Company",
       "companyValue": "MOH",
-      "companyMeta": "Tier 2 partner · ISO 9001 · ISO 14001",
+      "companyMeta": "ISO 9001 · ISO 14001",
       "vatLabel": "VAT ID",
       "vatValue": "SI21221685"
     }

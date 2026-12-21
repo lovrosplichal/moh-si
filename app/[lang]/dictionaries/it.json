@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "services": "Servizi",
+    "machines": "Parco macchine",
     "industries": "Settori",
     "quality": "Qualità",
     "about": "Chi siamo",
@@ -25,7 +26,7 @@
     "buttonPrimary": "Invia RFQ"
   },
   "footer": {
-    "tagline": "Tornitura CNC di precisione e produzione in serie di componenti complessi. Fornitore Tier 2 per partner Tier 1 nel settore automotive.",
+    "tagline": "Tornitura CNC in serie a Škofja Loka, Slovenia — da 500 a 300.000 pezzi all'anno, per clienti in tutta l'UE.",
     "navigationTitle": "Navigazione",
     "contactTitle": "Contatti",
     "address": "Kidričeva cesta 101\n4220 Škofja Loka, Slovenia",
@@ -233,8 +234,8 @@
     },
     "hero": {
       "eyebrow": "Settori",
-      "title": "Dove ogni micrometro conta",
-      "intro": "Copriamo il settore automotive (come partner Tier 2), componenti per arredo, motorsport e assiemi idraulici — settori dove gli errori non sono ammessi."
+      "title": "Settori",
+      "intro": "La maggior parte dei nostri pezzi va al settore automotive. Lavoriamo anche per motorsport, oleodinamica, ferramenta e architettura."
     },
     "featured": {
       "eyebrow": "Il nostro segmento principale",
@@ -639,7 +640,7 @@
       "hoursValue": "Lun–Ven, 8:00–17:00",
       "companyLabel": "Azienda",
       "companyValue": "MOH",
-      "companyMeta": "Partner Tier 2 · ISO 9001 · ISO 14001",
+      "companyMeta": "ISO 9001 · ISO 14001",
       "vatLabel": "P. IVA",
       "vatValue": "SI21221685"
     }

@@ -2,7 +2,7 @@
   "hero": {
     "kicker": "MOH d.o.o. — Škofja Loka, Slovenija",
     "title": "Serijsko CNC struženje.",
-    "titleSub": "Od 500 do 150.000 kosov na leto.",
+    "titleSub": "Od 500 do 300.000 kosov na leto.",
     "lead": "Struženi kosi iz jekla, inoxa, medenine, aluminija in titana — za stranke v Sloveniji in po EU. Pošljite risbo in letno količino, ceno in rok dobite v 48 urah.",
     "ctaPrimary": "Pošljite risbo",
     "ctaSecondary": "Strojni park"
@@ -54,7 +54,7 @@
       },
       {
         "k": "Velikost serij",
-        "v": "od 500 do 150.000+ kosov na leto"
+        "v": "od 500 do 300.000 kosov na leto"
       },
       {
         "k": "Tehnologija",
@@ -88,7 +88,8 @@
       "vertical": "vertikalna stružnica",
       "milling": "obdelovalni center (rezkanje)"
     },
-    "barFeeders": "Podajalniki palic"
+    "barFeeders": "Podajalniki palic",
+    "more": "Celoten strojni park"
   },
   "process": {
     "label": "Kako poteka",
@@ -117,8 +118,7 @@
     "title": "14 ljudi, ena hala v Škofji Loki.",
     "quote": "Naša pot ni v tem, da bi bili največji. Naša pot je v tem, da smo zanesljivi.",
     "name": "Matevž Boh",
-    "role": "direktor",
-    "teamCaption": "Ekipa MOH v proizvodnji v Škofji Loki."
+    "role": "direktor"
   },
   "industries": {
     "label": "Za koga delamo",
@@ -144,7 +144,8 @@
         "t": "Okovje in arhitektura",
         "b": "Rozete, distančniki in komponente kljuk iz nerjavnega jekla."
       }
-    ]
+    ],
+    "more": "Več"
   },
   "gallery": {
     "label": "Proizvodnja",

@@ -83,7 +83,7 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
 
   if (status.kind === "success") {
     return (
-      <div className="rounded-2xl border border-brand/30 bg-brand-soft p-8 text-center">
+      <div className="border border-brand/30 bg-brand-soft p-8 text-center">
         <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-full bg-brand text-white">
           <CheckCircle2 className="h-6 w-6" />
         </div>
@@ -92,7 +92,7 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
         <button
           type="button"
           onClick={() => setStatus({ kind: "idle" })}
-          className="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-brand hover:text-brand-hover"
+          className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:text-brand-hover"
         >
           {dict.success.another}
         </button>
@@ -103,7 +103,7 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
   const submitting = status.kind === "submitting";
 
   return (
-    <div className="rounded-2xl border border-border bg-surface p-6 sm:p-8">
+    <div className="border border-border bg-surface p-6 sm:p-8">
       <div className="flex items-center gap-3">
         <FileText className="h-5 w-5" />
         <h2 className="text-xl font-semibold tracking-tight">{dict.title}</h2>
@@ -142,7 +142,7 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
         <div>
           <label
             htmlFor="message"
-            className="block text-xs font-medium uppercase tracking-widest text-muted"
+            className="block text-sm font-medium text-muted"
           >
             {dict.fields.message} <span className="text-brand">*</span>
           </label>
@@ -152,13 +152,13 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
             rows={5}
             required
             minLength={10}
-            className="mt-2 block w-full rounded-md border border-border bg-background px-3 py-2.5 text-sm placeholder:text-muted focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
+            className="mt-2 block w-full border border-border bg-background px-3 py-2.5 text-sm placeholder:text-muted focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
             placeholder={dict.fields.messagePh}
           />
         </div>
 
         <div>
-          <label className="block text-xs font-medium uppercase tracking-widest text-muted">
+          <label className="block text-sm font-medium text-muted">
             {dict.files.label}
           </label>
           <p className="mt-1 text-xs text-muted">{dict.files.hint}</p>
@@ -166,7 +166,7 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
             <button
               type="button"
               onClick={() => fileInputRef.current?.click()}
-              className="inline-flex items-center gap-2 rounded-md border border-border bg-background px-4 py-2 text-sm font-medium hover:border-brand/40"
+              className="inline-flex items-center gap-2 border border-border bg-background px-4 py-2 text-sm font-medium hover:border-brand/40"
             >
               <Paperclip className="h-4 w-4" />
               {dict.files.attachButton}
@@ -190,7 +190,7 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
               {files.map((f, i) => (
                 <li
                   key={`${f.name}-${i}`}
-                  className="flex items-center justify-between gap-3 rounded-md border border-border bg-background px-3 py-2 text-sm"
+                  className="flex items-center justify-between gap-3 border border-border bg-background px-3 py-2 text-sm"
                 >
                   <span className="flex min-w-0 items-center gap-2">
                     <Paperclip className="h-3.5 w-3.5 shrink-0 text-muted" />
@@ -214,7 +214,7 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
         {status.kind === "error" && (
           <div
             role="alert"
-            className="rounded-md border border-red-500/30 bg-red-500/5 px-4 py-3 text-sm text-red-600 dark:text-red-400"
+            className="border border-red-500/30 bg-red-500/5 px-4 py-3 text-sm text-red-600 dark:text-red-400"
           >
             {status.message}
           </div>
@@ -225,7 +225,7 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex items-center justify-center gap-2 rounded-md bg-brand px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+            className="inline-flex items-center justify-center gap-2 bg-brand px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
           >
             {submitting ? (
               <>
@@ -260,7 +260,7 @@ function Field({
 }) {
   return (
     <div>
-      <label htmlFor={name} className="block text-xs font-medium uppercase tracking-widest text-muted">
+      <label htmlFor={name} className="block text-sm font-medium text-muted">
         {label} {required && <span className="text-brand">*</span>}
       </label>
       <input
@@ -269,7 +269,7 @@ function Field({
         type={type}
         required={required}
         placeholder={placeholder}
-        className="mt-2 block w-full rounded-md border border-border bg-background px-3 py-2.5 text-sm placeholder:text-muted focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
+        className="mt-2 block w-full border border-border bg-background px-3 py-2.5 text-sm placeholder:text-muted focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
       />
     </div>
   );

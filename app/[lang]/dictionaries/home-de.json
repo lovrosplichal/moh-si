@@ -2,7 +2,7 @@
   "hero": {
     "kicker": "MOH d.o.o. — Škofja Loka, Slowenien",
     "title": "CNC-Serien­drehen.",
-    "titleSub": "Von 500 bis 150.000 Teilen pro Jahr.",
+    "titleSub": "Von 500 bis 300.000 Teilen pro Jahr.",
     "lead": "Drehteile aus Stahl, Edelstahl, Messing, Aluminium und Titan — für Kunden in Slowenien und in der EU. Senden Sie uns Zeichnung und Jahresmenge; Preis und Liefertermin erhalten Sie innerhalb von 48 Stunden.",
     "ctaPrimary": "Zeichnung senden",
     "ctaSecondary": "Maschinenpark"
@@ -54,7 +54,7 @@
       },
       {
         "k": "Losgrößen",
-        "v": "500 bis 150.000+ Teile pro Jahr"
+        "v": "500 bis 300.000 Teile pro Jahr"
       },
       {
         "k": "Technologie",
@@ -88,7 +88,8 @@
       "vertical": "Vertikal-Drehmaschine",
       "milling": "Bearbeitungszentrum (Fräsen)"
     },
-    "barFeeders": "Stangenlader"
+    "barFeeders": "Stangenlader",
+    "more": "Gesamter Maschinenpark"
   },
   "process": {
     "label": "Ablauf",
@@ -117,8 +118,7 @@
     "title": "14 Mitarbeiter, eine Halle in Škofja Loka.",
     "quote": "Wir wollen nicht die Größten sein. Wir wollen zuverlässig sein.",
     "name": "Matevž Boh",
-    "role": "Geschäftsführer",
-    "teamCaption": "Das MOH-Team in der Fertigung in Škofja Loka."
+    "role": "Geschäftsführer"
   },
   "industries": {
     "label": "Für wen wir fertigen",
@@ -144,7 +144,8 @@
         "t": "Beschläge und Architektur",
         "b": "Rosetten, Distanzstücke und Drückerkomponenten aus Edelstahl."
       }
-    ]
+    ],
+    "more": "Mehr"
   },
   "gallery": {
     "label": "Fertigung",

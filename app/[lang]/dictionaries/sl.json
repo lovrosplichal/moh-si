@@ -2,6 +2,7 @@
   "nav": {
     "home": "Domov",
     "services": "Storitve",
+    "machines": "Strojni park",
     "industries": "Panoge",
     "quality": "Kakovost",
     "about": "O nas",
@@ -25,7 +26,7 @@
     "buttonPrimary": "Pošljite RFQ"
   },
   "footer": {
-    "tagline": "Precizno CNC struženje in serijska proizvodnja kompleksnih kosov. Tier 2 partner Tier 1 dobaviteljem v avtomobilski industriji.",
+    "tagline": "Serijsko CNC struženje v Škofji Loki — od 500 do 300.000 kosov na leto, za stranke v Sloveniji in po EU.",
     "navigationTitle": "Navigacija",
     "contactTitle": "Kontakt",
     "address": "Kidričeva cesta 101\n4220 Škofja Loka, Slovenija",
@@ -233,8 +234,8 @@
     },
     "hero": {
       "eyebrow": "Panoge",
-      "title": "Kjer šteje vsak mikrometer",
-      "intro": "Pokrivamo avtomobilsko industrijo (kot Tier 2 partner), pohištvene elemente, motorsport in hidravlične sklope — kjer napaka ni dovoljena."
+      "title": "Panoge",
+      "intro": "Največ kosov izdelamo za avtomobilsko industrijo. Delamo tudi za motorsport, hidravliko ter okovje in arhitekturo."
     },
     "featured": {
       "eyebrow": "Naš osrednji segment",
@@ -639,7 +640,7 @@
       "hoursValue": "Pon–Pet, 8:00–17:00",
       "companyLabel": "Podjetje",
       "companyValue": "MOH",
-      "companyMeta": "Tier 2 partner · ISO 9001 · ISO 14001",
+      "companyMeta": "ISO 9001 · ISO 14001",
       "vatLabel": "ID za DDV",
       "vatValue": "SI21221685"
     }

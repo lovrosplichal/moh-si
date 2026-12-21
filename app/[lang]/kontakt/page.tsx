@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Building2, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
-import { Container, PageHero } from "../../components/ui";
+import { Container, PageHero, Title } from "../../components/ui";
 import { RFQForm } from "./RFQForm";
 import { getDictionary, hasLocale } from "../dictionaries";
 import { alternatesFor, breadcrumbSchema } from "../seo";
@@ -56,16 +56,16 @@ export default async function KontaktPage({
         <Container className="py-20 sm:py-24">
           <div className="grid gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <h2 className="text-2xl font-semibold tracking-tight">{t.contact.title}</h2>
-              <p className="mt-3 text-muted">{t.contact.intro}</p>
+              <Title>{t.contact.title}</Title>
+              <p className="mt-6 text-muted">{t.contact.intro}</p>
 
               <ul className="mt-8 space-y-5">
                 <li className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border bg-surface">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-brand text-white">
                     <Mail className="h-5 w-5" />
                   </span>
                   <div>
-                    <p className="text-xs font-medium uppercase tracking-widest text-muted">
+                    <p className="text-sm text-muted">
                       {t.contact.emailLabel}
                     </p>
                     <a
@@ -78,11 +78,11 @@ export default async function KontaktPage({
                 </li>
 
                 <li className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border bg-surface">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-brand text-white">
                     <Phone className="h-5 w-5" />
                   </span>
                   <div>
-                    <p className="text-xs font-medium uppercase tracking-widest text-muted">
+                    <p className="text-sm text-muted">
                       {t.contact.phoneLabel}
                     </p>
                     <a
@@ -95,11 +95,11 @@ export default async function KontaktPage({
                 </li>
 
                 <li className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border bg-surface">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-brand text-white">
                     <MessageCircle className="h-5 w-5" />
                   </span>
                   <div>
-                    <p className="text-xs font-medium uppercase tracking-widest text-muted">
+                    <p className="text-sm text-muted">
                       {t.contact.whatsappLabel}
                     </p>
                     <a
@@ -115,11 +115,11 @@ export default async function KontaktPage({
                 </li>
 
                 <li className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border bg-surface">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-brand text-white">
                     <MapPin className="h-5 w-5" />
                   </span>
                   <div>
-                    <p className="text-xs font-medium uppercase tracking-widest text-muted">
+                    <p className="text-sm text-muted">
                       {t.contact.locationLabel}
                     </p>
                     <address className="mt-1 text-base font-medium not-italic">
@@ -130,11 +130,11 @@ export default async function KontaktPage({
                 </li>
 
                 <li className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border bg-surface">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-brand text-white">
                     <Clock className="h-5 w-5" />
                   </span>
                   <div>
-                    <p className="text-xs font-medium uppercase tracking-widest text-muted">
+                    <p className="text-sm text-muted">
                       {t.contact.hoursLabel}
                     </p>
                     <p className="mt-1 text-base font-medium">{t.contact.hoursValue}</p>
@@ -142,16 +142,16 @@ export default async function KontaktPage({
                 </li>
 
                 <li className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border bg-surface">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-brand text-white">
                     <Building2 className="h-5 w-5" />
                   </span>
                   <div>
-                    <p className="text-xs font-medium uppercase tracking-widest text-muted">
+                    <p className="text-sm text-muted">
                       {t.contact.companyLabel}
                     </p>
                     <p className="mt-1 text-base font-medium">{t.contact.companyValue}</p>
                     <p className="mt-1 text-sm text-muted">{t.contact.companyMeta}</p>
-                    <p className="mt-1 font-mono text-xs text-muted">{t.contact.vatLabel}: <span className="font-semibold text-foreground">{t.contact.vatValue}</span></p>
+                    <p className="mt-1 text-xs text-muted">{t.contact.vatLabel}: <span className="font-semibold text-foreground">{t.contact.vatValue}</span></p>
                   </div>
                 </li>
               </ul>

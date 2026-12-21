@@ -15,7 +15,8 @@ export type RouteKey =
   | "privacy"
   | "terms"
   | "imprint"
-  | "projects";
+  | "projects"
+  | "machines";
 
 // Public, per-locale URL slugs. The sl/en/de values MUST match the existing
 // live site exactly (SEO continuity). it is new (no live history).
@@ -50,6 +51,7 @@ export const ROUTE_SLUGS: Record<RouteKey, Record<Locale, string>> = {
   },
   imprint: { sl: "impresum", en: "imprint", de: "impressum", it: "note-legali" },
   projects: { sl: "eu-projekti", en: "eu-projects", de: "eu-projekte", it: "progetti-ue" },
+  machines: { sl: "strojni-park", en: "machine-fleet", de: "maschinenpark", it: "parco-macchine" },
 };
 
 // Internal app/[lang]/<folder> directory for each route key.
@@ -64,6 +66,7 @@ export const ROUTE_FOLDER: Record<RouteKey, string> = {
   terms: "pogoji-poslovanja",
   imprint: "impresum",
   projects: "eu-projekti",
+  machines: "strojni-park",
 };
 
 export const isLocale = (v: string): v is Locale =>

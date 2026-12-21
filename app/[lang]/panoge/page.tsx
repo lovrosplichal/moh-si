@@ -2,19 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import {
-  ArrowRight,
-  Award,
-  Boxes,
-  Car,
-  Clock,
-  DoorOpen,
-  Droplets,
-  Flag,
-  Globe2,
-  Microscope,
-} from "lucide-react";
-import { Container, CTASection, PageHero } from "../../components/ui";
+import { ArrowRight } from "lucide-react";
+import { btnPrimary, Container, CTASection, PageHero, PhotoFrame, Title } from "../../components/ui";
 import { getDictionary, getImageDictionary, hasLocale, imgAlt } from "../dictionaries";
 import { localizedPath } from "../../i18n";
 import { alternatesFor, breadcrumbSchema } from "../seo";
@@ -23,12 +12,10 @@ import { Breadcrumbs } from "../../components/Breadcrumbs";
 const FEATURED_IMAGE = "/img/galerija/galerija_4.webp";
 
 const OTHER_LAYOUT = [
-  { key: "furniture", icon: DoorOpen, href: "dekorativni", image: "/img/galerija/inox-handle-marble.webp" },
-  { key: "motorsport", icon: Flag, href: "motorsport", image: "/img/galerija/cnc-lathe-shaft.webp" },
-  { key: "hydraulics", icon: Droplets, href: "hidravlika", image: "/img/galerija/hydraulic-cylinder.webp" },
+  { key: "furniture", href: "dekorativni", image: "/img/galerija/galerija_14.webp" },
+  { key: "motorsport", href: "motorsport", image: "/img/galerija/galerija_5.webp" },
+  { key: "hydraulics", href: "hidravlika", image: "/img/galerija/galerija_8.webp" },
 ] as const;
-
-const SHARED_ICONS = [Boxes, Microscope, Award, Globe2, Clock];
 
 export async function generateMetadata({
   params,
@@ -75,150 +62,93 @@ export default async function PanogePage({
       />
       <Breadcrumbs lang={lang} items={crumbs} />
       <PageHero
-        eyebrow={t.hero.eyebrow}
         title={t.hero.title}
         intro={t.hero.intro}
         image="/img/galerija/galerija_2.webp"
         imageAlt={imgAlt("/img/galerija/galerija_2.webp", imgDict)}
       />
 
-      {/* FEATURED — Glavna panoga */}
+      {/* Main industry */}
       <section>
         <Container className="py-20 sm:py-24">
-          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
-            <Link
-              href={localizedPath(lang, "industries", "avtomobilska")}
-              className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-border bg-surface lg:col-span-6"
-            >
-              <Image
-                src={FEATURED_IMAGE}
-                alt={imgAlt(FEATURED_IMAGE, imgDict)}
-                fill
-                priority
-                sizes="(min-width: 1024px) 48vw, 100vw"
-                className="object-cover transition-transform duration-700 group-hover:scale-105"
-              />
-              <div
-                className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-                aria-hidden
-              />
-              <span className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-white/30 bg-slate-950/55 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-white backdrop-blur">
-                <span className="h-1.5 w-1.5 rounded-full bg-brand" />
-                {t.featured.tag}
-              </span>
-            </Link>
-
-            <div className="lg:col-span-6">
-              <div className="flex items-center gap-3">
-                <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-soft text-brand">
-                  <Car className="h-6 w-6" />
-                </span>
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted">
-                  {t.featured.eyebrow}
-                </p>
-              </div>
-              <h2 className="mt-6 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-                {t.featured.title}
-              </h2>
-              <p className="mt-5 text-base leading-relaxed text-muted">{t.featured.intro}</p>
-              <ul className="mt-8 space-y-3">
+          <div className="grid items-center gap-14 lg:grid-cols-2">
+            <PhotoFrame src={FEATURED_IMAGE} alt={imgAlt(FEATURED_IMAGE, imgDict)} />
+            <div>
+              <Title>{t.featured.title}</Title>
+              <p className="mt-6 leading-relaxed text-muted">{t.featured.intro}</p>
+              <ul className="mt-6 space-y-2">
                 {t.featured.bullets.map((b) => (
-                  <li key={b} className="flex items-start gap-3 text-sm leading-relaxed">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand" />
-                    <span>{b}</span>
+                  <li key={b} className="flex gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-brand" aria-hidden />
+                    {b}
                   </li>
                 ))}
               </ul>
               <Link
                 href={localizedPath(lang, "industries", "avtomobilska")}
-                className="mt-8 inline-flex items-center gap-2 rounded-md bg-brand px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-brand-hover"
+                className={`${btnPrimary} mt-8`}
               >
-                {t.featured.cta}
-                <ArrowRight className="h-4 w-4" />
+                {t.featured.cta} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
         </Container>
       </section>
 
-      {/* OTHER INDUSTRIES */}
-      <section className="border-t border-border bg-surface">
+      {/* Other industries */}
+      <section className="bg-surface">
         <Container className="py-20 sm:py-24">
-          <div className="mx-auto max-w-2xl text-center">
-            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-brand">
-              <span className="h-px w-6 bg-brand" /> {t.others.eyebrow}
-            </p>
-            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
-              {t.others.title}
-            </h2>
-          </div>
-
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
-            {t.others.items.map((item, i) => {
-              const layout = OTHER_LAYOUT[i];
-              const Icon = layout.icon;
+          <Title center>{t.others.title}</Title>
+          <ul className="mt-14 grid gap-6 md:grid-cols-3">
+            {OTHER_LAYOUT.map((layout) => {
+              const item = t.others.items.find((i) => i.key === layout.key);
+              if (!item) return null;
               return (
-                <Link
-                  key={item.key}
-                  href={localizedPath(lang, "industries", layout.href)}
-                  className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-background transition-all hover:-translate-y-1 hover:border-brand/40 hover:shadow-lg"
-                >
-                  <div className="relative aspect-[4/3] overflow-hidden bg-surface">
-                    <Image
-                      src={layout.image}
-                      alt={imgAlt(layout.image, imgDict)}
-                      fill
-                      sizes="(min-width: 768px) 30vw, 90vw"
-                      className="object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                    <span className="absolute left-4 top-4 inline-flex items-center rounded-full border border-white/30 bg-slate-950/55 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-white backdrop-blur">
-                      {item.tag}
-                    </span>
-                  </div>
-                  <div className="flex flex-1 flex-col p-6">
-                    <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-brand-soft text-brand">
-                      <Icon className="h-5 w-5" />
-                    </span>
-                    <h3 className="mt-4 text-xl font-bold tracking-tight">{item.title}</h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{item.body}</p>
-                    <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-brand transition-colors group-hover:text-brand-hover">
-                      {t.others.cta}
-                      <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
-                    </span>
-                  </div>
-                </Link>
+                <li key={layout.key}>
+                  <Link
+                    href={localizedPath(lang, "industries", layout.href)}
+                    className="group flex h-full flex-col bg-background"
+                  >
+                    <div className="relative aspect-[4/3] overflow-hidden">
+                      <Image
+                        src={layout.image}
+                        alt={imgAlt(layout.image, imgDict)}
+                        fill
+                        quality={85}
+                        sizes="(min-width: 768px) 33vw, 100vw"
+                        className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      />
+                    </div>
+                    <div className="flex flex-1 flex-col border-t-4 border-brand p-6">
+                      <h3 className="text-xl font-bold">{item.title}</h3>
+                      <p className="mt-3 text-sm leading-relaxed text-muted">{item.body}</p>
+                      <span className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-brand">
+                        {t.others.cta}
+                        <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                      </span>
+                    </div>
+                  </Link>
+                </li>
               );
             })}
-          </div>
+          </ul>
         </Container>
       </section>
 
-      {/* SHARED CAPABILITIES */}
-      <section className="border-t border-border">
-        <Container className="py-16">
-          <div className="mx-auto max-w-2xl text-center">
-            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-brand">
-              <span className="h-px w-6 bg-brand" /> {t.shared.eyebrow}
-            </p>
-            <h2 className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">
-              {t.shared.title}
-            </h2>
-            <p className="mt-3 text-sm text-muted">{t.shared.intro}</p>
-          </div>
-          <div className="mx-auto mt-10 flex max-w-5xl flex-wrap items-center justify-center gap-x-8 gap-y-5 rounded-2xl border border-border bg-surface px-6 py-6">
-            {t.shared.items.map((label, i) => {
-              const Icon = SHARED_ICONS[i];
-              return (
-                <div
-                  key={label}
-                  className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-foreground"
-                >
-                  <Icon className="h-4 w-4 text-brand" />
-                  {label}
-                </div>
-              );
-            })}
-          </div>
+      {/* Same for every industry */}
+      <section className="bg-black text-white">
+        <Container className="py-16 sm:py-20">
+          <Title center light>
+            {t.shared.title}
+          </Title>
+          <ul className="mx-auto mt-10 flex max-w-4xl flex-wrap justify-center gap-x-10 gap-y-4">
+            {t.shared.items.map((label) => (
+              <li key={label} className="flex items-center gap-3 text-lg">
+                <span className="h-2 w-2 bg-brand" aria-hidden />
+                {label}
+              </li>
+            ))}
+          </ul>
         </Container>
       </section>
 

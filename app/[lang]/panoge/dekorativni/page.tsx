@@ -2,21 +2,13 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Layers, Repeat, Sparkles } from "lucide-react";
 import { IndustryLanding } from "../../../components/IndustryLanding";
-import { getDictionary, getIndustryDictionary, hasLocale } from "../../dictionaries";
+import { getDictionary, getIndustryDictionary, hasLocale, getImageDictionary, imgAlt } from "../../dictionaries";
 import { alternatesFor, breadcrumbSchema, faqSchema, serviceSchema, BASE_URL } from "../../seo";
 import { Breadcrumbs } from "../../../components/Breadcrumbs";
 import { localizedPath } from "../../../i18n";
 
 const REASON_ICONS = [Repeat, Sparkles, Layers];
-const IMAGE_SRC = "/img/galerija/inox-handle-marble.webp";
-const GALLERY_SRCS = [
-  "/img/galerija/inox-handle-wood.webp",
-  "/img/galerija/handle-interior.webp",
-  "/img/galerija/metal-flanges.webp",
-  "/img/galerija/cnc-lathe-shaft.webp",
-  "/img/galerija/handle-white-door.webp",
-  "/img/galerija/galerija_8.webp",
-];
+const IMAGE_SRC = "/img/galerija/galerija_14.webp";
 
 export async function generateMetadata({
   params,
@@ -78,7 +70,6 @@ export default async function DekorativniPage({
       />
       <Breadcrumbs lang={lang} items={crumbs} />
       <IndustryLanding
-      eyebrow={t.eyebrow}
       title={t.title}
       intro={t.intro}
       reasons={t.reasons.map((r, i) => ({ icon: REASON_ICONS[i], ...r }))}
@@ -87,10 +78,7 @@ export default async function DekorativniPage({
       specs={t.specs}
       faq={t.faq}
       imageSrc={IMAGE_SRC}
-      imageAlt={t.imageAlt}
-      galleryTitle={t.galleryTitle}
-      galleryIntro={t.galleryIntro}
-      gallery={GALLERY_SRCS.map((src, i) => ({ src, alt: t.galleryAlts[i] }))}
+      imageAlt={imgAlt(IMAGE_SRC, await getImageDictionary(lang))}
       ctaNote={t.ctaNote}
       layout={ind.industryLayout}
       lang={lang}

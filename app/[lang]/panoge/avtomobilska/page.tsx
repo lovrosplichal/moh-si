@@ -2,21 +2,13 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CircleDot, Drill, ShieldCheck } from "lucide-react";
 import { IndustryLanding } from "../../../components/IndustryLanding";
-import { getDictionary, getIndustryDictionary, hasLocale } from "../../dictionaries";
+import { getDictionary, getIndustryDictionary, hasLocale, getImageDictionary, imgAlt } from "../../dictionaries";
 import { alternatesFor, breadcrumbSchema, faqSchema, serviceSchema, BASE_URL } from "../../seo";
 import { Breadcrumbs } from "../../../components/Breadcrumbs";
 import { localizedPath } from "../../../i18n";
 
 const REASON_ICONS = [CircleDot, Drill, ShieldCheck];
 const IMAGE_SRC = "/img/galerija/galerija_4.webp";
-const GALLERY_SRCS = [
-  "/img/galerija/cnc-lathe-shaft.webp",
-  "/img/galerija/galerija_1.webp",
-  "/img/galerija/galerija_7.webp",
-  "/img/galerija/die-cast-parts.webp",
-  "/img/galerija/robotic-arm.webp",
-  "/img/galerija/polished-parts.webp",
-];
 
 export async function generateMetadata({
   params,
@@ -78,7 +70,6 @@ export default async function AvtomobilskaPage({
       />
       <Breadcrumbs lang={lang} items={crumbs} />
       <IndustryLanding
-      eyebrow={t.eyebrow}
       title={t.title}
       intro={t.intro}
       reasons={t.reasons.map((r, i) => ({ icon: REASON_ICONS[i], ...r }))}
@@ -87,10 +78,7 @@ export default async function AvtomobilskaPage({
       specs={t.specs}
       faq={t.faq}
       imageSrc={IMAGE_SRC}
-      imageAlt={t.imageAlt}
-      galleryTitle={t.galleryTitle}
-      galleryIntro={t.galleryIntro}
-      gallery={GALLERY_SRCS.map((src, i) => ({ src, alt: t.galleryAlts[i] }))}
+      imageAlt={imgAlt(IMAGE_SRC, await getImageDictionary(lang))}
       ctaNote={t.ctaNote}
       layout={ind.industryLayout}
       lang={lang}

@@ -1,0 +1,302 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import { notFound } from "next/navigation";
+import { Container, CTASection, PageHero, PhotoFrame, Title } from "../../components/ui";
+import { Breadcrumbs } from "../../components/Breadcrumbs";
+import { getDictionary, getHomeDictionary, hasLocale } from "../dictionaries";
+import { alternatesFor, breadcrumbSchema } from "../seo";
+
+// Machine list from the company presentation (Dec 2026). "own" photos were
+// taken in our hall; "maker" photos are the manufacturer's catalogue shots
+// that the old moh.si used. No photo yet → a plain tile, never a stand-in.
+type Photo = { src: string; kind: "own" | "maker" };
+const MACHINES: {
+  code: string;
+  name: string;
+  type: "twin" | "twinY" | "live" | "y" | "turning" | "vertical" | "milling";
+  photo?: Photo;
+}[] = [
+  { code: "M-OB-01", name: "Doosan Puma TT1300SYY", type: "twinY", photo: { src: "/img/stroji/puma-tt1300syy.webp", kind: "own" } },
+  { code: "M-OB-02", name: "Doosan Puma TT1500SY", type: "twin", photo: { src: "/img/stroji/puma-tt1500sy.webp", kind: "own" } },
+  { code: "M-OB-05", name: "Doosan Lynx 2600SY", type: "y", photo: { src: "/img/stroji/lynx-2600sy.webp", kind: "own" } },
+  { code: "M-OB-20", name: "Doosan Puma DNT 2600L", type: "turning", photo: { src: "/img/stroji/puma-dnt2600.webp", kind: "own" } },
+  { code: "M-OB-11", name: "Brother Speedio", type: "milling", photo: { src: "/img/stroji/brother-speedio.webp", kind: "own" } },
+  { code: "M-OB-17", name: "Doosan Lynx 2600SY", type: "y", photo: { src: "/img/stroji/katalog/lynx-2600sy.webp", kind: "maker" } },
+  { code: "M-OB-18", name: "Doosan Lynx 2100SY", type: "y", photo: { src: "/img/stroji/katalog/lynx-220lsy.webp", kind: "maker" } },
+  { code: "M-OB-03", name: "Doosan Lynx 220M", type: "live", photo: { src: "/img/stroji/katalog/lynx-220lm.webp", kind: "maker" } },
+  { code: "M-OB-04", name: "Doosan Puma TT2100SYYB", type: "twinY" },
+  { code: "M-OB-13", name: "EMAG VL2", type: "vertical" },
+];
+
+const MEASURING = [
+  { name: "Mitutoyo 3D CMM", src: "/img/stroji/katalog/mitutoyo-cmm.webp", key: "cmm" },
+  { name: "Mitutoyo SJ-210", src: "/img/stroji/katalog/mitutoyo-sj210.webp", key: "rough" },
+  { name: "Mitutoyo PJ-3000", src: "/img/stroji/katalog/mitutoyo-pj3000.webp", key: "proj" },
+] as const;
+
+const T = {
+  sl: {
+    title: "Strojni park",
+    intro: "Deset CNC strojev v naši hali v Škofji Loki. Večinoma so to Doosanove stružnice, ki delajo iste družine kosov, zato lahko en kos teče na več strojih hkrati.",
+    meta: "Strojni park MOH: 10 CNC strojev, dvovretenske stružnice Doosan z Y-osjo, Ø82 mm s palice, Ø220 mm v vpenjalni glavi.",
+    leadTitle: "Stroji, na katerih nastajajo vaši kosi",
+    lead: [
+      "Struženje je naše glavno delo, zato je večina strojev stružnic. Dvovretenske stružnice kos obdelajo z obeh strani v eni vpetosti, Y-os in gnana orodja pa dodajo izvrtine, utore in ploskve brez prestavljanja na drug stroj.",
+      "Stružnice so opremljene z avtomatskimi podajalniki palic, zato serije tečejo tudi brez stalnega nadzora.",
+    ],
+    facts: [
+      ["Ø82 mm", "s palice, avtomatsko"],
+      ["Ø220 mm", "v vpenjalni glavi"],
+      ["10", "CNC strojev"],
+    ],
+    listTitle: "Seznam strojev",
+    own: "Fotografija iz naše hale",
+    maker: "Slika proizvajalca",
+    noPhoto: "Fotografija sledi",
+    feedTitle: "Podajalniki palic",
+    feed: "Palice do Ø82 mm se v stroj podajajo samodejno. Tako lahko stroj dela tudi ponoči in čez vikend, kos za kosom z istim programom.",
+    measureTitle: "Merilna oprema",
+    measure: "Kose merimo v lastni merilnici. Prve kose in vzorce iz serije preverimo po kontrolnem planu, rezultate zapišemo v merilni protokol.",
+    measureItems: { cmm: "3D koordinatni merilni stroj", rough: "merilec hrapavosti", proj: "profilni projektor" },
+  },
+  en: {
+    title: "Machine park",
+    intro: "Ten CNC machines in our hall in Škofja Loka. Most of them are Doosan lathes that run the same families of parts, so one part can run on several machines at once.",
+    meta: "MOH machine park: 10 CNC machines, Doosan twin-spindle lathes with Y-axis, Ø82 mm bar-fed, Ø220 mm chuck work.",
+    leadTitle: "The machines your parts are made on",
+    lead: [
+      "Turning is our main work, so most of our machines are lathes. Twin-spindle lathes machine a part from both sides in one setup, while the Y-axis and live tools add holes, slots and flats without moving the part to another machine.",
+      "The lathes have automatic bar feeders, so series keep running without an operator standing by.",
+    ],
+    facts: [
+      ["Ø82 mm", "bar-fed, automatic"],
+      ["Ø220 mm", "chuck work"],
+      ["10", "CNC machines"],
+    ],
+    listTitle: "Machine list",
+    own: "Photo from our hall",
+    maker: "Manufacturer's photo",
+    noPhoto: "Photo coming soon",
+    feedTitle: "Bar feeders",
+    feed: "Bars up to Ø82 mm are fed into the machine automatically, so it can keep working overnight and at weekends, part after part with the same program.",
+    measureTitle: "Measuring equipment",
+    measure: "Parts are measured in our own inspection room. First-off parts and samples from the series are checked against the control plan and recorded in a measurement report.",
+    measureItems: { cmm: "3D coordinate measuring machine", rough: "surface roughness tester", proj: "profile projector" },
+  },
+  de: {
+    title: "Maschinenpark",
+    intro: "Zehn CNC-Maschinen in unserer Halle in Škofja Loka. Die meisten sind Doosan-Drehmaschinen für dieselben Teilefamilien – ein Teil kann also auf mehreren Maschinen gleichzeitig laufen.",
+    meta: "Maschinenpark MOH: 10 CNC-Maschinen, Doosan-Doppelspindel-Drehmaschinen mit Y-Achse, Ø82 mm von der Stange, Ø220 mm im Futter.",
+    leadTitle: "Die Maschinen, auf denen Ihre Teile entstehen",
+    lead: [
+      "Drehen ist unsere Hauptarbeit, deshalb sind die meisten Maschinen Drehmaschinen. Doppelspindler bearbeiten ein Teil in einer Aufspannung von beiden Seiten, Y-Achse und angetriebene Werkzeuge ergänzen Bohrungen, Nuten und Flächen ohne Umspannen.",
+      "Die Drehmaschinen haben automatische Stangenlader, so laufen Serien auch ohne ständige Aufsicht.",
+    ],
+    facts: [
+      ["Ø82 mm", "von der Stange, automatisch"],
+      ["Ø220 mm", "im Futter"],
+      ["10", "CNC-Maschinen"],
+    ],
+    listTitle: "Maschinenliste",
+    own: "Foto aus unserer Halle",
+    maker: "Herstellerfoto",
+    noPhoto: "Foto folgt",
+    feedTitle: "Stangenlader",
+    feed: "Stangen bis Ø82 mm werden automatisch zugeführt. So kann die Maschine auch nachts und am Wochenende arbeiten, Teil für Teil mit demselben Programm.",
+    measureTitle: "Messtechnik",
+    measure: "Die Teile werden in unserem eigenen Messraum geprüft. Erstteile und Muster aus der Serie prüfen wir nach Prüfplan und halten das Ergebnis im Messprotokoll fest.",
+    measureItems: { cmm: "3D-Koordinatenmessgerät", rough: "Rauheitsmessgerät", proj: "Profilprojektor" },
+  },
+  it: {
+    title: "Parco macchine",
+    intro: "Dieci macchine CNC nel nostro capannone a Škofja Loka. Sono per lo più torni Doosan che lavorano le stesse famiglie di pezzi, così un pezzo può girare su più macchine contemporaneamente.",
+    meta: "Parco macchine MOH: 10 macchine CNC, torni bimandrino Doosan con asse Y, Ø82 mm da barra, Ø220 mm in autocentrante.",
+    leadTitle: "Le macchine su cui nascono i vostri pezzi",
+    lead: [
+      "La tornitura è il nostro lavoro principale, per questo la maggior parte delle macchine sono torni. I bimandrino lavorano il pezzo da entrambi i lati in un solo piazzamento; asse Y e utensili motorizzati aggiungono fori, cave e piani senza spostarlo su un'altra macchina.",
+      "I torni hanno caricatori di barre automatici, così le serie proseguono anche senza presidio continuo.",
+    ],
+    facts: [
+      ["Ø82 mm", "da barra, automatico"],
+      ["Ø220 mm", "in autocentrante"],
+      ["10", "macchine CNC"],
+    ],
+    listTitle: "Elenco macchine",
+    own: "Foto dal nostro capannone",
+    maker: "Foto del produttore",
+    noPhoto: "Foto in arrivo",
+    feedTitle: "Caricatori di barre",
+    feed: "Le barre fino a Ø82 mm vengono caricate automaticamente, così la macchina può lavorare anche di notte e nel fine settimana, pezzo dopo pezzo con lo stesso programma.",
+    measureTitle: "Strumenti di misura",
+    measure: "I pezzi vengono misurati nella nostra sala metrologica. Primi pezzi e campioni della serie sono controllati secondo il piano di controllo e registrati nel rapporto di misura.",
+    measureItems: { cmm: "macchina di misura a coordinate 3D", rough: "rugosimetro", proj: "proiettore di profili" },
+  },
+} as const;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  if (!hasLocale(lang)) return {};
+  const t = T[lang];
+  return {
+    title: t.title,
+    description: t.meta,
+    alternates: alternatesFor(lang, "machines"),
+    openGraph: {
+      title: t.title,
+      description: t.meta,
+      images: [{ url: "/img/hala/lynx-robot.webp", width: 2560, height: 1440 }],
+    },
+  };
+}
+
+export default async function StrojniParkPage({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  if (!hasLocale(lang)) notFound();
+  const dict = await getDictionary(lang);
+  const h = await getHomeDictionary(lang);
+  const t = T[lang];
+
+  const crumbs = [
+    { name: dict.nav.home, path: "" },
+    { name: t.title, path: "/strojni-park" },
+  ];
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema(lang, crumbs)) }}
+      />
+      <Breadcrumbs lang={lang} items={crumbs} />
+      <PageHero title={t.title} intro={t.intro} image="/img/hala/lynx-robot.webp" />
+
+      <section>
+        <Container className="py-20 sm:py-24">
+          <div className="grid items-center gap-14 lg:grid-cols-2">
+            <div>
+              <Title>{t.leadTitle}</Title>
+              {t.lead.map((p) => (
+                <p key={p} className="mt-6 leading-relaxed text-muted">
+                  {p}
+                </p>
+              ))}
+              <dl className="mt-10 grid grid-cols-3 gap-4">
+                {t.facts.map(([v, l]) => (
+                  <div key={l} className="border-l-4 border-brand pl-4">
+                    <dd className="text-2xl font-bold sm:text-3xl">{v}</dd>
+                    <dt className="mt-1 text-sm text-muted">{l}</dt>
+                  </div>
+                ))}
+              </dl>
+            </div>
+            <div className="mx-auto w-full max-w-md">
+              <PhotoFrame
+                src="/img/stroji/vrsta-strojev.webp"
+                alt={t.title}
+                aspect="aspect-[4/5]"
+                sizes="(min-width: 1024px) 28rem, 100vw"
+              />
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <section className="bg-surface">
+        <Container className="py-20 sm:py-24">
+          <Title center>{t.listTitle}</Title>
+          <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {MACHINES.map((m) => (
+              <li key={m.code} className="flex flex-col bg-background">
+                <div className="relative aspect-[4/3] overflow-hidden bg-white">
+                  {m.photo ? (
+                    <Image
+                      src={m.photo.src}
+                      alt={`${m.name} — ${h.machines.types[m.type]}`}
+                      fill
+                      quality={85}
+                      sizes="(min-width: 1024px) 22rem, (min-width: 640px) 50vw, 100vw"
+                      className={
+                        m.photo.kind === "own" ? "object-cover" : "object-contain p-6"
+                      }
+                    />
+                  ) : (
+                    <div className="flex h-full items-center justify-center bg-surface text-sm text-muted">
+                      {t.noPhoto}
+                    </div>
+                  )}
+                </div>
+                <div className="flex flex-1 flex-col border-t-4 border-brand p-5">
+                  <h3 className="text-lg font-bold">{m.name}</h3>
+                  <p className="mt-1 text-sm text-muted">{h.machines.types[m.type]}</p>
+                  {m.photo && (
+                    <p className="mt-auto pt-4 text-xs text-muted/80">
+                      {m.photo.kind === "own" ? t.own : t.maker}
+                    </p>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
+      <section>
+        <Container className="py-20 sm:py-24">
+          <div className="grid items-center gap-14 lg:grid-cols-2">
+            <div className="order-2 mx-auto w-full max-w-md lg:order-1">
+              <PhotoFrame
+                src="/img/stroji/podajalniki-palic.webp"
+                alt={t.feedTitle}
+                aspect="aspect-[4/5]"
+                side="left"
+                sizes="(min-width: 1024px) 28rem, 100vw"
+              />
+            </div>
+            <div className="order-1 lg:order-2">
+              <Title>{t.feedTitle}</Title>
+              <p className="mt-6 leading-relaxed text-muted">{t.feed}</p>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <section className="bg-surface">
+        <Container className="py-20 sm:py-24">
+          <div className="max-w-2xl">
+            <Title>{t.measureTitle}</Title>
+            <p className="mt-6 leading-relaxed text-muted">{t.measure}</p>
+          </div>
+          <ul className="mt-12 grid gap-6 sm:grid-cols-3">
+            {MEASURING.map((m) => (
+              <li key={m.name} className="bg-background">
+                <div className="relative aspect-[4/3] bg-white">
+                  <Image
+                    src={m.src}
+                    alt={`${m.name} — ${t.measureItems[m.key]}`}
+                    fill
+                    sizes="(min-width: 640px) 22rem, 100vw"
+                    className="object-contain p-6"
+                  />
+                </div>
+                <div className="border-t-4 border-brand p-5">
+                  <h3 className="font-bold">{m.name}</h3>
+                  <p className="mt-1 text-sm text-muted">{t.measureItems[m.key]}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
+      <CTASection lang={lang} dict={dict.ctaSection} />
+    </>
+  );
+}

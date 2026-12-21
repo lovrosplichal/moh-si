@@ -2,7 +2,7 @@
   "hero": {
     "kicker": "MOH d.o.o. — Škofja Loka, Slovenia",
     "title": "Tornitura CNC in serie.",
-    "titleSub": "Da 500 a 150.000 pezzi all'anno.",
+    "titleSub": "Da 500 a 300.000 pezzi all'anno.",
     "lead": "Pezzi torniti in acciaio, inox, ottone, alluminio e titanio — per clienti in Slovenia e nell'UE. Inviateci il disegno e la quantità annua: prezzo e tempi di consegna entro 48 ore.",
     "ctaPrimary": "Invia un disegno",
     "ctaSecondary": "Parco macchine"
@@ -54,7 +54,7 @@
       },
       {
         "k": "Dimensione dei lotti",
-        "v": "da 500 a oltre 150.000 pezzi all'anno"
+        "v": "da 500 a 300.000 pezzi all'anno"
       },
       {
         "k": "Tecnologia",
@@ -88,7 +88,8 @@
       "vertical": "tornio verticale",
       "milling": "centro di lavoro (fresatura)"
     },
-    "barFeeders": "Caricatori di barre"
+    "barFeeders": "Caricatori di barre",
+    "more": "Tutto il parco macchine"
   },
   "process": {
     "label": "Come funziona",
@@ -117,8 +118,7 @@
     "title": "14 persone, un capannone a Škofja Loka.",
     "quote": "Non vogliamo essere i più grandi. Vogliamo essere affidabili.",
     "name": "Matevž Boh",
-    "role": "amministratore",
-    "teamCaption": "Il team MOH in produzione a Škofja Loka."
+    "role": "amministratore"
   },
   "industries": {
     "label": "Per chi lavoriamo",
@@ -144,7 +144,8 @@
         "t": "Ferramenta e architettura",
         "b": "Rosette, distanziali e componenti per maniglie in inox."
       }
-    ]
+    ],
+    "more": "Di più"
   },
   "gallery": {
     "label": "Produzione",

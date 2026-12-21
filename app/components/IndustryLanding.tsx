@@ -1,6 +1,5 @@
-import Image from "next/image";
-import { CheckCircle2, type LucideIcon } from "lucide-react";
-import { Container, CTASection, PageHero, SectionHeading } from "./ui";
+import type { LucideIcon } from "lucide-react";
+import { Container, CTASection, Faq, PageHero, PhotoFrame, Title } from "./ui";
 
 export type IndustrySection = {
   icon: LucideIcon;
@@ -45,7 +44,7 @@ const DEFAULT_LAYOUT: IndustryLayoutDict = {
 };
 
 export type IndustryLandingProps = {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   intro: string;
   reasons: IndustrySection[];
@@ -65,7 +64,6 @@ export type IndustryLandingProps = {
 };
 
 export function IndustryLanding({
-  eyebrow,
   title,
   intro,
   reasons,
@@ -76,9 +74,6 @@ export function IndustryLanding({
   imageSrc,
   imageAlt,
   ctaNote,
-  gallery,
-  galleryTitle = "Galerija primerov",
-  galleryIntro,
   layout = DEFAULT_LAYOUT,
   lang,
   ctaSectionDict,
@@ -86,193 +81,91 @@ export function IndustryLanding({
   const L = layout;
   return (
     <>
-      <PageHero eyebrow={eyebrow} title={title} intro={intro} />
+      <PageHero title={title} intro={intro} image={imageSrc} imageAlt={imageAlt} />
 
       {/* Why MOH for this industry */}
       <section>
         <Container className="py-20 sm:py-24">
-          <SectionHeading
-            eyebrow={L.reasonsEyebrow}
-            title={L.reasonsTitle}
-            intro={L.reasonsIntro}
-            center
-          />
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {reasons.map(({ icon: Icon, title, body }) => (
-              <div key={title} className="rounded-xl border border-border bg-surface p-6">
-                <span className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-brand-soft text-brand">
-                  <Icon className="h-6 w-6" />
-                </span>
-                <h3 className="mt-5 text-base font-semibold">{title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted">{body}</p>
+          <Title center>{L.reasonsTitle}</Title>
+          <div className="mt-14 grid gap-10 md:grid-cols-3">
+            {reasons.map(({ title, body }) => (
+              <div key={title} className="border-t-4 border-brand pt-6">
+                <h3 className="text-xl font-bold">{title}</h3>
+                <p className="mt-3 leading-relaxed text-muted">{body}</p>
               </div>
             ))}
           </div>
         </Container>
       </section>
 
-      {/* Capabilities + image */}
-      <section className="border-t border-border bg-surface">
+      {/* Capabilities + photo */}
+      <section className="bg-surface">
         <Container className="py-20 sm:py-24">
-          <div className="grid items-center gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <SectionHeading
-                eyebrow={L.capabilitiesEyebrow}
-                title={L.capabilitiesTitle}
-                intro={L.capabilitiesIntro}
-              />
-              <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+          <div className="grid items-center gap-14 lg:grid-cols-2">
+            <div>
+              <Title>{L.capabilitiesTitle}</Title>
+              <ul className="mt-8 space-y-5">
                 {capabilities.map((c) => (
-                  <li key={c.title} className="rounded-lg border border-border bg-background p-4">
-                    <div className="flex items-start gap-3">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand" />
-                      <div>
-                        <p className="text-sm font-semibold">{c.title}</p>
-                        <p className="mt-1 text-xs text-muted">{c.body}</p>
-                      </div>
-                    </div>
+                  <li key={c.title} className="border-l-4 border-brand pl-4">
+                    <p className="font-semibold">{c.title}</p>
+                    <p className="mt-1 text-sm text-muted">{c.body}</p>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="relative aspect-[4/5] overflow-hidden rounded-xl border border-border bg-background lg:col-span-5">
-              <Image
-                src={imageSrc}
-                alt={imageAlt}
-                fill
-                sizes="(min-width: 1024px) 40vw, 100vw"
-                className="object-cover"
-              />
-            </div>
+            <PhotoFrame src={imageSrc} alt={imageAlt} />
           </div>
         </Container>
       </section>
 
-      {/* Gallery */}
-      {gallery && gallery.length > 0 && (
-        <section className="border-t border-border">
-          <Container className="py-20 sm:py-24">
-            <div className="mx-auto max-w-2xl text-center">
-              <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-brand">
-                <span className="h-px w-6 bg-brand" /> {L.galleryEyebrow}
-              </p>
-              <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
-                {galleryTitle}
-              </h2>
-              {galleryIntro && <p className="mt-4 text-base text-muted">{galleryIntro}</p>}
-            </div>
-            <div className="mt-12 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
-              {gallery.map((img) => (
-                <div
-                  key={img.src}
-                  className="group relative aspect-[4/5] overflow-hidden rounded-xl border border-border bg-surface"
-                >
-                  <Image
-                    src={img.src}
-                    alt={img.alt}
-                    fill
-                    sizes="(min-width: 1024px) 33vw, 50vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-110"
-                  />
-                  <div
-                    className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-                    aria-hidden
-                  />
-                </div>
-              ))}
-            </div>
-          </Container>
-        </section>
-      )}
-
       {/* Materials + specs */}
-      <section className="border-t border-border">
+      <section>
         <Container className="py-20 sm:py-24">
-          <div className="grid gap-12 lg:grid-cols-12">
+          <div className="grid gap-14 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <SectionHeading
-                eyebrow={L.materialsEyebrow}
-                title={L.materialsTitle}
-                intro={L.materialsIntro}
-              />
-              <ul className="mt-8 flex flex-wrap gap-2">
+              <Title>{L.materialsTitle}</Title>
+              <ul className="mt-8 space-y-2">
                 {materials.map((m) => (
-                  <li
-                    key={m}
-                    className="rounded-full border border-border bg-surface px-3 py-1.5 text-sm font-medium"
-                  >
+                  <li key={m} className="flex gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-brand" aria-hidden />
                     {m}
                   </li>
                 ))}
               </ul>
             </div>
             <div className="lg:col-span-7">
-              <SectionHeading eyebrow={L.specsEyebrow} title={L.specsTitle} />
-              <dl className="mt-8 divide-y divide-border rounded-xl border border-border bg-surface">
-                {specs.map(({ label, value }) => (
-                  <div
-                    key={label}
-                    className="grid gap-2 px-5 py-4 sm:grid-cols-[1fr_2fr] sm:items-center sm:gap-6"
-                  >
-                    <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">
-                      {label}
-                    </dt>
-                    <dd className="text-base font-medium">{value}</dd>
-                  </div>
-                ))}
-              </dl>
+              <Title>{L.specsTitle}</Title>
+              <table className="mt-8 w-full text-left">
+                <tbody>
+                  {specs.map(({ label, value }) => (
+                    <tr key={label} className="border-b border-border odd:bg-surface">
+                      <th scope="row" className="w-2/5 px-4 py-4 align-top font-semibold">
+                        {label}
+                      </th>
+                      <td className="px-4 py-4 text-muted">{value}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         </Container>
       </section>
 
-      {/* FAQ */}
       {faq && faq.length > 0 && (
-        <section className="border-t border-border bg-surface">
+        <section className="bg-surface">
           <Container className="py-20 sm:py-24">
-            <div className="mx-auto max-w-2xl text-center">
-              <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-brand">
-                <span className="h-px w-6 bg-brand" /> {L.faqEyebrow}
-              </p>
-              <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
-                {L.faqTitle}
-              </h2>
-              <p className="mt-4 text-base text-muted">{L.faqIntro}</p>
-            </div>
-            <div className="mx-auto mt-12 max-w-3xl space-y-3">
-              {faq.map((item, i) => (
-                <details
-                  key={i}
-                  className="group rounded-xl border border-border bg-background open:border-brand/40 open:shadow-sm"
-                >
-                  <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 sm:p-6">
-                    <span className="text-base font-semibold leading-snug">{item.q}</span>
-                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-soft text-brand transition-transform group-open:rotate-45">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" className="h-3.5 w-3.5">
-                        <line x1="12" y1="5" x2="12" y2="19" />
-                        <line x1="5" y1="12" x2="19" y2="12" />
-                      </svg>
-                    </span>
-                  </summary>
-                  <div className="border-t border-border px-5 pb-5 pt-4 text-sm leading-relaxed text-muted sm:px-6 sm:pb-6">
-                    {item.a}
-                  </div>
-                </details>
-              ))}
-            </div>
+            <Faq title={L.faqTitle} items={faq} />
           </Container>
         </section>
       )}
 
-      {/* Industry-specific closing note */}
       {ctaNote && (
-        <section className="border-t border-border bg-brand-soft">
-          <Container className="py-12">
-            <p className="mx-auto max-w-3xl text-center text-sm leading-relaxed text-foreground">
-              {ctaNote}
-            </p>
-          </Container>
-        </section>
+        <Container className="pt-16">
+          <p className="mx-auto max-w-3xl border-l-4 border-brand pl-5 leading-relaxed text-muted">
+            {ctaNote}
+          </p>
+        </Container>
       )}
 
       <CTASection lang={lang} dict={ctaSectionDict} />

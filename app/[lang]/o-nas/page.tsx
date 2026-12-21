@@ -1,13 +1,125 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { Globe2, Handshake, Sparkles } from "lucide-react";
-import { Container, CTASection, PageHero, SectionHeading } from "../../components/ui";
+import { Container, CTASection, PageHero, PhotoFrame, Title } from "../../components/ui";
 import { getDictionary, getImageDictionary, hasLocale, imgAlt } from "../dictionaries";
 import { alternatesFor, breadcrumbSchema } from "../seo";
 import { Breadcrumbs } from "../../components/Breadcrumbs";
 
-const PILLAR_ICONS = [Handshake, Sparkles, Globe2];
+// Plain copy, facts only (company presentation + register): founded 2016,
+// 14 people, 10 CNC machines, 650+ projects, ISO 9001/14001.
+const T = {
+  sl: {
+    meta: {
+      title: "O nas",
+      description: "MOH je strugarna iz Škofje Loke. Od leta 2016 izdelujemo CNC stružene kose v serijah za stranke v Sloveniji in po EU. 14 ljudi, 10 CNC strojev, ISO 9001 in 14001.",
+    },
+    title: "O nas",
+    intro: "Smo MOH, strugarna iz Škofje Loke. Od leta 2016 izdelujemo stružene kose v serijah za stranke v Sloveniji in po Evropi.",
+    wordTitle: "Beseda direktorja",
+    word: [
+      "MOH sem začel z mislijo, da mora biti dober kos predvsem ponovljiv. Prvi kos je lahko narediti, težje je narediti deset tisoč enakih. Na tem gradimo še danes.",
+      "Nismo največji in to tudi ni naš cilj. Želimo biti dobavitelj, ki ga stranka pokliče, ker ve, da bo kos prišel pravi in pravočasno.",
+    ],
+    role: "direktor",
+    facts: [
+      ["2016", "leto ustanovitve"],
+      ["14", "zaposlenih"],
+      ["10", "CNC strojev"],
+      ["650+", "zaključenih projektov"],
+    ],
+    howTitle: "Kako delamo",
+    how: [
+      ["Serije, ki se ponavljajo", "Najbolje se znajdemo pri kosih, ki jih stranka naroča vsak mesec. Program, orodja in kontrola so pripravljeni enkrat, potem pa vsaka dobava teče enako."],
+      ["Odkrito o tem, kaj zmoremo", "Posameznih kosov in prototipov ne delamo. Če kos ni za nas, vam to povemo takoj, namesto da bi čakali na ponudbo."],
+      ["Kontrola v lastni hiši", "Kose merimo v lastni merilnici in jih dobavimo z merilnim protokolom. Sistem vodenja je certificiran po ISO 9001 in ISO 14001."],
+    ],
+    hallTitle: "Naša hala",
+  },
+  en: {
+    meta: {
+      title: "About us",
+      description: "MOH is a turning shop in Škofja Loka, Slovenia. Since 2016 we have been making CNC turned parts in series for customers in Slovenia and across the EU. 14 people, 10 CNC machines, ISO 9001 and 14001.",
+    },
+    title: "About us",
+    intro: "We are MOH, a turning shop in Škofja Loka, Slovenia. Since 2016 we have been making turned parts in series for customers in Slovenia and across Europe.",
+    wordTitle: "A word from the director",
+    word: [
+      "I started MOH with the idea that a good part must above all be repeatable. Making the first part is easy; making ten thousand identical ones is harder. That is still what we build on today.",
+      "We are not the biggest and that is not our goal. We want to be the supplier a customer calls because they know the part will arrive right and on time.",
+    ],
+    role: "managing director",
+    facts: [
+      ["2016", "founded"],
+      ["14", "employees"],
+      ["10", "CNC machines"],
+      ["650+", "completed projects"],
+    ],
+    howTitle: "How we work",
+    how: [
+      ["Repeat series", "We are at our best with parts the customer orders every month. Program, tools and inspection are set up once, and every delivery after that runs the same way."],
+      ["Honest about what we can do", "We do not make single pieces or prototypes. If a part is not for us, we tell you straight away instead of making you wait for a quote."],
+      ["Inspection in-house", "Parts are measured in our own inspection room and delivered with a measurement report. Our management system is certified to ISO 9001 and ISO 14001."],
+    ],
+    hallTitle: "Our hall",
+  },
+  de: {
+    meta: {
+      title: "Über uns",
+      description: "MOH ist eine Dreherei in Škofja Loka, Slowenien. Seit 2016 fertigen wir CNC-Drehteile in Serie für Kunden in Slowenien und in der EU. 14 Mitarbeiter, 10 CNC-Maschinen, ISO 9001 und 14001.",
+    },
+    title: "Über uns",
+    intro: "Wir sind MOH, eine Dreherei in Škofja Loka, Slowenien. Seit 2016 fertigen wir Drehteile in Serie für Kunden in Slowenien und ganz Europa.",
+    wordTitle: "Ein Wort vom Geschäftsführer",
+    word: [
+      "Ich habe MOH mit dem Gedanken gegründet, dass ein gutes Teil vor allem wiederholbar sein muss. Das erste Teil ist leicht, zehntausend gleiche sind schwerer. Darauf bauen wir bis heute.",
+      "Wir sind nicht die Größten und wollen es auch nicht sein. Wir wollen der Lieferant sein, den ein Kunde anruft, weil er weiß, dass das Teil richtig und pünktlich kommt.",
+    ],
+    role: "Geschäftsführer",
+    facts: [
+      ["2016", "gegründet"],
+      ["14", "Mitarbeiter"],
+      ["10", "CNC-Maschinen"],
+      ["650+", "abgeschlossene Projekte"],
+    ],
+    howTitle: "Wie wir arbeiten",
+    how: [
+      ["Wiederkehrende Serien", "Am besten sind wir bei Teilen, die der Kunde jeden Monat bestellt. Programm, Werkzeuge und Prüfung werden einmal eingerichtet, danach läuft jede Lieferung gleich."],
+      ["Offen darüber, was wir können", "Einzelteile und Prototypen fertigen wir nicht. Wenn ein Teil nicht zu uns passt, sagen wir es sofort, statt Sie auf ein Angebot warten zu lassen."],
+      ["Prüfung im eigenen Haus", "Die Teile werden in unserem eigenen Messraum geprüft und mit Messprotokoll geliefert. Unser Managementsystem ist nach ISO 9001 und ISO 14001 zertifiziert."],
+    ],
+    hallTitle: "Unsere Halle",
+  },
+  it: {
+    meta: {
+      title: "Chi siamo",
+      description: "MOH è un'officina di tornitura a Škofja Loka, Slovenia. Dal 2016 produciamo pezzi torniti CNC in serie per clienti in Slovenia e nell'UE. 14 persone, 10 macchine CNC, ISO 9001 e 14001.",
+    },
+    title: "Chi siamo",
+    intro: "Siamo MOH, un'officina di tornitura a Škofja Loka, in Slovenia. Dal 2016 produciamo pezzi torniti in serie per clienti in Slovenia e in tutta Europa.",
+    wordTitle: "Una parola dal direttore",
+    word: [
+      "Ho fondato MOH con l'idea che un buon pezzo debba essere prima di tutto ripetibile. Fare il primo pezzo è facile, farne diecimila uguali è più difficile. Su questo costruiamo ancora oggi.",
+      "Non siamo i più grandi e non è il nostro obiettivo. Vogliamo essere il fornitore che il cliente chiama perché sa che il pezzo arriverà giusto e puntuale.",
+    ],
+    role: "direttore",
+    facts: [
+      ["2016", "anno di fondazione"],
+      ["14", "dipendenti"],
+      ["10", "macchine CNC"],
+      ["650+", "progetti conclusi"],
+    ],
+    howTitle: "Come lavoriamo",
+    how: [
+      ["Serie ripetitive", "Diamo il meglio con pezzi che il cliente ordina ogni mese. Programma, utensili e controllo si preparano una volta, poi ogni consegna procede allo stesso modo."],
+      ["Chiari su ciò che sappiamo fare", "Non realizziamo pezzi singoli né prototipi. Se un pezzo non fa per noi, ve lo diciamo subito invece di farvi aspettare un'offerta."],
+      ["Controllo interno", "I pezzi vengono misurati nella nostra sala metrologica e consegnati con il rapporto di misura. Il nostro sistema di gestione è certificato ISO 9001 e ISO 14001."],
+    ],
+    hallTitle: "Il nostro capannone",
+  },
+} as const;
+
+const HALL = ["/img/hala/hala-2.webp", "/img/galerija/galerija_15.webp", "/img/hala/operater.webp"];
 
 export async function generateMetadata({
   params,
@@ -16,15 +128,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
-  const dict = await getDictionary(lang);
+  const m = T[lang].meta;
   return {
-    title: dict.onas.meta.title,
-    description: dict.onas.meta.description,
+    title: m.title,
+    description: m.description,
     alternates: alternatesFor(lang, "about"),
     openGraph: {
-      title: dict.onas.meta.title,
-      description: dict.onas.meta.description,
-      images: [{ url: "/img/team/ekipa.webp", width: 1600, height: 1067 }],
+      title: m.title,
+      description: m.description,
+      images: [{ url: "/img/hala/hala-1.webp", width: 2400, height: 1800 }],
     },
   };
 }
@@ -38,25 +150,20 @@ export default async function ONasPage({
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const imgDict = await getImageDictionary(lang);
-  const t = dict.onas;
+  const t = T[lang];
 
   const personSchema = {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: t.story.directorName,
-    jobTitle: t.story.directorRole,
+    name: "Matevž Boh",
+    jobTitle: t.role,
     image: "https://www.moh.si/img/team/direktor.webp",
-    worksFor: {
-      "@type": "Organization",
-      name: "MOH",
-      url: "https://www.moh.si",
-    },
+    worksFor: { "@type": "Organization", name: "MOH", url: "https://www.moh.si" },
   };
   const crumbs = [
     { name: dict.nav.home, path: "" },
     { name: dict.nav.about, path: "/o-nas" },
   ];
-  const breadcrumb = breadcrumbSchema(lang, crumbs);
 
   return (
     <>
@@ -66,153 +173,88 @@ export default async function ONasPage({
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema(lang, crumbs)) }}
       />
       <Breadcrumbs lang={lang} items={crumbs} />
-      <PageHero eyebrow={t.hero.eyebrow} title={t.hero.title} intro={t.hero.intro} />
+      <PageHero
+        title={t.title}
+        intro={t.intro}
+        image="/img/hala/hala-1.webp"
+        imageAlt={imgAlt("/img/hala/hala-1.webp", imgDict)}
+        position="object-[center_55%]"
+      />
 
-      {/* STORY */}
+      {/* Director — photo exists only at 575x380, shown no larger */}
       <section>
         <Container className="py-20 sm:py-24">
-          <div className="grid items-start gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <SectionHeading eyebrow={t.story.eyebrow} title={t.story.title} />
-              <div className="mt-6 space-y-5 text-base leading-relaxed text-muted">
-                {t.story.paragraphs.map((p, i) => (
-                  <p key={i}>{p}</p>
+          <div className="grid items-center gap-14 lg:grid-cols-[1fr_575px]">
+            <div>
+              <Title>{t.wordTitle}</Title>
+              <div className="mt-6 space-y-5 text-lg leading-relaxed text-muted">
+                {t.word.map((p) => (
+                  <p key={p}>{p}</p>
                 ))}
               </div>
+              <p className="mt-6">
+                <span className="font-semibold">Matevž Boh</span>, {t.role}
+              </p>
             </div>
-            <div className="lg:col-span-5">
-              <div className="max-w-xs">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-xl border border-border bg-surface">
-                  <Image
-                    src="/img/team/direktor.webp"
-                    alt={`${t.story.directorName} — ${t.story.directorRole} MOH`}
-                    fill
-                    sizes="(min-width: 1024px) 320px, 80vw"
-                    className="object-cover"
-                  />
-                </div>
-                <div className="mt-5">
-                  <p className="text-base font-semibold">{t.story.directorName}</p>
-                  <p className="mt-1 text-xs font-medium uppercase tracking-[0.18em] text-muted">
-                    {t.story.directorRole}
-                  </p>
-                </div>
+            <div className="mx-auto w-full max-w-[575px]">
+              <PhotoFrame
+                src="/img/team/direktor.webp"
+                alt={`Matevž Boh, ${t.role}`}
+                aspect="aspect-[575/380]"
+                position="object-top"
+                sizes="(min-width: 640px) 575px, 100vw"
+              />
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <section className="bg-black text-white">
+        <Container>
+          <dl className="grid grid-cols-2 py-12 lg:grid-cols-4">
+            {t.facts.map(([v, l]) => (
+              <div key={l} className="flex flex-col-reverse py-4 text-center">
+                <dt className="mt-1 text-sm text-white/70">{l}</dt>
+                <dd className="text-4xl font-bold">{v}</dd>
               </div>
-            </div>
-          </div>
-        </Container>
-      </section>
-
-      {/* TEAM */}
-      <section className="border-t border-border bg-surface">
-        <Container className="py-20 sm:py-24">
-          <SectionHeading
-            eyebrow={t.team.eyebrow}
-            title={t.team.title}
-            intro={t.team.intro}
-            center
-          />
-          <div className="relative mx-auto mt-12 aspect-[3/2] max-w-2xl overflow-hidden rounded-2xl border border-border bg-background">
-            <Image
-              src="/img/team/ekipa.webp"
-              alt={imgAlt("/img/team/ekipa.webp", imgDict)}
-              fill
-              sizes="(min-width: 768px) 672px, 90vw"
-              className="object-cover"
-            />
-          </div>
-        </Container>
-      </section>
-
-      {/* PILLARS */}
-      <section className="border-t border-border">
-        <Container className="py-20 sm:py-24">
-          <SectionHeading
-            eyebrow={t.pillars.eyebrow}
-            title={t.pillars.title}
-            intro={t.pillars.intro}
-            center
-          />
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {t.pillars.items.map((item, i) => {
-              const Icon = PILLAR_ICONS[i];
-              return (
-                <div
-                  key={item.title}
-                  className="rounded-xl border border-border bg-background p-6"
-                >
-                  <Icon className="h-6 w-6 text-foreground" />
-                  <h3 className="mt-5 text-base font-semibold">{item.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">{item.body}</p>
-                </div>
-              );
-            })}
-          </div>
-        </Container>
-      </section>
-
-      {/* EXPERTISE */}
-      <section className="border-t border-border bg-surface">
-        <Container className="py-16 sm:py-20">
-          <SectionHeading
-            eyebrow={t.expertise.eyebrow}
-            title={t.expertise.title}
-            center
-          />
-          <ul className="mx-auto mt-10 flex max-w-4xl flex-wrap justify-center gap-2.5">
-            {t.expertise.items.map((item) => (
-              <li
-                key={item}
-                className="rounded-full border border-border bg-background px-4 py-2 text-sm font-medium"
-              >
-                {item}
-              </li>
             ))}
-          </ul>
+          </dl>
         </Container>
       </section>
 
-      {/* FACTS */}
-      <section className="border-t border-border">
+      <section>
         <Container className="py-20 sm:py-24">
-          <div className="grid gap-8 rounded-2xl border border-border bg-background p-8 sm:p-12 lg:grid-cols-3">
-            <div>
-              <p className="font-mono text-xs uppercase tracking-widest text-muted">
-                {t.facts.presenceLabel}
-              </p>
-              <p className="mt-3 text-4xl font-semibold tracking-tight sm:text-5xl">
-                {t.facts.presenceValue}
-              </p>
-              <p className="mt-2 text-sm text-muted">{t.facts.presenceBody}</p>
-            </div>
-            <div>
-              <p className="font-mono text-xs uppercase tracking-widest text-muted">
-                {t.facts.positionLabel}
-              </p>
-              <p className="mt-3 text-4xl font-semibold tracking-tight sm:text-5xl">
-                {t.facts.positionValue}
-              </p>
-              <p className="mt-2 text-sm text-muted">{t.facts.positionBody}</p>
-            </div>
-            <div>
-              <p className="font-mono text-xs uppercase tracking-widest text-muted">
-                {t.facts.marketsLabel}
-              </p>
-              <ul className="mt-3 flex flex-wrap gap-2">
-                {t.facts.countries.map((c) => (
-                  <li
-                    key={c}
-                    className="rounded-full border border-border bg-surface px-3 py-1 text-sm"
-                  >
-                    {c}
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-3 text-sm text-muted">{t.facts.marketsBody}</p>
-            </div>
+          <Title center>{t.howTitle}</Title>
+          <div className="mt-14 grid gap-10 md:grid-cols-3">
+            {t.how.map(([title, body]) => (
+              <div key={title} className="border-t-4 border-brand pt-6">
+                <h3 className="text-xl font-bold">{title}</h3>
+                <p className="mt-3 leading-relaxed text-muted">{body}</p>
+              </div>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      <section className="bg-surface">
+        <Container className="py-20 sm:py-24">
+          <Title center>{t.hallTitle}</Title>
+          <div className="mt-14 grid gap-4 sm:grid-cols-3">
+            {HALL.map((src) => (
+              <div key={src} className="relative aspect-[4/3] overflow-hidden">
+                <Image
+                  src={src}
+                  alt={imgAlt(src, imgDict)}
+                  fill
+                  quality={85}
+                  sizes="(min-width: 640px) 33vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+            ))}
           </div>
         </Container>
       </section>
