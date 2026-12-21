@@ -27,11 +27,11 @@ const MACHINES = [
 
 // Only photos taken in our own shop.
 const GALLERY = [
-  { src: "/img/galerija/galerija_3.webp", className: "col-span-2 row-span-2" },
+  { src: "/img/hala/hala-1.webp", className: "col-span-2 row-span-2" },
+  { src: "/img/hala/lynx-robot-2.webp", className: "" },
   { src: "/img/galerija/galerija_8.webp", className: "" },
+  { src: "/img/galerija/galerija_3.webp", className: "" },
   { src: "/img/galerija/galerija_4.webp", className: "" },
-  { src: "/img/galerija/galerija_7.webp", className: "" },
-  { src: "/img/galerija/galerija_5.webp", className: "" },
 ];
 
 function SectionHead({
@@ -190,11 +190,12 @@ export default async function HomePage({
       {/* Full-bleed shop photo */}
       <section className="relative h-[46vh] min-h-[320px] overflow-hidden bg-slate-900">
         <Image
-          src="/img/galerija/galerija_6.webp"
-          alt={imgAlt("/img/galerija/galerija_6.webp", imgDict)}
+          src="/img/hala/lynx-robot.webp"
+          alt={imgAlt("/img/hala/lynx-robot.webp", imgDict)}
           fill
+          quality={85}
           sizes="100vw"
-          className="object-cover object-[center_22%]"
+          className="object-cover object-[center_45%]"
         />
       </section>
 
@@ -254,34 +255,39 @@ export default async function HomePage({
       <section className="bg-slate-950 text-white">
         <Container className="py-20 sm:py-28">
           <SectionHead index="04" label={h.people.label} title={h.people.title} dark />
-          <div className="mt-12 grid gap-8 lg:grid-cols-12">
-            <figure className="lg:col-span-4">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-slate-800">
+          {/* Both photos exist only at 575x380 — shown no larger than that so they stay sharp. */}
+          <div className="mt-12 grid items-end gap-10 lg:grid-cols-12">
+            <figure className="lg:col-span-5">
+              <blockquote className="text-2xl leading-snug text-white sm:text-3xl">
+                &bdquo;{h.people.quote}&ldquo;
+              </blockquote>
+              <figcaption className="mt-6 flex items-center gap-4">
                 <Image
                   src="/img/team/direktor.webp"
                   alt={`${h.people.name}, ${h.people.role}`}
-                  fill
-                  sizes="(min-width: 1024px) 30vw, 100vw"
-                  className="object-cover object-top"
+                  width={575}
+                  height={380}
+                  quality={85}
+                  sizes="112px"
+                  className="h-20 w-28 rounded-md object-cover object-top"
                 />
-              </div>
-              <blockquote className="mt-6 text-xl leading-snug text-white">
-                &bdquo;{h.people.quote}&ldquo;
-              </blockquote>
-              <figcaption className="mt-3 font-mono text-xs uppercase tracking-[0.1em] text-white/60">
-                {h.people.name}, {h.people.role}
+                <span className="font-mono text-xs uppercase tracking-[0.1em] text-white/60">
+                  {h.people.name}
+                  <br />
+                  {h.people.role}
+                </span>
               </figcaption>
             </figure>
-            <figure className="lg:col-span-8">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-md bg-slate-800 lg:aspect-auto lg:h-full lg:min-h-[480px]">
-                <Image
-                  src="/img/team/ekipa.webp"
-                  alt={h.people.teamCaption}
-                  fill
-                  sizes="(min-width: 1024px) 60vw, 100vw"
-                  className="object-cover object-[center_15%]"
-                />
-              </div>
+            <figure className="lg:col-span-7 lg:justify-self-end">
+              <Image
+                src="/img/team/ekipa.webp"
+                alt={h.people.teamCaption}
+                width={575}
+                height={380}
+                quality={85}
+                sizes="(min-width: 640px) 575px, 100vw"
+                className="w-full max-w-[575px] rounded-md"
+              />
               <figcaption className="mt-3 text-sm text-white/60">
                 {h.people.teamCaption}
               </figcaption>
@@ -327,6 +333,7 @@ export default async function HomePage({
                   src={src}
                   alt={imgAlt(src, imgDict)}
                   fill
+                  quality={85}
                   sizes="(min-width: 1024px) 25vw, 50vw"
                   className="object-cover"
                 />
