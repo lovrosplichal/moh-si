@@ -28,5 +28,15 @@
   "lynx-robot": "Tornio Doosan Lynx 2100LSY con carico robotizzato in MOH",
   "lynx-robot-2": "Robot che carica i grezzi in un tornio Doosan Lynx in MOH",
   "hala-1": "Capannone produttivo MOH a Škofja Loka con torni CNC",
-  "hala-2": "Fila di torni CNC nel capannone produttivo MOH"
+  "hala-2": "Fila di torni CNC nel capannone produttivo MOH",
+  "puma-dnt2600": "Doosan Puma DNT 2600 in MOH",
+  "lynx-2600sy": "Doosan Lynx 2600SY in MOH",
+  "puma-tt1300syy": "Doosan Puma TT1300SYY in MOH",
+  "puma-tt1500sy": "Doosan Puma TT1500SY in MOH",
+  "brother-speedio": "Brother Speedio in MOH",
+  "podajalniki-palic": "Torni con caricatori di barre per tornitura in serie automatizzata in MOH",
+  "notranjost-struznice": "Interno di un tornio CNC con torretta e utensili in MOH",
+  "galerija_11": "Portautensili pronti per l'attrezzaggio di una macchina CNC in MOH",
+  "galerija_12": "Operatore con robot collaborativo a una macchina CNC in MOH",
+  "galerija_14": "Area di lavoro di un tornio CNC durante la lavorazione in MOH"
 }

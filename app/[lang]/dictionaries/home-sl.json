@@ -8,31 +8,77 @@
     "ctaSecondary": "Strojni park"
   },
   "specs": [
-    { "value": "Ø82", "unit": "mm", "label": "s palice, avtomatsko" },
-    { "value": "Ø220", "unit": "mm", "label": "v vpenjalni glavi" },
-    { "value": "10", "unit": "", "label": "CNC strojev" },
-    { "value": "48", "unit": "h", "label": "do cene in roka" },
-    { "value": "650+", "unit": "", "label": "zaključenih projektov" },
-    { "value": "ISO", "unit": "", "label": "9001 · 14001" }
+    {
+      "value": "Ø82",
+      "unit": "mm",
+      "label": "s palice, avtomatsko"
+    },
+    {
+      "value": "Ø220",
+      "unit": "mm",
+      "label": "v vpenjalni glavi"
+    },
+    {
+      "value": "10",
+      "unit": "",
+      "label": "CNC strojev"
+    },
+    {
+      "value": "48",
+      "unit": "h",
+      "label": "do cene in roka"
+    },
+    {
+      "value": "650+",
+      "unit": "",
+      "label": "zaključenih projektov"
+    },
+    {
+      "value": "ISO",
+      "unit": "",
+      "label": "9001 · 14001"
+    }
   ],
   "work": {
     "label": "Kaj delamo",
     "title": "Struženi kosi v serijah, ki se ponavljajo.",
     "body": "Nismo delavnica za posamezne kose. Naša proizvodnja je postavljena za kose, ki jih stranka naroča vsak mesec ali vsak teden — z istim programom, istimi orodji in isto kontrolo, da je deseti tisoči kos enak prvemu.",
     "rows": [
-      { "k": "Tipični kosi", "v": "puše, gredi, zatiči, osi, distančniki, priključki, matice" },
-      { "k": "Materiali", "v": "jeklo, nerjavno jeklo, medenina, aluminij, titan" },
-      { "k": "Velikost serij", "v": "od 500 do 150.000+ kosov na leto" },
-      { "k": "Tehnologija", "v": "dvovretenske stružnice, Y-os, gnana orodja, obdelava v eni vpetosti" },
-      { "k": "Kontrola", "v": "merilni protokoli, sledljivost materiala, certifikati materiala" },
-      { "k": "Sistem vodenja", "v": "ISO 9001 in ISO 14001" }
+      {
+        "k": "Tipični kosi",
+        "v": "puše, gredi, zatiči, osi, distančniki, priključki, matice"
+      },
+      {
+        "k": "Materiali",
+        "v": "jeklo, nerjavno jeklo, medenina, aluminij, titan"
+      },
+      {
+        "k": "Velikost serij",
+        "v": "od 500 do 150.000+ kosov na leto"
+      },
+      {
+        "k": "Tehnologija",
+        "v": "dvovretenske stružnice, Y-os, gnana orodja, obdelava v eni vpetosti"
+      },
+      {
+        "k": "Kontrola",
+        "v": "merilni protokoli, sledljivost materiala, certifikati materiala"
+      },
+      {
+        "k": "Sistem vodenja",
+        "v": "ISO 9001 in ISO 14001"
+      }
     ]
   },
   "machines": {
     "label": "Strojni park",
     "title": "Deset strojev, večinoma Doosan.",
     "body": "Več dvovretenskih stružnic in stružnic z Y-osjo dela iste družine kosov, zato lahko isti kos teče na več strojih hkrati.",
-    "cols": { "code": "Oznaka", "machine": "Stroj", "type": "Vrsta" },
+    "cols": {
+      "code": "Oznaka",
+      "machine": "Stroj",
+      "type": "Vrsta"
+    },
     "types": {
       "twin": "dvovretenska stružnica",
       "twinY": "dvovretenska stružnica, Y-os",
@@ -41,16 +87,29 @@
       "turning": "stružnica",
       "vertical": "vertikalna stružnica",
       "milling": "obdelovalni center (rezkanje)"
-    }
+    },
+    "barFeeders": "Podajalniki palic"
   },
   "process": {
     "label": "Kako poteka",
     "title": "Od risbe do redne dobave.",
     "steps": [
-      { "t": "Risba in količina", "b": "Pošljete risbo (PDF ali STEP) in pričakovano letno količino." },
-      { "t": "Cena in rok v 48 h", "b": "Izračunamo čas na stroju in material ter vam pošljemo ponudbo." },
-      { "t": "Vzorci", "b": "Izdelamo prve kose z merilnim protokolom za vašo potrditev." },
-      { "t": "Serija", "b": "Redne dobave po dogovoru — tedensko ali mesečno, z dobavnico in merilnim poročilom." }
+      {
+        "t": "Risba in količina",
+        "b": "Pošljete risbo (PDF ali STEP) in pričakovano letno količino."
+      },
+      {
+        "t": "Cena in rok v 48 h",
+        "b": "Izračunamo čas na stroju in material ter vam pošljemo ponudbo."
+      },
+      {
+        "t": "Vzorci",
+        "b": "Izdelamo prve kose z merilnim protokolom za vašo potrditev."
+      },
+      {
+        "t": "Serija",
+        "b": "Redne dobave po dogovoru — tedensko ali mesečno, z dobavnico in merilnim poročilom."
+      }
     ]
   },
   "people": {
@@ -65,13 +124,32 @@
     "label": "Za koga delamo",
     "title": "Panoge",
     "items": [
-      { "slug": "avtomobilska", "t": "Avtomobilska industrija", "b": "Serijski kosi za Tier 1 dobavitelje — iz palic in finišne operacije na odkovkih." },
-      { "slug": "motorsport", "t": "Motorsport", "b": "Puše, gredi in aluminijasti kosi za zahtevne performance aplikacije." },
-      { "slug": "hidravlika", "t": "Hidravlika", "b": "Spojke, bati in matice iz nerjavnega jekla za hidravlične sklope." },
-      { "slug": "dekorativni", "t": "Okovje in arhitektura", "b": "Rozete, distančniki in komponente kljuk iz nerjavnega jekla." }
+      {
+        "slug": "avtomobilska",
+        "t": "Avtomobilska industrija",
+        "b": "Serijski kosi za Tier 1 dobavitelje — iz palic in finišne operacije na odkovkih."
+      },
+      {
+        "slug": "motorsport",
+        "t": "Motorsport",
+        "b": "Puše, gredi in aluminijasti kosi za zahtevne performance aplikacije."
+      },
+      {
+        "slug": "hidravlika",
+        "t": "Hidravlika",
+        "b": "Spojke, bati in matice iz nerjavnega jekla za hidravlične sklope."
+      },
+      {
+        "slug": "dekorativni",
+        "t": "Okovje in arhitektura",
+        "b": "Rozete, distančniki in komponente kljuk iz nerjavnega jekla."
+      }
     ]
   },
-  "gallery": { "label": "Proizvodnja", "title": "Tako izgleda pri nas." },
+  "gallery": {
+    "label": "Proizvodnja",
+    "title": "Tako izgleda pri nas."
+  },
   "contact": {
     "title": "Imate kos v seriji?",
     "body": "Pošljite risbo in letno količino. Ceno in rok dobite v 48 urah.",

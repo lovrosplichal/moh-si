@@ -8,31 +8,77 @@
     "ctaSecondary": "Parco macchine"
   },
   "specs": [
-    { "value": "Ø82", "unit": "mm", "label": "da barra, automatizzato" },
-    { "value": "Ø220", "unit": "mm", "label": "in autocentrante" },
-    { "value": "10", "unit": "", "label": "macchine CNC" },
-    { "value": "48", "unit": "h", "label": "per prezzo e consegna" },
-    { "value": "650+", "unit": "", "label": "progetti completati" },
-    { "value": "ISO", "unit": "", "label": "9001 · 14001" }
+    {
+      "value": "Ø82",
+      "unit": "mm",
+      "label": "da barra, automatizzato"
+    },
+    {
+      "value": "Ø220",
+      "unit": "mm",
+      "label": "in autocentrante"
+    },
+    {
+      "value": "10",
+      "unit": "",
+      "label": "macchine CNC"
+    },
+    {
+      "value": "48",
+      "unit": "h",
+      "label": "per prezzo e consegna"
+    },
+    {
+      "value": "650+",
+      "unit": "",
+      "label": "progetti completati"
+    },
+    {
+      "value": "ISO",
+      "unit": "",
+      "label": "9001 · 14001"
+    }
   ],
   "work": {
     "label": "Cosa facciamo",
     "title": "Pezzi torniti in serie ricorrenti.",
     "body": "Non siamo un'officina per pezzi singoli. La nostra produzione è organizzata per pezzi che i clienti ordinano ogni mese o ogni settimana — stesso programma, stessi utensili, stesso controllo, così il decimillesimo pezzo è uguale al primo.",
     "rows": [
-      { "k": "Pezzi tipici", "v": "boccole, alberi, perni, assi, distanziali, raccordi, dadi" },
-      { "k": "Materiali", "v": "acciaio, acciaio inox, ottone, alluminio, titanio" },
-      { "k": "Dimensione dei lotti", "v": "da 500 a oltre 150.000 pezzi all'anno" },
-      { "k": "Tecnologia", "v": "torni bimandrino, asse Y, utensili motorizzati, lavorazione in un unico piazzamento" },
-      { "k": "Controllo", "v": "rapporti di misura, tracciabilità del materiale, certificati del materiale" },
-      { "k": "Sistema di gestione", "v": "ISO 9001 e ISO 14001" }
+      {
+        "k": "Pezzi tipici",
+        "v": "boccole, alberi, perni, assi, distanziali, raccordi, dadi"
+      },
+      {
+        "k": "Materiali",
+        "v": "acciaio, acciaio inox, ottone, alluminio, titanio"
+      },
+      {
+        "k": "Dimensione dei lotti",
+        "v": "da 500 a oltre 150.000 pezzi all'anno"
+      },
+      {
+        "k": "Tecnologia",
+        "v": "torni bimandrino, asse Y, utensili motorizzati, lavorazione in un unico piazzamento"
+      },
+      {
+        "k": "Controllo",
+        "v": "rapporti di misura, tracciabilità del materiale, certificati del materiale"
+      },
+      {
+        "k": "Sistema di gestione",
+        "v": "ISO 9001 e ISO 14001"
+      }
     ]
   },
   "machines": {
     "label": "Parco macchine",
     "title": "Dieci macchine, per lo più Doosan.",
     "body": "Diversi torni bimandrino e con asse Y lavorano le stesse famiglie di pezzi, quindi un pezzo può girare su più macchine contemporaneamente.",
-    "cols": { "code": "Codice", "machine": "Macchina", "type": "Tipo" },
+    "cols": {
+      "code": "Codice",
+      "machine": "Macchina",
+      "type": "Tipo"
+    },
     "types": {
       "twin": "tornio bimandrino",
       "twinY": "tornio bimandrino, asse Y",
@@ -41,16 +87,29 @@
       "turning": "tornio",
       "vertical": "tornio verticale",
       "milling": "centro di lavoro (fresatura)"
-    }
+    },
+    "barFeeders": "Caricatori di barre"
   },
   "process": {
     "label": "Come funziona",
     "title": "Dal disegno alla fornitura regolare.",
     "steps": [
-      { "t": "Disegno e quantità", "b": "Inviate il disegno (PDF o STEP) e la quantità annua prevista." },
-      { "t": "Prezzo e tempi in 48 h", "b": "Calcoliamo tempo macchina e materiale e vi inviamo l'offerta." },
-      { "t": "Campioni", "b": "Produciamo i primi pezzi con rapporto di misura per la vostra approvazione." },
-      { "t": "Serie", "b": "Consegne regolari come concordato — settimanali o mensili, con DDT e rapporto di controllo." }
+      {
+        "t": "Disegno e quantità",
+        "b": "Inviate il disegno (PDF o STEP) e la quantità annua prevista."
+      },
+      {
+        "t": "Prezzo e tempi in 48 h",
+        "b": "Calcoliamo tempo macchina e materiale e vi inviamo l'offerta."
+      },
+      {
+        "t": "Campioni",
+        "b": "Produciamo i primi pezzi con rapporto di misura per la vostra approvazione."
+      },
+      {
+        "t": "Serie",
+        "b": "Consegne regolari come concordato — settimanali o mensili, con DDT e rapporto di controllo."
+      }
     ]
   },
   "people": {
@@ -65,13 +124,32 @@
     "label": "Per chi lavoriamo",
     "title": "Settori",
     "items": [
-      { "slug": "avtomobilska", "t": "Automotive", "b": "Pezzi in serie per fornitori Tier 1 — da barra e finitura su forgiati." },
-      { "slug": "motorsport", "t": "Motorsport", "b": "Boccole, alberi e pezzi in alluminio per applicazioni ad alte prestazioni." },
-      { "slug": "hidravlika", "t": "Oleodinamica", "b": "Raccordi, pistoni e ghiere in inox per gruppi oleodinamici." },
-      { "slug": "dekorativni", "t": "Ferramenta e architettura", "b": "Rosette, distanziali e componenti per maniglie in inox." }
+      {
+        "slug": "avtomobilska",
+        "t": "Automotive",
+        "b": "Pezzi in serie per fornitori Tier 1 — da barra e finitura su forgiati."
+      },
+      {
+        "slug": "motorsport",
+        "t": "Motorsport",
+        "b": "Boccole, alberi e pezzi in alluminio per applicazioni ad alte prestazioni."
+      },
+      {
+        "slug": "hidravlika",
+        "t": "Oleodinamica",
+        "b": "Raccordi, pistoni e ghiere in inox per gruppi oleodinamici."
+      },
+      {
+        "slug": "dekorativni",
+        "t": "Ferramenta e architettura",
+        "b": "Rosette, distanziali e componenti per maniglie in inox."
+      }
     ]
   },
-  "gallery": { "label": "Produzione", "title": "Ecco come lavoriamo." },
+  "gallery": {
+    "label": "Produzione",
+    "title": "Ecco come lavoriamo."
+  },
   "contact": {
     "title": "Avete un pezzo in serie?",
     "body": "Inviate disegno e quantità annua. Prezzo e tempi di consegna entro 48 ore.",

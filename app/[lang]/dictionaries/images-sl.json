@@ -28,5 +28,15 @@
   "lynx-robot": "Stružnica Doosan Lynx 2100LSY z robotom za nalaganje kosov v proizvodnji MOH",
   "lynx-robot-2": "Robot nalaga surovce v stružnico Doosan Lynx v MOH",
   "hala-1": "Proizvodna hala MOH v Škofji Loki s CNC stružnicami",
-  "hala-2": "Vrsta CNC stružnic v proizvodni hali MOH"
+  "hala-2": "Vrsta CNC stružnic v proizvodni hali MOH",
+  "puma-dnt2600": "Doosan Puma DNT 2600 v proizvodnji MOH",
+  "lynx-2600sy": "Doosan Lynx 2600SY v proizvodnji MOH",
+  "puma-tt1300syy": "Doosan Puma TT1300SYY v proizvodnji MOH",
+  "puma-tt1500sy": "Doosan Puma TT1500SY v proizvodnji MOH",
+  "brother-speedio": "Brother Speedio v proizvodnji MOH",
+  "podajalniki-palic": "Stružnice s podajalniki palic za avtomatsko serijsko struženje v MOH",
+  "notranjost-struznice": "Notranjost CNC stružnice z revolverjem in orodji v MOH",
+  "galerija_11": "Držala orodij, pripravljena za nastavitev CNC stroja v MOH",
+  "galerija_12": "Operater ob kolaborativnem robotu pri CNC stroju v MOH",
+  "galerija_14": "Delovni prostor CNC stružnice med obdelavo v MOH"
 }

@@ -28,11 +28,21 @@ const MACHINES = [
 // Only photos taken in our own shop.
 const GALLERY = [
   { src: "/img/hala/hala-1.webp", className: "col-span-2 row-span-2" },
+  { src: "/img/galerija/galerija_12.webp", className: "" },
+  { src: "/img/galerija/galerija_11.webp", className: "" },
+  { src: "/img/stroji/notranjost-struznice.webp", className: "" },
   { src: "/img/hala/lynx-robot-2.webp", className: "" },
-  { src: "/img/galerija/galerija_8.webp", className: "" },
-  { src: "/img/galerija/galerija_3.webp", className: "" },
-  { src: "/img/galerija/galerija_4.webp", className: "" },
 ];
+
+// Phone photos of our own machines (Desktop/moh fotografije fabrike, Dec 2026).
+const MACHINE_PHOTOS = [
+  { src: "/img/stroji/puma-dnt2600.webp", name: "Doosan Puma DNT 2600" },
+  { src: "/img/stroji/lynx-2600sy.webp", name: "Doosan Lynx 2600SY" },
+  { src: "/img/stroji/puma-tt1300syy.webp", name: "Doosan Puma TT1300SYY" },
+  { src: "/img/stroji/puma-tt1500sy.webp", name: "Doosan Puma TT1500SY" },
+  { src: "/img/stroji/brother-speedio.webp", name: "Brother Speedio" },
+  { src: "/img/stroji/podajalniki-palic.webp", name: null },
+] as const;
 
 function SectionHead({
   index,
@@ -230,6 +240,23 @@ export default async function HomePage({
               </table>
             </div>
           </div>
+          <ul className="mt-14 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            {MACHINE_PHOTOS.map((m) => (
+              <li key={m.src}>
+                <div className="relative aspect-[3/4] overflow-hidden rounded-md bg-slate-200">
+                  <Image
+                    src={m.src}
+                    alt={imgAlt(m.src, imgDict)}
+                    fill
+                    quality={85}
+                    sizes="(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
+                <p className="mt-2 font-mono text-xs text-muted">{m.name ?? h.machines.barFeeders}</p>
+              </li>
+            ))}
+          </ul>
         </Container>
       </section>
 

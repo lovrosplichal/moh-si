@@ -28,5 +28,15 @@
   "lynx-robot": "Doosan Lynx 2100LSY lathe with robot loading at MOH",
   "lynx-robot-2": "Robot loading blanks into a Doosan Lynx lathe at MOH",
   "hala-1": "MOH production hall in Škofja Loka with CNC lathes",
-  "hala-2": "Row of CNC lathes in the MOH production hall"
+  "hala-2": "Row of CNC lathes in the MOH production hall",
+  "puma-dnt2600": "Doosan Puma DNT 2600 at MOH",
+  "lynx-2600sy": "Doosan Lynx 2600SY at MOH",
+  "puma-tt1300syy": "Doosan Puma TT1300SYY at MOH",
+  "puma-tt1500sy": "Doosan Puma TT1500SY at MOH",
+  "brother-speedio": "Brother Speedio at MOH",
+  "podajalniki-palic": "Lathes with bar feeders for automated series turning at MOH",
+  "notranjost-struznice": "Inside a CNC lathe with turret and tooling at MOH",
+  "galerija_11": "Tool holders prepared for CNC machine setup at MOH",
+  "galerija_12": "Operator with a collaborative robot at a CNC machine at MOH",
+  "galerija_14": "CNC lathe work area during machining at MOH"
 }
