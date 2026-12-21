@@ -1,11 +1,11 @@
 import type { MetadataRoute } from "next";
 import { LOCALES, localizedPath, type Locale, type RouteKey } from "./i18n";
 
-const BASE_URL = "https://moh.si";
+const BASE_URL = "https://www.moh.si";
 // Stable "content last updated" date — bump when site content changes
 // materially. Avoids reporting "modified now" on every crawl, which
 // search engines distrust.
-const LAST_MODIFIED = "2026-05-15";
+const LAST_MODIFIED = "2026-12-21";
 const G = (n: string) => `${BASE_URL}/img/galerija/${n}.webp`;
 
 type Entry = {
@@ -21,9 +21,12 @@ const ROUTES: Entry[] = [
     key: "home",
     priority: 1,
     freq: "monthly",
-    images: ["galerija_2", "galerija_3", "galerija_4", "galerija_7", "galerija_6", "galerija_8"].map(G),
+    images: [
+      `${BASE_URL}/img/hala/hala-1.webp`,
+      ...["galerija_2", "galerija_12", "galerija_11", "galerija_3", "galerija_8"].map(G),
+    ],
   },
-  { key: "services", priority: 0.9, freq: "monthly", images: [G("cnc-cutting"), G("cnc-lathe-shaft")] },
+  { key: "services", priority: 0.9, freq: "monthly", images: [G("galerija_8"), G("galerija_14")] },
   { key: "industries", priority: 0.8, freq: "monthly", images: [G("galerija_4")] },
   { key: "industries", child: "avtomobilska", priority: 0.7, freq: "monthly", images: [G("galerija_4")] },
   { key: "industries", child: "dekorativni", priority: 0.7, freq: "monthly", images: [G("inox-handle-marble")] },
@@ -40,6 +43,7 @@ const ROUTES: Entry[] = [
   { key: "privacy", priority: 0.3, freq: "yearly", images: [] },
   { key: "terms", priority: 0.3, freq: "yearly", images: [] },
   { key: "imprint", priority: 0.3, freq: "yearly", images: [] },
+  { key: "projects", priority: 0.3, freq: "yearly", images: [] },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

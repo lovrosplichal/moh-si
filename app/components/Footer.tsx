@@ -21,6 +21,13 @@ type FooterDict = {
   legal: { privacyLink: string; termsLink: string; imprintLink: string };
 };
 
+const EU_PROJECTS_LABEL: Record<string, string> = {
+  sl: "EU projekti",
+  en: "EU projects",
+  de: "EU-Projekte",
+  it: "Progetti UE",
+};
+
 function LinkedInIcon({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
@@ -101,6 +108,9 @@ export function Footer({ lang, dict }: { lang: string; dict: FooterDict }) {
             </Link>
             <Link href={localizedPath(lang, "imprint")} className="hover:text-foreground">
               {dict.legal.imprintLink}
+            </Link>
+            <Link href={localizedPath(lang, "projects")} className="hover:text-foreground">
+              {EU_PROJECTS_LABEL[lang] ?? EU_PROJECTS_LABEL.sl}
             </Link>
           </div>
           <p>{dict.footer.precisionEu}</p>

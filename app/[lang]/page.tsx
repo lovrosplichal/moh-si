@@ -83,7 +83,7 @@ export default async function HomePage({
     name: `${h.gallery.title} — MOH`,
     associatedMedia: GALLERY.map(({ src }) => ({
       "@type": "ImageObject",
-      contentUrl: `https://moh.si${src}`,
+      contentUrl: `https://www.moh.si${src}`,
       caption: imgAlt(src, imgDict),
       creditText: "MOH d.o.o.",
     })),

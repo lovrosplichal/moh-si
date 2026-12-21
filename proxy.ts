@@ -9,6 +9,26 @@ import {
   type RouteKey,
 } from "./app/i18n";
 
+const LEGACY: Record<string, { key: RouteKey; hash?: string }> = {
+  "strojni-park": { key: "home", hash: "strojni-park" },
+  "machine-fleet": { key: "home", hash: "strojni-park" },
+  maschinenpark: { key: "home", hash: "strojni-park" },
+  "kontrola-kakovosti": { key: "quality" },
+  "quality-control": { key: "quality" },
+  qualitatskontrolle: { key: "quality" },
+  "uber-uns": { key: "about" },
+  trgovina: { key: "home" },
+  shop: { key: "home" },
+  laden: { key: "home" },
+  categories: { key: "home" },
+  tags: { key: "home" },
+  "nov-trajnostno-krozno-naravnan-poslovni-model-1": { key: "projects" },
+  "nov-trajnostno-krozno-naravnan-poslovni-model-2": { key: "projects" },
+  "postavitev-trajnostne-organizacije-podjetja-z-uvedbo-informacijske-podpore": {
+    key: "projects",
+  },
+};
+
 function isSkipped(pathname: string): boolean {
   return (
     pathname.startsWith("/_next") ||
@@ -57,6 +77,17 @@ export function proxy(request: NextRequest) {
   if (rest[0] === "start") {
     const url = request.nextUrl.clone();
     url.pathname = localizedPath(locale, "home");
+    return NextResponse.redirect(url, 308);
+  }
+
+  // Addresses from the old Hugo site (www.moh.si until Dec 2026) that have no
+  // page of the same name here. Permanent redirects keep their Google ranking.
+  const legacy = LEGACY[rest[0]?.replace(/-(en|de)$/, "") ?? ""];
+  if (legacy) {
+    const url = request.nextUrl.clone();
+    url.pathname = localizedPath(locale, legacy.key);
+    url.search = "";
+    url.hash = legacy.hash ?? "";
     return NextResponse.redirect(url, 308);
   }
 

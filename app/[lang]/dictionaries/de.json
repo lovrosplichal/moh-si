@@ -778,7 +778,7 @@
         },
         {
           "title": "Auftragsverarbeiter",
-          "body": "Für die Zustellung des Formulars nutzen wir Resend (Resend, Inc., USA) als vertraglichen Auftragsverarbeiter für den E-Mail-Versand. Das Hosting der Website erfolgt durch Vercel Inc. (USA). Mit beiden Anbietern bestehen Standardvertragsklauseln (SCC) für internationale Datenübermittlungen gemäß DSGVO."
+          "body": "Für die Zustellung des Formulars nutzen wir Resend (Resend, Inc., USA) als vertraglichen Auftragsverarbeiter für den E-Mail-Versand. Das Hosting der Website erfolgt durch die Hetzner Online GmbH (Deutschland, EU). Für Datenübermittlungen an Resend bestehen Standardvertragsklauseln (SCC) gemäß DSGVO."
         },
         {
           "title": "Speicherdauer",

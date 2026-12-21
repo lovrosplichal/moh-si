@@ -26,7 +26,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/" },
       ...AI_AGENTS.map((userAgent) => ({ userAgent, allow: "/" })),
     ],
-    sitemap: "https://moh.si/sitemap.xml",
-    host: "https://moh.si",
+    sitemap: "https://www.moh.si/sitemap.xml",
+    host: "https://www.moh.si",
   };
 }

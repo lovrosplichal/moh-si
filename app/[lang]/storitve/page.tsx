@@ -47,7 +47,7 @@ export default async function StoritvePage({
       name: cap.title,
       serviceType: cap.title,
       description: cap.body,
-      provider: { "@type": "Organization", name: "MOH", url: "https://moh.si" },
+      provider: { "@type": "Organization", name: "MOH", url: "https://www.moh.si" },
       areaServed: { "@type": "Place", name: "Europe" },
     })),
   };

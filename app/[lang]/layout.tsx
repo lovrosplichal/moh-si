@@ -31,27 +31,27 @@ const META_BY_LOCALE: Record<
   { title: string; description: string; ogLocale: string }
 > = {
   sl: {
-    title: "MOH — Precizno CNC obdelovanje",
+    title: "MOH — serijsko CNC struženje, Škofja Loka",
     description:
-      "Precizno CNC struženje in serijska proizvodnja kompleksnih kosov. Tier 2 dobavitelj Tier 1 partnerjem v avtomobilski industriji.",
+      "Serijsko CNC struženje od 500 do 150.000 kosov na leto. Ø82 mm s palice, Ø220 mm v vpenjalni glavi, 10 CNC strojev, ISO 9001 in 14001. Ponudba v 48 urah.",
     ogLocale: "sl_SI",
   },
   en: {
-    title: "MOH — Precision CNC machining",
+    title: "MOH — CNC series turning from Slovenia",
     description:
-      "Precision CNC turning and serial production of complex components. Tier 2 supplier to Tier 1 partners in the automotive industry.",
+      "CNC series turning from 500 to 150,000 parts a year. Ø82 mm bar-fed, Ø220 mm chuck work, 10 CNC machines, ISO 9001 and 14001. Quote within 48 hours.",
     ogLocale: "en_US",
   },
   de: {
-    title: "MOH — Präzisions-CNC-Bearbeitung",
+    title: "MOH — CNC-Seriendrehteile aus Slowenien",
     description:
-      "Präzisions-CNC-Drehen und Serienfertigung komplexer Bauteile. Tier-2-Zulieferer für Tier-1-Partner in der Automobilindustrie.",
+      "CNC-Seriendrehen von 500 bis 150.000 Teilen pro Jahr. Ø82 mm von der Stange, Ø220 mm im Futter, 10 CNC-Maschinen, ISO 9001 und 14001. Angebot in 48 Stunden.",
     ogLocale: "de_DE",
   },
   it: {
-    title: "MOH — Lavorazione CNC di precisione",
+    title: "MOH — Tornitura CNC in serie, Slovenia",
     description:
-      "Tornitura CNC di precisione e produzione in serie di componenti complessi. Fornitore Tier 2 per partner Tier 1 nel settore automotive.",
+      "Tornitura CNC in serie da 500 a 150.000 pezzi all'anno. Ø82 mm da barra, Ø220 mm in autocentrante, 10 macchine CNC, ISO 9001 e 14001. Offerta entro 48 ore.",
     ogLocale: "it_IT",
   },
 };
@@ -66,7 +66,7 @@ export async function generateMetadata({
   const m = META_BY_LOCALE[locale];
 
   return {
-    metadataBase: new URL("https://moh.si"),
+    metadataBase: new URL("https://www.moh.si"),
     title: { default: m.title, template: "%s | MOH" },
     description: m.description,
     alternates: {
@@ -82,7 +82,7 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       locale: m.ogLocale,
-      url: `https://moh.si${localizedPath(locale, "home")}`,
+      url: `https://www.moh.si${localizedPath(locale, "home")}`,
       siteName: "MOH",
       title: m.title,
       description: m.description,
@@ -106,17 +106,19 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "MOH",
+  legalName: "MOH, obdelava kovinskih izdelkov, d.o.o.",
   alternateName: "MOH CNC",
   description:
-    "Precision CNC turning and serial production of complex components. Tier 2 supplier to Tier 1 partners in the automotive industry.",
-  url: "https://moh.si",
-  logo: "https://moh.si/img/moh-logo.png",
-  image: "https://moh.si/opengraph-image",
+    "CNC series turning from 500 to 150,000 parts a year: Ø82 mm bar-fed, Ø220 mm chuck work, 10 CNC machines, ISO 9001 and ISO 14001.",
+  url: "https://www.moh.si",
+  logo: "https://www.moh.si/img/moh-logo.png",
+  image: "https://www.moh.si/opengraph-image",
   telephone: "+386 41 639 099",
   email: "info@moh.si",
   vatID: "SI21221685",
-  slogan: "Precizno CNC struženje · Tier 2 partner Tier 1 dobaviteljem",
-  foundingDate: "2016",
+  slogan: "Serijsko CNC struženje · od 500 do 150.000 kosov na leto",
+  foundingDate: "2016-02-04",
+  numberOfEmployees: { "@type": "QuantitativeValue", value: 14 },
   foundingLocation: {
     "@type": "Place",
     address: {

@@ -1,41 +1,33 @@
 # MOH d.o.o.
 
-> MOH is a Slovenian precision CNC machining company and Tier 2 supplier to Tier 1 partners in the automotive industry. We specialize in CNC turning and serial production of complex metal parts from 500 pieces upwards, from round bar stock to finished part, plus finishing operations on forgings and die-cast blanks.
+> MOH is a Slovenian CNC turning company in Škofja Loka focused on series production: turned parts from 500 to 150,000+ pieces per year, in steel, stainless steel, brass, aluminium and titanium. Price and lead time are quoted within 48 hours from a drawing and annual quantity.
 
 Key facts:
-- Company: MOH d.o.o., Kidričeva cesta 101, 4220 Škofja Loka, Slovenia
-- VAT ID: SI21221685
-- Position: Tier 2 supplier to Tier 1 partners (automotive supply chain)
-- Founded: ~2016 (a decade in the industry)
-- Certifications: ISO 9001 and ISO 14001 (SIQ, IQNet)
-- Core capability: precision CNC turning up to ø 200 mm, Y-axis, driven tools, sub-spindle (single-setup machining)
-- Quality: in-house Mitutoyo CMM inspection, 100% documented traceability
-- Minimum batch: 500 pieces upwards (no single pieces / prototypes)
-- Materials: carbon steels, stainless steels, aluminium and alloys, chrome-molybdenum steels, brass; customer-supplied material by agreement
-- PPAP documentation supported (FAIR, material certificates, measurement reports)
-- RFQ response: technically evaluated reply within 72 hours
-- Delivery markets: Slovenia (SI), Italy (IT), Austria (AT), Germany (DE)
-- Industries served: automotive (main segment), furniture/decorative hardware (stainless rosettes, spacers, screws), motorsport & performance (bushings, shafts, aluminium housings), hydraulics (cylinder housings, piston rods, gland nuts, couplings)
-- Languages: Slovenian (sl), English (en), German (de), Italian (it)
-- Contact: info@moh.si · +386 41 639 099
+- Company: MOH, obdelava kovinskih izdelkov, d.o.o., Kidričeva cesta 101, 4220 Škofja Loka, Slovenia
+- VAT ID: SI21221685 · registered 2016 · 14 employees
+- Capability: bar-fed turning up to Ø82 mm (automated), chuck turning up to Ø220 mm; twin-spindle lathes, Y-axis, live tooling, single-setup machining
+- Machine park: 10 CNC machines, mostly Doosan (Puma TT1300SYY, TT1500, TT2100SYYB, DNT 2600L; Lynx 220M, 2100SY, 2× 2600SY), EMAG VL2 vertical lathe, Brother Speedio machining centre
+- Typical parts: bushings, shafts, pins, axles, spacers, fittings, nuts
+- Batch sizes: 500 to 150,000+ parts per year (no single pieces or prototypes)
+- Quality: ISO 9001 and ISO 14001 (SIQ); measurement reports, material traceability and certificates
+- Quote: price and lead time within 48 hours
+- Markets: Slovenia and the EU
+- Contact: info@moh.si · +386 41 639 099 · Mon–Fri 8:00–17:00 CET
+- Languages: Slovenian (default, no prefix), English (/en/), German (/de/), Italian (/it/)
 
 ## Main pages
 
-- [Home](https://moh.si/en): Company overview, services, supply-chain position
-- [Services](https://moh.si/en/storitve): CNC turning, millturn (Y-axis + driven tools + sub-spindle), serial production, metal inserts, PPAP & packaging, full technical spec table and FAQ
-- [Industries](https://moh.si/en/panoge): Sectors served, with the automotive segment featured
-- [Automotive](https://moh.si/en/panoge/avtomobilska): Tier 2 automotive parts — complete machining from bar + finishing of forgings
-- [Furniture hardware](https://moh.si/en/panoge/dekorativni): Stainless rosettes, spacers, screws, inserts, door-handle components
-- [Motorsport](https://moh.si/en/panoge/motorsport): Bushings, shafts, aluminium housings; customer-supplied material processing
-- [Hydraulics](https://moh.si/en/panoge/hidravlika): Cylinder housings, piston rods, manifolds, gland nuts, couplings
-- [Quality](https://moh.si/en/kakovost): ISO 9001 / ISO 14001, in-house CMM control, four-step quality process
-- [About us](https://moh.si/en/o-nas): Company story, director, team, supply-chain position
-- [Contact / RFQ](https://moh.si/en/kontakt): Request for quote form, contact details, location
+- [Home (EN)](https://www.moh.si/en/): what we make, machine park, process, team
+- [Services (EN)](https://www.moh.si/en/services/): CNC turning, millturn, series production, specifications and FAQ
+- [Industries (EN)](https://www.moh.si/en/industries/): automotive, motorsport, hydraulics, hardware
+- [Quality (EN)](https://www.moh.si/en/quality/): ISO 9001 / ISO 14001, inspection, traceability
+- [About us (EN)](https://www.moh.si/en/about-us/): company, director, team
+- [Contact / RFQ (EN)](https://www.moh.si/en/contact/): send a drawing and annual quantity
+- [Startseite (DE)](https://www.moh.si/de/) · [Domov (SL)](https://www.moh.si/) · [Home (IT)](https://www.moh.si/it/)
 
 ## Optional
 
-- [Privacy policy](https://moh.si/en/zasebnost)
-- [Imprint](https://moh.si/en/impresum)
-- [Sitemap](https://moh.si/sitemap.xml)
-
-Localized versions are available by replacing `/en/` with `/sl/`, `/de/`, or `/it/` in any URL.
+- [EU projects](https://www.moh.si/en/eu-projects/)
+- [Privacy policy](https://www.moh.si/en/privacy-policy/)
+- [Imprint](https://www.moh.si/en/imprint/)
+- [Sitemap](https://www.moh.si/sitemap.xml)

@@ -778,7 +778,7 @@
         },
         {
           "title": "Data processors",
-          "body": "When delivering the form we use Resend (Resend, Inc., USA) as a contractual processor for email delivery. The website is hosted by Vercel Inc. (USA). Both providers have Standard Contractual Clauses (SCC) in place for international data transfers in compliance with GDPR."
+          "body": "When delivering the form we use Resend (Resend, Inc., USA) as a contractual processor for email delivery. The website is hosted by Hetzner Online GmbH (Germany, EU). Standard Contractual Clauses (SCC) are in place for data transfers to Resend in compliance with the GDPR."
         },
         {
           "title": "Retention period",

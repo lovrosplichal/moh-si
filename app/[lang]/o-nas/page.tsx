@@ -45,11 +45,11 @@ export default async function ONasPage({
     "@type": "Person",
     name: t.story.directorName,
     jobTitle: t.story.directorRole,
-    image: "https://moh.si/img/team/direktor.webp",
+    image: "https://www.moh.si/img/team/direktor.webp",
     worksFor: {
       "@type": "Organization",
       name: "MOH",
-      url: "https://moh.si",
+      url: "https://www.moh.si",
     },
   };
   const crumbs = [

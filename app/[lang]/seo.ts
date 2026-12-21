@@ -1,7 +1,7 @@
 import "server-only";
 import { LOCALES, localizedPath, routeFromInternal, type RouteKey } from "../i18n";
 
-export const BASE_URL = "https://moh.si";
+export const BASE_URL = "https://www.moh.si";
 
 /** Per-page canonical + hreflang alternates. Without this, every page would
  *  inherit the homepage canonical/hreflang from the root layout. */
