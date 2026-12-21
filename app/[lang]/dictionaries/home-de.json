@@ -1,0 +1,81 @@
+{
+  "hero": {
+    "kicker": "MOH d.o.o. — Škofja Loka, Slowenien",
+    "title": "CNC-Serien­drehen.",
+    "titleSub": "Von 500 bis 150.000 Teilen pro Jahr.",
+    "lead": "Drehteile aus Stahl, Edelstahl, Messing, Aluminium und Titan — für Kunden in Slowenien und in der EU. Senden Sie uns Zeichnung und Jahresmenge; Preis und Liefertermin erhalten Sie innerhalb von 48 Stunden.",
+    "ctaPrimary": "Zeichnung senden",
+    "ctaSecondary": "Maschinenpark"
+  },
+  "specs": [
+    { "value": "Ø82", "unit": "mm", "label": "von der Stange, automatisiert" },
+    { "value": "Ø220", "unit": "mm", "label": "im Futter" },
+    { "value": "10", "unit": "", "label": "CNC-Maschinen" },
+    { "value": "48", "unit": "h", "label": "bis Preis und Termin" },
+    { "value": "650+", "unit": "", "label": "abgeschlossene Projekte" },
+    { "value": "ISO", "unit": "", "label": "9001 · 14001" }
+  ],
+  "work": {
+    "label": "Was wir machen",
+    "title": "Drehteile in wiederkehrenden Serien.",
+    "body": "Wir sind keine Werkstatt für Einzelteile. Unsere Fertigung ist auf Teile ausgelegt, die Kunden jeden Monat oder jede Woche bestellen — gleiches Programm, gleiche Werkzeuge, gleiche Prüfung, damit das zehntausendste Teil dem ersten entspricht.",
+    "rows": [
+      { "k": "Typische Teile", "v": "Buchsen, Wellen, Stifte, Achsen, Distanzstücke, Anschlussteile, Muttern" },
+      { "k": "Werkstoffe", "v": "Stahl, Edelstahl, Messing, Aluminium, Titan" },
+      { "k": "Losgrößen", "v": "500 bis 150.000+ Teile pro Jahr" },
+      { "k": "Technologie", "v": "Doppelspindel-Drehmaschinen, Y-Achse, angetriebene Werkzeuge, Komplettbearbeitung in einer Aufspannung" },
+      { "k": "Prüfung", "v": "Messprotokolle, Materialrückverfolgbarkeit, Werkstoffzeugnisse" },
+      { "k": "Managementsystem", "v": "ISO 9001 und ISO 14001" }
+    ]
+  },
+  "machines": {
+    "label": "Maschinenpark",
+    "title": "Zehn Maschinen, überwiegend Doosan.",
+    "body": "Mehrere Doppelspindel- und Y-Achs-Drehmaschinen fertigen dieselben Teilefamilien — ein Teil kann also auf mehreren Maschinen gleichzeitig laufen.",
+    "cols": { "code": "Kennung", "machine": "Maschine", "type": "Art" },
+    "types": {
+      "twin": "Doppelspindel-Drehmaschine",
+      "twinY": "Doppelspindel-Drehmaschine, Y-Achse",
+      "live": "Drehmaschine, angetriebene Werkzeuge",
+      "y": "Drehmaschine, Y-Achse",
+      "turning": "Drehmaschine",
+      "vertical": "Vertikal-Drehmaschine",
+      "milling": "Bearbeitungszentrum (Fräsen)"
+    }
+  },
+  "process": {
+    "label": "Ablauf",
+    "title": "Von der Zeichnung zur regelmäßigen Lieferung.",
+    "steps": [
+      { "t": "Zeichnung und Menge", "b": "Sie senden die Zeichnung (PDF oder STEP) und die erwartete Jahresmenge." },
+      { "t": "Preis und Termin in 48 h", "b": "Wir kalkulieren Maschinenzeit und Material und senden Ihnen ein Angebot." },
+      { "t": "Muster", "b": "Wir fertigen Erstmuster mit Messprotokoll zu Ihrer Freigabe." },
+      { "t": "Serie", "b": "Regelmäßige Lieferungen nach Vereinbarung — wöchentlich oder monatlich, mit Lieferschein und Prüfbericht." }
+    ]
+  },
+  "people": {
+    "label": "Menschen",
+    "title": "14 Mitarbeiter, eine Halle in Škofja Loka.",
+    "quote": "Wir wollen nicht die Größten sein. Wir wollen zuverlässig sein.",
+    "name": "Matevž Boh",
+    "role": "Geschäftsführer",
+    "teamCaption": "Das MOH-Team in der Fertigung in Škofja Loka."
+  },
+  "industries": {
+    "label": "Für wen wir fertigen",
+    "title": "Branchen",
+    "items": [
+      { "slug": "avtomobilska", "t": "Automobilindustrie", "b": "Serienteile für Tier-1-Zulieferer — von der Stange und Fertigbearbeitung von Schmiedeteilen." },
+      { "slug": "motorsport", "t": "Motorsport", "b": "Buchsen, Wellen und Aluminiumteile für anspruchsvolle Performance-Anwendungen." },
+      { "slug": "hidravlika", "t": "Hydraulik", "b": "Edelstahl-Kupplungen, Kolben und Stopfbuchsmuttern für Hydraulikbaugruppen." },
+      { "slug": "dekorativni", "t": "Beschläge und Architektur", "b": "Rosetten, Distanzstücke und Drückerkomponenten aus Edelstahl." }
+    ]
+  },
+  "gallery": { "label": "Fertigung", "title": "So sieht es bei uns aus." },
+  "contact": {
+    "title": "Haben Sie ein Serienteil?",
+    "body": "Senden Sie Zeichnung und Jahresmenge. Preis und Liefertermin innerhalb von 48 Stunden.",
+    "button": "Anfrage senden",
+    "hours": "Mo–Fr, 8:00–17:00 MEZ"
+  }
+}

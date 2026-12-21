@@ -79,7 +79,7 @@
         },
         {
           "label": "Max. Stangen-/Teiledurchmesser",
-          "value": "bis ø 200 mm"
+          "value": "bis ø 220 mm (von der Stange bis ø 82 mm)"
         },
         {
           "label": "Technologien",
@@ -103,7 +103,7 @@
         },
         {
           "label": "RFQ-Antwort",
-          "value": "Technisch bewertete Antwort innerhalb von 72 Stunden"
+          "value": "Technisch bewertete Antwort innerhalb von 48 Stunden"
         }
       ],
       "imageAlt": "Präzise bearbeitetes Metallteil mit Bohrungen — Beispiel eines fertigen Automobilteils",
@@ -195,7 +195,7 @@
         },
         {
           "label": "Max. Durchmesser",
-          "value": "bis ø 200 mm"
+          "value": "bis ø 220 mm (von der Stange bis ø 82 mm)"
         },
         {
           "label": "Toleranzen",
@@ -215,7 +215,7 @@
         },
         {
           "label": "RFQ-Antwort",
-          "value": "Technisch bewertete Antwort innerhalb von 72 Stunden"
+          "value": "Technisch bewertete Antwort innerhalb von 48 Stunden"
         }
       ],
       "imageAlt": "Premium-Edelstahl-Türgriff — komplexes Möbelelement aus Edelstahl",
@@ -307,7 +307,7 @@
         },
         {
           "label": "Max. Durchmesser",
-          "value": "bis ø 200 mm"
+          "value": "bis ø 220 mm (von der Stange bis ø 82 mm)"
         },
         {
           "label": "Typische Teile",
@@ -331,7 +331,7 @@
         },
         {
           "label": "RFQ-Antwort",
-          "value": "Technisch bewertete Antwort innerhalb von 72 Stunden"
+          "value": "Technisch bewertete Antwort innerhalb von 48 Stunden"
         }
       ],
       "imageAlt": "CNC-Drehen einer Welle im Dreibackenfutter — Beispiel der Produktion einer Motorsport-Komponente",
@@ -357,7 +357,7 @@
         },
         {
           "q": "Wie sieht es mit Seriengröße und Reaktionszeit aus?",
-          "a": "Serien ab 500 Stück; wir bemühen uns, auf jede Anfrage innerhalb von 72 Stunden zu antworten."
+          "a": "Serien ab 500 Stück; wir bemühen uns, auf jede Anfrage innerhalb von 48 Stunden zu antworten."
         }
       ]
     },
@@ -423,7 +423,7 @@
         },
         {
           "label": "Max. Durchmesser",
-          "value": "bis ø 200 mm"
+          "value": "bis ø 220 mm (von der Stange bis ø 82 mm)"
         },
         {
           "label": "Toleranzen",
@@ -443,7 +443,7 @@
         },
         {
           "label": "RFQ-Antwort",
-          "value": "Technisch bewertete Antwort innerhalb von 72 Stunden"
+          "value": "Technisch bewertete Antwort innerhalb von 48 Stunden"
         }
       ],
       "imageAlt": "Hydraulikzylinder mit Schrauben — Beispiel einer Komponente für eine Hydraulik-Baugruppe",

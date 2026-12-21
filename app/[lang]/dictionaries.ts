@@ -46,3 +46,12 @@ export function imgAlt(src: string, imgDict: ImageDictionary): string {
   const key = src.split("/").pop()?.replace(/\.(webp|jpg|jpeg|png)$/i, "") ?? "";
   return imgDict[key] ?? "";
 }
+
+const homeDictionaries = {
+  sl: () => import("./dictionaries/home-sl.json").then((m) => m.default),
+  en: () => import("./dictionaries/home-en.json").then((m) => m.default),
+  de: () => import("./dictionaries/home-de.json").then((m) => m.default),
+  it: () => import("./dictionaries/home-it.json").then((m) => m.default),
+};
+
+export const getHomeDictionary = async (locale: Locale) => homeDictionaries[locale]();

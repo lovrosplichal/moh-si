@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { IBM_Plex_Sans } from "next/font/google";
+import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import "../globals.css";
 import { ThemeProvider } from "../components/ThemeProvider";
 import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { DEFAULT_LOCALE, LOCALES, getDictionary, hasLocale } from "./dictionaries";
 import { localizedPath } from "../i18n";
+
+const ibmPlexMono = IBM_Plex_Mono({
+  variable: "--font-ibm-plex-mono",
+  weight: ["400", "500", "600"],
+  subsets: ["latin", "latin-ext"],
+  display: "swap",
+});
 
 const ibmPlexSans = IBM_Plex_Sans({
   variable: "--font-ibm-plex-sans",
@@ -188,7 +195,7 @@ export default async function RootLayout({
     <html
       lang={lang}
       suppressHydrationWarning
-      className={`${ibmPlexSans.variable} h-full`}
+      className={`${ibmPlexSans.variable} ${ibmPlexMono.variable} h-full`}
     >
       <body className="flex min-h-full flex-col antialiased">
         <script

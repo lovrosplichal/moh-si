@@ -1,0 +1,81 @@
+{
+  "hero": {
+    "kicker": "MOH d.o.o. — Škofja Loka, Slovenia",
+    "title": "Series CNC turning.",
+    "titleSub": "From 500 to 150,000 parts a year.",
+    "lead": "Turned parts in steel, stainless, brass, aluminium and titanium — for customers in Slovenia and across the EU. Send a drawing and your annual quantity; you get price and lead time within 48 hours.",
+    "ctaPrimary": "Send a drawing",
+    "ctaSecondary": "Machine park"
+  },
+  "specs": [
+    { "value": "Ø82", "unit": "mm", "label": "bar-fed, automated" },
+    { "value": "Ø220", "unit": "mm", "label": "chuck work" },
+    { "value": "10", "unit": "", "label": "CNC machines" },
+    { "value": "48", "unit": "h", "label": "to price and lead time" },
+    { "value": "650+", "unit": "", "label": "projects completed" },
+    { "value": "ISO", "unit": "", "label": "9001 · 14001" }
+  ],
+  "work": {
+    "label": "What we do",
+    "title": "Turned parts in recurring series.",
+    "body": "We are not a one-off job shop. Our production is set up for parts that customers order every month or every week — same program, same tooling, same inspection, so the ten-thousandth part matches the first.",
+    "rows": [
+      { "k": "Typical parts", "v": "bushings, shafts, pins, axles, spacers, fittings, nuts" },
+      { "k": "Materials", "v": "steel, stainless steel, brass, aluminium, titanium" },
+      { "k": "Batch sizes", "v": "500 to 150,000+ parts per year" },
+      { "k": "Technology", "v": "twin-spindle lathes, Y-axis, live tooling, single-setup machining" },
+      { "k": "Inspection", "v": "measurement reports, material traceability, material certificates" },
+      { "k": "Management system", "v": "ISO 9001 and ISO 14001" }
+    ]
+  },
+  "machines": {
+    "label": "Machine park",
+    "title": "Ten machines, mostly Doosan.",
+    "body": "Several twin-spindle and Y-axis lathes run the same part families, so one part can run on more than one machine at a time.",
+    "cols": { "code": "Code", "machine": "Machine", "type": "Type" },
+    "types": {
+      "twin": "twin-spindle lathe",
+      "twinY": "twin-spindle lathe, Y-axis",
+      "live": "lathe, live tooling",
+      "y": "lathe, Y-axis",
+      "turning": "lathe",
+      "vertical": "vertical lathe",
+      "milling": "machining centre (milling)"
+    }
+  },
+  "process": {
+    "label": "How it works",
+    "title": "From drawing to regular delivery.",
+    "steps": [
+      { "t": "Drawing and quantity", "b": "Send the drawing (PDF or STEP) and the expected annual quantity." },
+      { "t": "Price and lead time in 48 h", "b": "We calculate machine time and material and send you a quote." },
+      { "t": "Samples", "b": "We make first parts with a measurement report for your approval." },
+      { "t": "Series", "b": "Regular deliveries as agreed — weekly or monthly, with delivery note and inspection report." }
+    ]
+  },
+  "people": {
+    "label": "People",
+    "title": "14 people, one shop in Škofja Loka.",
+    "quote": "Our aim is not to be the biggest. Our aim is to be reliable.",
+    "name": "Matevž Boh",
+    "role": "managing director",
+    "teamCaption": "The MOH team on the shop floor in Škofja Loka."
+  },
+  "industries": {
+    "label": "Who we work for",
+    "title": "Industries",
+    "items": [
+      { "slug": "avtomobilska", "t": "Automotive", "b": "Series parts for Tier 1 suppliers — from bar stock and finishing on forgings." },
+      { "slug": "motorsport", "t": "Motorsport", "b": "Bushings, shafts and aluminium parts for demanding performance applications." },
+      { "slug": "hidravlika", "t": "Hydraulics", "b": "Stainless couplings, pistons and gland nuts for hydraulic assemblies." },
+      { "slug": "dekorativni", "t": "Hardware and architecture", "b": "Stainless rosettes, spacers and door-handle components." }
+    ]
+  },
+  "gallery": { "label": "Production", "title": "What it looks like here." },
+  "contact": {
+    "title": "Have a part in series?",
+    "body": "Send a drawing and your annual quantity. Price and lead time within 48 hours.",
+    "button": "Send an inquiry",
+    "hours": "Mon–Fri, 8:00–17:00 CET"
+  }
+}

@@ -109,7 +109,7 @@
       "items": [
         {
           "title": "Fast response",
-          "body": "Technically evaluated reply to your RFQ within 72 hours."
+          "body": "Technically evaluated reply to your RFQ within 48 hours."
         },
         {
           "title": "Experienced team",
@@ -183,7 +183,7 @@
     },
     "ctaBar": {
       "title": "Send us an inquiry.",
-      "subtitle": "Technically evaluated reply within 72 hours.",
+      "subtitle": "Technically evaluated reply within 48 hours.",
       "button": "Inquiry"
     }
   },
@@ -282,14 +282,14 @@
         "In-house Mitutoyo CMM",
         "ISO 9001 + 14001",
         "Slovenia & EU",
-        "RFQ reply within 72 h"
+        "RFQ reply within 48 h"
       ]
     }
   },
   "storitve": {
     "meta": {
       "title": "Services — CNC turning and serial production",
-      "description": "Precision CNC turning up to ø 200 mm, millturn with Y-axis, sub-spindle machining and serial production of complex parts. Specialised in batches of 500 pieces and up."
+      "description": "Precision CNC turning up to ø 220 mm (bar-fed up to ø 82 mm), millturn with Y-axis, sub-spindle machining and serial production of complex parts. Specialised in batches of 500 pieces and up."
     },
     "hero": {
       "eyebrow": "Services",
@@ -299,7 +299,7 @@
     "capabilities": [
       {
         "title": "CNC turning",
-        "body": "Precision turned parts up to ø 200 mm. Stable surface quality and tight tolerances for demanding applications.",
+        "body": "Precision turned parts up to ø 220 mm (bar-fed up to ø 82 mm). Stable surface quality and tight tolerances for demanding applications.",
         "points": [
           "Internal and external threads",
           "Conical and radius seats",
@@ -359,7 +359,7 @@
       "specs": [
         {
           "label": "Max. turning diameter",
-          "value": "up to ø 200 mm"
+          "value": "up to ø 220 mm (bar-fed up to ø 82 mm)"
         },
         {
           "label": "Batches",
@@ -382,7 +382,7 @@
       "rows": [
         {
           "label": "Max. turning diameter",
-          "value": "up to ø 200 mm"
+          "value": "up to ø 220 mm (bar-fed up to ø 82 mm)"
         },
         {
           "label": "Technologies",
@@ -418,7 +418,7 @@
         },
         {
           "label": "RFQ response",
-          "value": "Technically evaluated reply within 72 hours"
+          "value": "Technically evaluated reply within 48 hours"
         }
       ],
       "footnote": "Specific parameters (max. part length, tolerance ranges, Ra surface finish) are determined per RFQ. Send us a drawing or 3D model and we'll prepare a technically evaluated response."
@@ -442,11 +442,11 @@
         },
         {
           "q": "How fast is your RFQ response?",
-          "a": "We aim to reply to every RFQ with a technically evaluated response within 72 hours. If you need a faster answer, mark it in your inquiry."
+          "a": "We aim to reply to every RFQ with a technically evaluated response within 48 hours. If you need a faster answer, mark it in your inquiry."
         },
         {
           "q": "What's the maximum part diameter you can turn?",
-          "a": "Max turning diameter is ø 200 mm. Specific parameters (length, tolerances, Ra) are determined per RFQ — send us a drawing or 3D model and we'll prepare a response."
+          "a": "Max turning diameter is ø 220 mm (bar-fed up to ø 82 mm). Specific parameters (length, tolerances, Ra) are determined per RFQ — send us a drawing or 3D model and we'll prepare a response."
         }
       ]
     }

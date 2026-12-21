@@ -79,7 +79,7 @@
         },
         {
           "label": "Max. bar / part diameter",
-          "value": "up to ø 200 mm"
+          "value": "up to ø 220 mm (bar-fed up to ø 82 mm)"
         },
         {
           "label": "Technologies",
@@ -103,7 +103,7 @@
         },
         {
           "label": "RFQ response",
-          "value": "Technically evaluated reply within 72 hours"
+          "value": "Technically evaluated reply within 48 hours"
         }
       ],
       "imageAlt": "Precisely machined metal part with bores — example of a finished automotive part",
@@ -195,7 +195,7 @@
         },
         {
           "label": "Max. diameter",
-          "value": "up to ø 200 mm"
+          "value": "up to ø 220 mm (bar-fed up to ø 82 mm)"
         },
         {
           "label": "Tolerances",
@@ -215,7 +215,7 @@
         },
         {
           "label": "RFQ response",
-          "value": "Technically evaluated reply within 72 hours"
+          "value": "Technically evaluated reply within 48 hours"
         }
       ],
       "imageAlt": "Premium stainless door handle — complex furniture element in stainless steel",
@@ -307,7 +307,7 @@
         },
         {
           "label": "Max. diameter",
-          "value": "up to ø 200 mm"
+          "value": "up to ø 220 mm (bar-fed up to ø 82 mm)"
         },
         {
           "label": "Typical parts",
@@ -331,7 +331,7 @@
         },
         {
           "label": "RFQ response",
-          "value": "Technically evaluated reply within 72 hours"
+          "value": "Technically evaluated reply within 48 hours"
         }
       ],
       "imageAlt": "CNC turning of a shaft in a three-jaw chuck — example of motorsport component production",
@@ -357,7 +357,7 @@
         },
         {
           "q": "What about series size and response time?",
-          "a": "Series from 500 pieces upward; we aim to respond to every RFQ within 72 hours."
+          "a": "Series from 500 pieces upward; we aim to respond to every RFQ within 48 hours."
         }
       ]
     },
@@ -423,7 +423,7 @@
         },
         {
           "label": "Max. diameter",
-          "value": "up to ø 200 mm"
+          "value": "up to ø 220 mm (bar-fed up to ø 82 mm)"
         },
         {
           "label": "Tolerances",
@@ -443,7 +443,7 @@
         },
         {
           "label": "RFQ response",
-          "value": "Technically evaluated reply within 72 hours"
+          "value": "Technically evaluated reply within 48 hours"
         }
       ],
       "imageAlt": "Hydraulic cylinder with bolts — example of a component for a hydraulic assembly",

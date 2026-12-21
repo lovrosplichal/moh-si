@@ -79,7 +79,7 @@
         },
         {
           "label": "Maks. premer palice / kosa",
-          "value": "do ø 200 mm"
+          "value": "do ø 220 mm (s palice do ø 82 mm)"
         },
         {
           "label": "Tehnologije",
@@ -103,7 +103,7 @@
         },
         {
           "label": "Odziv na RFQ",
-          "value": "Tehnično ovrednoten odziv v 72 urah"
+          "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],
       "imageAlt": "Precizno obdelan kovinski kos z izvrtinami — primer dokončanega avtomobilskega kosa",
@@ -195,7 +195,7 @@
         },
         {
           "label": "Maks. premer",
-          "value": "do ø 200 mm"
+          "value": "do ø 220 mm (s palice do ø 82 mm)"
         },
         {
           "label": "Tolerance",
@@ -215,7 +215,7 @@
         },
         {
           "label": "Odziv na RFQ",
-          "value": "Tehnično ovrednoten odziv v 72 urah"
+          "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],
       "imageAlt": "Premium inox kljuka — kompleksen pohištveni element iz nerjavnega jekla",
@@ -307,7 +307,7 @@
         },
         {
           "label": "Maks. premer",
-          "value": "do ø 200 mm"
+          "value": "do ø 220 mm (s palice do ø 82 mm)"
         },
         {
           "label": "Tipični kosi",
@@ -331,7 +331,7 @@
         },
         {
           "label": "Odziv na RFQ",
-          "value": "Tehnično ovrednoten odziv v 72 urah"
+          "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],
       "imageAlt": "CNC struženje gredi s tričeljustno vpenjalno glavo — primer proizvodnje motorsport komponente",
@@ -357,7 +357,7 @@
         },
         {
           "q": "Kakšna je velikost serije in odzivni čas?",
-          "a": "Serije od 500 kosov navzgor; na vsako povpraševanje si prizadevamo odgovoriti v 72 urah."
+          "a": "Serije od 500 kosov navzgor; na vsako povpraševanje si prizadevamo odgovoriti v 48 urah."
         }
       ]
     },
@@ -423,7 +423,7 @@
         },
         {
           "label": "Maks. premer",
-          "value": "do ø 200 mm"
+          "value": "do ø 220 mm (s palice do ø 82 mm)"
         },
         {
           "label": "Tolerance",
@@ -443,7 +443,7 @@
         },
         {
           "label": "Odziv na RFQ",
-          "value": "Tehnično ovrednoten odziv v 72 urah"
+          "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],
       "imageAlt": "Hidravlični cilinder z vijaki — primer komponente za hidravlični sklop",

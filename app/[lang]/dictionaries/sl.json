@@ -109,7 +109,7 @@
       "items": [
         {
           "title": "Hiter odziv",
-          "body": "Tehnično ovrednoten odziv na RFQ v 72 urah."
+          "body": "Tehnično ovrednoten odziv na RFQ v 48 urah."
         },
         {
           "title": "Izkušena ekipa",
@@ -183,7 +183,7 @@
     },
     "ctaBar": {
       "title": "Pošljite nam povpraševanje.",
-      "subtitle": "Tehnično ovrednoten odziv v 72 urah.",
+      "subtitle": "Tehnično ovrednoten odziv v 48 urah.",
       "button": "Povpraševanje"
     }
   },
@@ -282,14 +282,14 @@
         "Lastna CMM Mitutoyo",
         "ISO 9001 + 14001",
         "Slovenija in EU",
-        "Odziv na RFQ v 72 h"
+        "Odziv na RFQ v 48 h"
       ]
     }
   },
   "storitve": {
     "meta": {
       "title": "Storitve — CNC struženje in serijska proizvodnja",
-      "description": "Precizno CNC struženje do fi 200 mm, millturn z Y-osjo, subspindle obdelava in serijska proizvodnja kompleksnih kosov. Specializirani za serije od 500 kosov."
+      "description": "Precizno CNC struženje do ø 220 mm, millturn z Y-osjo, subspindle obdelava in serijska proizvodnja kompleksnih kosov. Specializirani za serije od 500 kosov."
     },
     "hero": {
       "eyebrow": "Storitve",
@@ -299,7 +299,7 @@
     "capabilities": [
       {
         "title": "CNC struženje",
-        "body": "Precizni struženi kosi do premera 200 mm. Stabilna kakovost površin in ozke tolerance za zahtevne aplikacije.",
+        "body": "Precizni struženi kosi do premera 220 mm (s palice do 82 mm). Stabilna kakovost površin in ozke tolerance za zahtevne aplikacije.",
         "points": [
           "Notranje in zunanje navoje",
           "Konični in radijski sedi",
@@ -359,7 +359,7 @@
       "specs": [
         {
           "label": "Maks. premer struženja",
-          "value": "do ø 200 mm"
+          "value": "do ø 220 mm (s palice do ø 82 mm)"
         },
         {
           "label": "Serije",
@@ -382,7 +382,7 @@
       "rows": [
         {
           "label": "Maks. premer struženja",
-          "value": "do ø 200 mm"
+          "value": "do ø 220 mm (s palice do ø 82 mm)"
         },
         {
           "label": "Tehnologije",
@@ -418,7 +418,7 @@
         },
         {
           "label": "Odziv na RFQ",
-          "value": "Tehnično ovrednoten odziv v 72 urah"
+          "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],
       "footnote": "Specifični parametri (maks. dolžina kosa, tolerančni razponi, Ra površinske obdelave) se določajo po vsakem RFQ. Pošljite nam risbo ali 3D model in pripravimo tehnično ovrednoten odziv."
@@ -442,11 +442,11 @@
         },
         {
           "q": "Kako hiter je vaš odziv na RFQ?",
-          "a": "Trudimo se odgovoriti na vsako RFQ s tehnično ovrednotenim odzivom v 72 urah. Če potrebujete hitrejši odgovor, nam to označite v povpraševanju."
+          "a": "Trudimo se odgovoriti na vsako RFQ s tehnično ovrednotenim odzivom v 48 urah. Če potrebujete hitrejši odgovor, nam to označite v povpraševanju."
         },
         {
           "q": "Kakšen je največji premer kosa, ki ga lahko izdelate?",
-          "a": "Maksimalni premer struženja je ø 200 mm. Specifični parametri (dolžina, tolerance, Ra) se določijo po vsakem RFQ — pošljite nam risbo ali 3D model in pripravimo odziv."
+          "a": "Maksimalni premer struženja je ø 220 mm (s palice do ø 82 mm). Specifični parametri (dolžina, tolerance, Ra) se določijo po vsakem RFQ — pošljite nam risbo ali 3D model in pripravimo odziv."
         }
       ]
     }

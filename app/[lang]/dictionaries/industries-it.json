@@ -79,7 +79,7 @@
         },
         {
           "label": "Diametro max. barra / pezzo",
-          "value": "fino a ø 200 mm"
+          "value": "fino a ø 220 mm (da barra fino a ø 82 mm)"
         },
         {
           "label": "Tecnologie",
@@ -103,7 +103,7 @@
         },
         {
           "label": "Risposta RFQ",
-          "value": "Risposta tecnicamente valutata entro 72 ore"
+          "value": "Risposta tecnicamente valutata entro 48 ore"
         }
       ],
       "imageAlt": "Pezzo metallico lavorato con precisione con fori — esempio di pezzo automotive finito",
@@ -195,7 +195,7 @@
         },
         {
           "label": "Diametro max.",
-          "value": "fino a ø 200 mm"
+          "value": "fino a ø 220 mm (da barra fino a ø 82 mm)"
         },
         {
           "label": "Tolleranze",
@@ -215,7 +215,7 @@
         },
         {
           "label": "Risposta RFQ",
-          "value": "Risposta tecnicamente valutata entro 72 ore"
+          "value": "Risposta tecnicamente valutata entro 48 ore"
         }
       ],
       "imageAlt": "Maniglia in inox premium — elemento di arredo complesso in acciaio inox",
@@ -307,7 +307,7 @@
         },
         {
           "label": "Diametro max.",
-          "value": "fino a ø 200 mm"
+          "value": "fino a ø 220 mm (da barra fino a ø 82 mm)"
         },
         {
           "label": "Pezzi tipici",
@@ -331,7 +331,7 @@
         },
         {
           "label": "Risposta RFQ",
-          "value": "Risposta tecnicamente valutata entro 72 ore"
+          "value": "Risposta tecnicamente valutata entro 48 ore"
         }
       ],
       "imageAlt": "Tornitura CNC di un albero in mandrino a tre griffe — esempio di produzione di componente motorsport",
@@ -357,7 +357,7 @@
         },
         {
           "q": "Dimensioni della serie e tempi di risposta?",
-          "a": "Serie da 500 pezzi in su; cerchiamo di rispondere a ogni RFQ entro 72 ore."
+          "a": "Serie da 500 pezzi in su; cerchiamo di rispondere a ogni RFQ entro 48 ore."
         }
       ]
     },
@@ -423,7 +423,7 @@
         },
         {
           "label": "Diametro max.",
-          "value": "fino a ø 200 mm"
+          "value": "fino a ø 220 mm (da barra fino a ø 82 mm)"
         },
         {
           "label": "Tolleranze",
@@ -443,7 +443,7 @@
         },
         {
           "label": "Risposta RFQ",
-          "value": "Risposta tecnicamente valutata entro 72 ore"
+          "value": "Risposta tecnicamente valutata entro 48 ore"
         }
       ],
       "imageAlt": "Cilindro idraulico con viti — esempio di componente per assieme idraulico",

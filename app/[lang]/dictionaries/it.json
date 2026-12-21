@@ -109,7 +109,7 @@
       "items": [
         {
           "title": "Risposta rapida",
-          "body": "Risposta tecnicamente valutata alla vostra RFQ entro 72 ore."
+          "body": "Risposta tecnicamente valutata alla vostra RFQ entro 48 ore."
         },
         {
           "title": "Team esperto",
@@ -183,7 +183,7 @@
     },
     "ctaBar": {
       "title": "Inviateci una richiesta.",
-      "subtitle": "Risposta tecnicamente valutata entro 72 ore.",
+      "subtitle": "Risposta tecnicamente valutata entro 48 ore.",
       "button": "Richiesta"
     }
   },
@@ -282,14 +282,14 @@
         "CMM Mitutoyo interno",
         "ISO 9001 + 14001",
         "Slovenia e UE",
-        "Risposta RFQ entro 72 h"
+        "Risposta RFQ entro 48 h"
       ]
     }
   },
   "storitve": {
     "meta": {
       "title": "Servizi — Tornitura CNC e produzione in serie",
-      "description": "Tornitura CNC di precisione fino a ø 200 mm, millturn con asse Y, lavorazione in sub-mandrino e produzione in serie di pezzi complessi. Specializzati in serie da 500 pezzi in su."
+      "description": "Tornitura CNC di precisione fino a ø 220 mm (da barra fino a ø 82 mm), millturn con asse Y, lavorazione in sub-mandrino e produzione in serie di pezzi complessi. Specializzati in serie da 500 pezzi in su."
     },
     "hero": {
       "eyebrow": "Servizi",
@@ -299,7 +299,7 @@
     "capabilities": [
       {
         "title": "Tornitura CNC",
-        "body": "Pezzi torniti di precisione fino a ø 200 mm. Qualità superficiale stabile e tolleranze strette per applicazioni esigenti.",
+        "body": "Pezzi torniti di precisione fino a ø 220 mm (da barra fino a ø 82 mm). Qualità superficiale stabile e tolleranze strette per applicazioni esigenti.",
         "points": [
           "Filettature interne ed esterne",
           "Sedi coniche e a raggio",
@@ -359,7 +359,7 @@
       "specs": [
         {
           "label": "Diametro max. di tornitura",
-          "value": "fino a ø 200 mm"
+          "value": "fino a ø 220 mm (da barra fino a ø 82 mm)"
         },
         {
           "label": "Serie",
@@ -382,7 +382,7 @@
       "rows": [
         {
           "label": "Diametro max. di tornitura",
-          "value": "fino a ø 200 mm"
+          "value": "fino a ø 220 mm (da barra fino a ø 82 mm)"
         },
         {
           "label": "Tecnologie",
@@ -418,7 +418,7 @@
         },
         {
           "label": "Risposta RFQ",
-          "value": "Risposta tecnicamente valutata entro 72 ore"
+          "value": "Risposta tecnicamente valutata entro 48 ore"
         }
       ],
       "footnote": "Parametri specifici (lunghezza max. del pezzo, intervalli di tolleranza, Ra di finitura) sono determinati per ogni RFQ. Inviateci un disegno o un modello 3D e prepariamo una risposta tecnicamente valutata."
@@ -442,11 +442,11 @@
         },
         {
           "q": "Quanto è rapida la risposta alle RFQ?",
-          "a": "Cerchiamo di rispondere a ogni RFQ con una risposta tecnicamente valutata entro 72 ore. Se vi serve una risposta più rapida, indicatelo nella richiesta."
+          "a": "Cerchiamo di rispondere a ogni RFQ con una risposta tecnicamente valutata entro 48 ore. Se vi serve una risposta più rapida, indicatelo nella richiesta."
         },
         {
           "q": "Qual è il diametro massimo del pezzo?",
-          "a": "Il diametro massimo di tornitura è ø 200 mm. Parametri specifici (lunghezza, tolleranze, Ra) sono determinati per ogni RFQ — inviateci un disegno o un modello 3D e prepariamo una risposta."
+          "a": "Il diametro massimo di tornitura è ø 220 mm (da barra fino a ø 82 mm). Parametri specifici (lunghezza, tolleranze, Ra) sono determinati per ogni RFQ — inviateci un disegno o un modello 3D e prepariamo una risposta."
         }
       ]
     }

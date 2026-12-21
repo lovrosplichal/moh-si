@@ -109,7 +109,7 @@
       "items": [
         {
           "title": "Schnelle Reaktion",
-          "body": "Technisch bewertete Antwort auf Ihre Anfrage innerhalb von 72 Stunden."
+          "body": "Technisch bewertete Antwort auf Ihre Anfrage innerhalb von 48 Stunden."
         },
         {
           "title": "Erfahrenes Team",
@@ -183,7 +183,7 @@
     },
     "ctaBar": {
       "title": "Senden Sie uns eine Anfrage.",
-      "subtitle": "Technisch bewertete Antwort innerhalb von 72 Stunden.",
+      "subtitle": "Technisch bewertete Antwort innerhalb von 48 Stunden.",
       "button": "Anfrage"
     }
   },
@@ -282,14 +282,14 @@
         "Eigenes Mitutoyo-CMM",
         "ISO 9001 + 14001",
         "Slowenien & EU",
-        "RFQ-Antwort innerhalb von 72 h"
+        "RFQ-Antwort innerhalb von 48 h"
       ]
     }
   },
   "storitve": {
     "meta": {
       "title": "Leistungen — CNC-Drehen und Serienfertigung",
-      "description": "Präzisions-CNC-Drehen bis ø 200 mm, Millturn mit Y-Achse, Sub-Spindel-Bearbeitung und Serienfertigung komplexer Bauteile. Spezialisiert auf Serien ab 500 Stück."
+      "description": "Präzisions-CNC-Drehen bis ø 220 mm (von der Stange bis ø 82 mm), Millturn mit Y-Achse, Sub-Spindel-Bearbeitung und Serienfertigung komplexer Bauteile. Spezialisiert auf Serien ab 500 Stück."
     },
     "hero": {
       "eyebrow": "Leistungen",
@@ -299,7 +299,7 @@
     "capabilities": [
       {
         "title": "CNC-Drehen",
-        "body": "Präzise Drehteile bis ø 200 mm Durchmesser. Stabile Oberflächenqualität und enge Toleranzen für anspruchsvolle Anwendungen.",
+        "body": "Präzise Drehteile bis ø 220 mm Durchmesser (von der Stange bis ø 82 mm). Stabile Oberflächenqualität und enge Toleranzen für anspruchsvolle Anwendungen.",
         "points": [
           "Innen- und Außengewinde",
           "Konische und Radius-Sitze",
@@ -359,7 +359,7 @@
       "specs": [
         {
           "label": "Max. Drehdurchmesser",
-          "value": "bis ø 200 mm"
+          "value": "bis ø 220 mm (von der Stange bis ø 82 mm)"
         },
         {
           "label": "Serien",
@@ -382,7 +382,7 @@
       "rows": [
         {
           "label": "Max. Drehdurchmesser",
-          "value": "bis ø 200 mm"
+          "value": "bis ø 220 mm (von der Stange bis ø 82 mm)"
         },
         {
           "label": "Technologien",
@@ -418,7 +418,7 @@
         },
         {
           "label": "RFQ-Antwort",
-          "value": "Technisch bewertete Antwort innerhalb von 72 Stunden"
+          "value": "Technisch bewertete Antwort innerhalb von 48 Stunden"
         }
       ],
       "footnote": "Spezifische Parameter (max. Teilelänge, Toleranzbereiche, Ra-Oberflächenwerte) werden pro RFQ bestimmt. Senden Sie uns eine Zeichnung oder ein 3D-Modell und wir bereiten eine technisch bewertete Antwort vor."
@@ -442,11 +442,11 @@
         },
         {
           "q": "Wie schnell ist Ihre RFQ-Antwort?",
-          "a": "Wir bemühen uns, auf jede Anfrage innerhalb von 72 Stunden mit einer technisch bewerteten Rückmeldung zu antworten. Wenn Sie schneller eine Antwort benötigen, kennzeichnen Sie dies in Ihrer Anfrage."
+          "a": "Wir bemühen uns, auf jede Anfrage innerhalb von 48 Stunden mit einer technisch bewerteten Rückmeldung zu antworten. Wenn Sie schneller eine Antwort benötigen, kennzeichnen Sie dies in Ihrer Anfrage."
         },
         {
           "q": "Wie groß ist der maximale Teiledurchmesser?",
-          "a": "Der maximale Drehdurchmesser beträgt ø 200 mm. Spezifische Parameter (Länge, Toleranzen, Ra) werden pro RFQ bestimmt — senden Sie uns eine Zeichnung oder ein 3D-Modell und wir bereiten eine Antwort vor."
+          "a": "Der maximale Drehdurchmesser beträgt ø 220 mm (von der Stange bis ø 82 mm). Spezifische Parameter (Länge, Toleranzen, Ra) werden pro RFQ bestimmt — senden Sie uns eine Zeichnung oder ein 3D-Modell und wir bereiten eine Antwort vor."
         }
       ]
     }
