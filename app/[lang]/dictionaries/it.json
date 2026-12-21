@@ -1,167 +1,647 @@
 {
-  "nav": { "home": "Home", "services": "Servizi", "industries": "Settori", "quality": "Qualità", "about": "Chi siamo", "contact": "Contatti" },
-  "cta": { "inquiry": "Richiesta", "sendRfq": "Invia RFQ", "menuOpen": "Apri menu", "menuClose": "Chiudi menu", "ariaHome": "MOH — Home" },
-  "common": { "readMore": "Scopri di più", "learnCapabilities": "Scopri le capacità", "sendInquiry": "Invia richiesta" },
-  "ctaSection": { "title": "Avete disegni o documentazione tecnica?", "body": "Inviateci una richiesta (RFQ) e a breve riceverete un'offerta tecnicamente valutata.", "buttonPrimary": "Invia RFQ" },
+  "nav": {
+    "home": "Home",
+    "services": "Servizi",
+    "industries": "Settori",
+    "quality": "Qualità",
+    "about": "Chi siamo",
+    "contact": "Contatti"
+  },
+  "cta": {
+    "inquiry": "Richiesta",
+    "sendRfq": "Invia RFQ",
+    "menuOpen": "Apri menu",
+    "menuClose": "Chiudi menu",
+    "ariaHome": "MOH — Home"
+  },
+  "common": {
+    "readMore": "Scopri di più",
+    "learnCapabilities": "Scopri le capacità",
+    "sendInquiry": "Invia richiesta"
+  },
+  "ctaSection": {
+    "title": "Avete disegni o documentazione tecnica?",
+    "body": "Inviateci una richiesta (RFQ) e a breve riceverete un'offerta tecnicamente valutata.",
+    "buttonPrimary": "Invia RFQ"
+  },
   "footer": {
     "tagline": "Tornitura CNC di precisione e produzione in serie di componenti complessi. Fornitore Tier 2 per partner Tier 1 nel settore automotive.",
-    "navigationTitle": "Navigazione", "contactTitle": "Contatti",
-    "address": "Kidričeva cesta 101\n4220 Škofja Loka, Slovenia", "hours": "Lun–Ven, 8:00–17:00",
-    "rights": "Tutti i diritti riservati", "precisionEu": "Lavorazione CNC di precisione · Slovenia · UE",
-    "facebookAria": "MOH su Facebook", "instagramAria": "MOH su Instagram", "linkedinAria": "MOH su LinkedIn"
+    "navigationTitle": "Navigazione",
+    "contactTitle": "Contatti",
+    "address": "Kidričeva cesta 101\n4220 Škofja Loka, Slovenia",
+    "hours": "Lun–Ven, 8:00–17:00",
+    "rights": "Tutti i diritti riservati",
+    "precisionEu": "Lavorazione CNC di precisione · Slovenia · UE",
+    "linkedinAria": "MOH su LinkedIn",
+    "vatLabel": "P. IVA",
+    "vatValue": "SI21221685"
   },
-  "topbar": { "address": "Kidričeva cesta 101, Škofja Loka", "hours": "Lun–Ven, 8:00–17:00" },
-  "languages": { "switcherLabel": "Lingua", "sl": "Slovensko", "en": "English", "de": "Deutsch", "it": "Italiano" },
+  "topbar": {
+    "address": "Kidričeva cesta 101, Škofja Loka",
+    "hours": "Lun–Ven, 8:00–17:00"
+  },
+  "languages": {
+    "switcherLabel": "Lingua",
+    "sl": "Slovensko",
+    "en": "English",
+    "de": "Deutsch",
+    "it": "Italiano"
+  },
   "home": {
-    "hero": { "chip": "Tornitura CNC di precisione · Partner Tier 2 · Škofja Loka, UE", "title": "Lavorazione CNC completa dei metalli", "subtitle": "Flessibilità e affidabilità — il nostro standard quotidiano.", "ctaAbout": "Chi siamo", "ctaServices": "Servizi", "ctaInquiry": "Richiesta", "isoLabel": "Sistema di gestione certificato" },
+    "hero": {
+      "chip": "Tornitura CNC di precisione · Partner Tier 2 · Škofja Loka, UE",
+      "title": "Lavorazione CNC completa dei metalli",
+      "subtitle": "Flessibilità e affidabilità — il nostro standard quotidiano.",
+      "ctaAbout": "Chi siamo",
+      "ctaServices": "Servizi",
+      "ctaInquiry": "Richiesta",
+      "isoLabel": "Sistema di gestione certificato"
+    },
     "supplyChain": [
-      { "eyebrow": "Il nostro focus", "value": "Serie da 500+", "body": "Specializzati nella produzione in serie, non nei pezzi singoli." },
-      { "eyebrow": "Esperienza", "value": "10 anni", "body": "Un decennio di esperienza su componenti complessi e serie impegnative." },
-      { "eyebrow": "Posizione", "value": "Tier 2", "body": "Fornitore per partner Tier 1 nel settore automotive." },
-      { "eyebrow": "Mercati", "value": "SI · IT · AT · DE", "body": "Consegne in Slovenia e nei mercati centroeuropei limitrofi." }
+      {
+        "eyebrow": "Il nostro focus",
+        "value": "Serie da 500+",
+        "body": "Specializzati nella produzione in serie, non nei pezzi singoli."
+      },
+      {
+        "eyebrow": "Esperienza",
+        "value": "10 anni",
+        "body": "Un decennio di esperienza su componenti complessi e serie impegnative."
+      },
+      {
+        "eyebrow": "Posizione",
+        "value": "Tier 2",
+        "body": "Fornitore per partner Tier 1 nel settore automotive."
+      },
+      {
+        "eyebrow": "Mercati",
+        "value": "Slovenia e UE",
+        "body": "Consegne in Slovenia e nei mercati centroeuropei limitrofi."
+      }
     ],
-    "approach": { "eyebrow": "Il nostro approccio", "title": "Flessibilità e affidabilità.", "body": "Rispondiamo rapidamente e ci adattiamo alle esigenze specifiche di ogni progetto. Un'ottima organizzazione produttiva garantisce l'integrazione fluida di ogni fase.", "cta": "Scopri di più su di noi" },
-    "services": { "eyebrow": "Servizi", "title": "Tre servizi chiave", "items": [
-      { "title": "TORNITURA CNC", "body": "Tornitura di precisione di pezzi complessi con asse Y, utensili motorizzati e lavorazione in sub-mandrino in un unico fissaggio." },
-      { "title": "PRODUZIONE IN SERIE", "body": "Specializzati in serie da 500 pezzi in su, dove contano qualità costante e flusso stabile." },
-      { "title": "CONTROLLO QUALITÀ", "body": "Controllo CMM interno con strumentazione Mitutoyo e tracciabilità documentata per ogni lotto." }
-    ] },
-    "why": { "eyebrow": "Perché MOH", "title": "Affidabilità. Velocità. Precisione.", "items": [
-      { "title": "Risposta rapida", "body": "Risposta tecnicamente valutata alla vostra RFQ entro 72 ore." },
-      { "title": "Team esperto", "body": "Operatori con un decennio di esperienza pratica." },
-      { "title": "Qualità certificata", "body": "Controllo CMM Mitutoyo, ISO 9001 e 14001." }
-    ] },
-    "gallery": { "eyebrow": "Galleria", "title": "Uno sguardo nella produzione", "subtitle": "Dai pezzi di precisione all'officina — dove la qualità nasce insieme." },
-    "stats": { "eyebrow": "In numeri", "title": "Un decennio che possiamo misurare", "items": [
-      { "value": "800+", "label": "Progetti completati" }, { "value": "80+", "label": "Clienti soddisfatti" },
-      { "value": "10+", "label": "Anni nel settore" }, { "value": "100%", "label": "Lotti tracciabili" }
-    ] },
-    "testimonials": { "eyebrow": "Referenze", "title": "Cosa dicono i nostri clienti", "starsAria": "5 stelle", "items": [
-      { "quote": "Affidabilità. Sempre disponibili, rapidi e realistici sulle scadenze.", "role": "Ingegnere R&S", "context": "Fornitore Tier 1, automotive, SI" },
-      { "quote": "Nessun reclamo sui pezzi consegnati. Qualità che la filiera Tier 1 si aspetta.", "role": "Responsabile produzione", "context": "Produttore idraulica, AT" },
-      { "quote": "Risposte rapide alle RFQ e consegne costanti. Know-how tecnico che si sente.", "role": "Responsabile acquisti", "context": "Partner industriale, DE" }
-    ] },
-    "location": { "eyebrow": "Dove siamo", "title": "Ci trovate a Škofja Loka.", "body": "Le nostre porte sono aperte a partner e richieste. Chiamateci, scrivete una mail o venite di persona.", "addressLabel": "Indirizzo", "phoneLabel": "Telefono", "emailLabel": "Email", "hoursLabel": "Orari", "hoursValue": "Lun–Ven, 8:00–17:00", "openInMaps": "Apri in Google Maps" },
-    "ctaBar": { "title": "Inviateci una richiesta.", "subtitle": "Risposta tecnicamente valutata entro 72 ore.", "button": "Richiesta" }
+    "approach": {
+      "eyebrow": "Il nostro approccio",
+      "title": "Flessibilità e affidabilità.",
+      "body": "Rispondiamo rapidamente e ci adattiamo alle esigenze specifiche di ogni progetto. Un'ottima organizzazione produttiva garantisce l'integrazione fluida di ogni fase.",
+      "cta": "Scopri di più su di noi"
+    },
+    "services": {
+      "eyebrow": "Servizi",
+      "title": "Tre servizi chiave",
+      "items": [
+        {
+          "title": "TORNITURA CNC",
+          "body": "Tornitura di precisione di pezzi complessi con asse Y, utensili motorizzati e lavorazione in sub-mandrino in un unico fissaggio."
+        },
+        {
+          "title": "PRODUZIONE IN SERIE",
+          "body": "Specializzati in serie da 500 pezzi in su, dove contano qualità costante e flusso stabile."
+        },
+        {
+          "title": "CONTROLLO QUALITÀ",
+          "body": "Controllo CMM interno con strumentazione Mitutoyo e tracciabilità documentata per ogni lotto."
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "Perché MOH",
+      "title": "Affidabilità. Velocità. Precisione.",
+      "items": [
+        {
+          "title": "Risposta rapida",
+          "body": "Risposta tecnicamente valutata alla vostra RFQ entro 72 ore."
+        },
+        {
+          "title": "Team esperto",
+          "body": "Operatori con un decennio di esperienza pratica."
+        },
+        {
+          "title": "Qualità certificata",
+          "body": "Controllo CMM Mitutoyo, ISO 9001 e 14001."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Galleria",
+      "title": "Uno sguardo nella produzione",
+      "subtitle": "Dai pezzi di precisione all'officina — dove la qualità nasce insieme."
+    },
+    "stats": {
+      "eyebrow": "In numeri",
+      "title": "Un decennio che possiamo misurare",
+      "items": [
+        {
+          "value": "800+",
+          "label": "Progetti completati"
+        },
+        {
+          "value": "80+",
+          "label": "Clienti soddisfatti"
+        },
+        {
+          "value": "10+",
+          "label": "Anni nel settore"
+        },
+        {
+          "value": "100%",
+          "label": "Lotti tracciabili"
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Referenze",
+      "title": "Cosa dicono i nostri clienti",
+      "starsAria": "5 stelle",
+      "items": [
+        {
+          "quote": "Affidabilità. Sempre disponibili, rapidi e realistici sulle scadenze.",
+          "role": "Ingegnere R&S",
+          "context": "Fornitore Tier 1, automotive, SI"
+        },
+        {
+          "quote": "Nessun reclamo sui pezzi consegnati. Qualità che la filiera Tier 1 si aspetta.",
+          "role": "Responsabile produzione",
+          "context": "Produttore idraulica, AT"
+        },
+        {
+          "quote": "Risposte rapide alle RFQ e consegne costanti. Know-how tecnico che si sente.",
+          "role": "Responsabile acquisti",
+          "context": "Partner industriale, DE"
+        }
+      ]
+    },
+    "location": {
+      "eyebrow": "Dove siamo",
+      "title": "Ci trovate a Škofja Loka.",
+      "body": "Le nostre porte sono aperte a partner e richieste. Chiamateci, scrivete una mail o venite di persona.",
+      "addressLabel": "Indirizzo",
+      "phoneLabel": "Telefono",
+      "emailLabel": "Email",
+      "hoursLabel": "Orari",
+      "hoursValue": "Lun–Ven, 8:00–17:00",
+      "openInMaps": "Apri in Google Maps"
+    },
+    "ctaBar": {
+      "title": "Inviateci una richiesta.",
+      "subtitle": "Risposta tecnicamente valutata entro 72 ore.",
+      "button": "Richiesta"
+    }
   },
   "start": {
-    "hero": { "chip": "MOH · Lavorazione CNC di precisione · Partner Tier 2", "titlePart1": "Da quale", "titleHighlight": "settore", "titlePart2": "venite?", "subtitle": "Scegliete il vostro settore e vi mostreremo come possiamo aiutarvi — dalle capacità alle certificazioni che contano per voi." },
+    "hero": {
+      "chip": "MOH · Lavorazione CNC di precisione · Partner Tier 2",
+      "titlePart1": "Da quale",
+      "titleHighlight": "settore",
+      "titlePart2": "venite?",
+      "subtitle": "Scegliete il vostro settore e vi mostreremo come possiamo aiutarvi — dalle capacità alle certificazioni che contano per voi."
+    },
     "cardCta": "Scopri le capacità",
     "industries": {
-      "automotive": { "title": "Automotive", "tag": "Settore principale", "body": "Lavorazione CNC completa da barre e operazioni di finitura su pezzi forgiati — assiemi automotive." },
-      "furniture": { "title": "Componenti per arredo", "tag": "Inox", "body": "Rosette, distanziali, viti e componenti per maniglie — prevalentemente in acciaio inox." },
-      "motorsport": { "title": "Motorsport", "tag": "Performance", "body": "Boccole, alberi, scatole in alluminio e distanziali per applicazioni motorsport e performance." },
-      "hydraulics": { "title": "Idraulica", "tag": "Assiemi", "body": "Raccordi inox, pistoni idraulici e ghiere per assiemi idraulici." }
+      "automotive": {
+        "title": "Automotive",
+        "tag": "Settore principale",
+        "body": "Lavorazione CNC completa da barre e operazioni di finitura su pezzi forgiati — assiemi automotive."
+      },
+      "furniture": {
+        "title": "Componenti per arredo",
+        "tag": "Inox",
+        "body": "Rosette, distanziali, viti e componenti per maniglie — prevalentemente in acciaio inox."
+      },
+      "motorsport": {
+        "title": "Motorsport",
+        "tag": "Performance",
+        "body": "Boccole, alberi, scatole in alluminio e distanziali per applicazioni motorsport e performance."
+      },
+      "hydraulics": {
+        "title": "Idraulica",
+        "tag": "Assiemi",
+        "body": "Raccordi inox, pistoni idraulici e ghiere per assiemi idraulici."
+      }
     },
-    "trustPoints": { "tier2": "Partner Tier 2", "iso": "ISO 9001 + 14001", "markets": "SI · IT · AT · DE", "location": "Škofja Loka, UE" },
+    "trustPoints": {
+      "tier2": "Partner Tier 2",
+      "iso": "ISO 9001 + 14001",
+      "markets": "Slovenia e UE",
+      "location": "Škofja Loka, UE"
+    },
     "fallback": "Oppure continua alla presentazione generale"
   },
   "panogeIndex": {
-    "hero": { "eyebrow": "Settori", "title": "Dove ogni micrometro conta", "intro": "Copriamo il settore automotive (come partner Tier 2), componenti per arredo, motorsport e assiemi idraulici — settori dove gli errori non sono ammessi." },
-    "featured": { "eyebrow": "Il nostro segmento principale", "title": "Industria automotive", "tag": "Settore principale",
+    "meta": {
+      "title": "Settori — automotive, motorsport, idraulica, arredo",
+      "description": "Lavorazione CNC di precisione per automotive, motorsport, idraulica e minuteria per arredo. Fornitore Tier 2, serie da 500, ISO 9001/14001."
+    },
+    "hero": {
+      "eyebrow": "Settori",
+      "title": "Dove ogni micrometro conta",
+      "intro": "Copriamo il settore automotive (come partner Tier 2), componenti per arredo, motorsport e assiemi idraulici — settori dove gli errori non sono ammessi."
+    },
+    "featured": {
+      "eyebrow": "Il nostro segmento principale",
+      "title": "Industria automotive",
+      "tag": "Settore principale",
       "intro": "Il nostro segmento centrale. Come fornitore Tier 2 per partner Tier 1, produciamo in due flussi produttivi — lavorazione in serie completa da barre tonde e operazioni di finitura CNC su pezzi forgiati e pressofusi.",
-      "bullets": ["Dalla barra al pezzo finito — tornitura, asse Y, utensili motorizzati, sub-mandrino", "Operazioni di finitura su forgiati — foratura, alesatura, lavorazione di superfici", "Tracciabilità documentata e controllo CMM interno su ogni lotto"],
+      "bullets": [
+        "Dalla barra al pezzo finito — tornitura, asse Y, utensili motorizzati, sub-mandrino",
+        "Operazioni di finitura su forgiati — foratura, alesatura, lavorazione di superfici",
+        "Tracciabilità documentata e controllo CMM interno su ogni lotto"
+      ],
       "cta": "Scopri le capacità"
     },
-    "others": { "eyebrow": "Altri settori", "title": "Dove finiscono inoltre i nostri pezzi", "cta": "Scopri le capacità", "items": [
-      { "key": "furniture", "title": "Componenti per arredo", "tag": "Inox", "body": "Rosette, distanziali, viti, inserti e componenti per maniglie — prevalentemente in acciaio inox. Serie costanti, finitura pulita." },
-      { "key": "motorsport", "title": "Motorsport", "tag": "Performance", "body": "Pezzi torniti di precisione — boccole, alberi, scatole in alluminio, distanziali e componenti funzionali per applicazioni motorsport e performance. Su richiesta lavoriamo anche materiale fornito dal cliente." },
-      { "key": "hydraulics", "title": "Idraulica", "tag": "Assiemi", "body": "Pezzi torniti e fresati per assiemi idraulici — raccordi inox, scatole di cilindri, steli pistone e ghiere. Geometria stretta, superfici controllate e tracciabilità materiale affidabile per lotto." }
-    ] },
-    "shared": { "eyebrow": "Capacità trasversali", "title": "Ciò che vale per tutti i settori", "intro": "Indipendentemente dal settore — il nostro processo, le certificazioni e i tempi di risposta restano gli stessi.",
-      "items": ["Serie da 500 pezzi in su", "CMM Mitutoyo interno", "ISO 9001 + 14001", "SI · IT · AT · DE", "Risposta RFQ entro 72 h"] }
+    "others": {
+      "eyebrow": "Altri settori",
+      "title": "Dove finiscono inoltre i nostri pezzi",
+      "cta": "Scopri le capacità",
+      "items": [
+        {
+          "key": "furniture",
+          "title": "Componenti per arredo",
+          "tag": "Inox",
+          "body": "Rosette, distanziali, viti, inserti e componenti per maniglie — prevalentemente in acciaio inox. Serie costanti, finitura pulita."
+        },
+        {
+          "key": "motorsport",
+          "title": "Motorsport",
+          "tag": "Performance",
+          "body": "Pezzi torniti di precisione — boccole, alberi, scatole in alluminio, distanziali e componenti funzionali per applicazioni motorsport e performance. Su richiesta lavoriamo anche materiale fornito dal cliente."
+        },
+        {
+          "key": "hydraulics",
+          "title": "Idraulica",
+          "tag": "Assiemi",
+          "body": "Pezzi torniti e fresati per assiemi idraulici — raccordi inox, scatole di cilindri, steli pistone e ghiere. Geometria stretta, superfici controllate e tracciabilità materiale affidabile per lotto."
+        }
+      ]
+    },
+    "shared": {
+      "eyebrow": "Capacità trasversali",
+      "title": "Ciò che vale per tutti i settori",
+      "intro": "Indipendentemente dal settore — il nostro processo, le certificazioni e i tempi di risposta restano gli stessi.",
+      "items": [
+        "Serie da 500 pezzi in su",
+        "CMM Mitutoyo interno",
+        "ISO 9001 + 14001",
+        "Slovenia e UE",
+        "Risposta RFQ entro 72 h"
+      ]
+    }
   },
   "storitve": {
-    "meta": { "title": "Servizi — Tornitura CNC e produzione in serie", "description": "Tornitura CNC di precisione fino a ø 200 mm, millturn con asse Y, lavorazione in sub-mandrino e produzione in serie di pezzi complessi. Specializzati in serie da 500 pezzi in su." },
-    "hero": { "eyebrow": "Servizi", "title": "Tornitura CNC e produzione in serie", "intro": "Siamo specializzati nella tornitura CNC di precisione di pezzi complessi e nella produzione in serie da 500 pezzi in su. Pezzi singoli e prototipi non rientrano nel nostro focus." },
+    "meta": {
+      "title": "Servizi — Tornitura CNC e produzione in serie",
+      "description": "Tornitura CNC di precisione fino a ø 200 mm, millturn con asse Y, lavorazione in sub-mandrino e produzione in serie di pezzi complessi. Specializzati in serie da 500 pezzi in su."
+    },
+    "hero": {
+      "eyebrow": "Servizi",
+      "title": "Tornitura CNC e produzione in serie",
+      "intro": "Siamo specializzati nella tornitura CNC di precisione di pezzi complessi e nella produzione in serie da 500 pezzi in su. Pezzi singoli e prototipi non rientrano nel nostro focus."
+    },
     "capabilities": [
-      { "title": "Tornitura CNC", "body": "Pezzi torniti di precisione fino a ø 200 mm. Qualità superficiale stabile e tolleranze strette per applicazioni esigenti.", "points": ["Filettature interne ed esterne", "Sedi coniche e a raggio", "Elevata ripetibilità"] },
-      { "title": "Millturn con asse Y e utensili motorizzati", "body": "Lavorazione combinata su tornio con asse Y e utensili motorizzati. La lavorazione in sub-mandrino permette di completare i pezzi in un solo fissaggio.", "points": ["Lavorazione da barra o sbozzato", "Trasferimento al sub-mandrino", "Fori laterali e dettagli funzionali"] },
-      { "title": "Produzione in serie di geometrie complesse", "body": "Il nostro focus — specializzati in serie da 500 pezzi in su, dove la complessità geometrica richiede un approccio di processo accurato e un flusso stabile.", "points": ["Flusso di serie stabile", "Qualità costante dal primo all'ultimo pezzo", "Documentazione tracciabile"] },
-      { "title": "Inserti metallici", "body": "Inserti per sedi di cuscinetti, boccole filettate e gruppi funzionali che devono lavorare senza errori nell'applicazione finale.", "points": ["Boccole per cuscinetti e filettate", "Intervalli di tolleranza stretti", "Documentazione tracciabile"] },
-      { "title": "Supporto di processo e qualità", "body": "Valutazione tecnica di ogni RFQ, scelta della tecnologia e controllo documentato — dal lancio della serie alla consegna.", "points": ["Feedback DFM", "Controllo CMM interno con strumentazione Mitutoyo", "Documentazione di tracciabilità"] }
+      {
+        "title": "Tornitura CNC",
+        "body": "Pezzi torniti di precisione fino a ø 200 mm. Qualità superficiale stabile e tolleranze strette per applicazioni esigenti.",
+        "points": [
+          "Filettature interne ed esterne",
+          "Sedi coniche e a raggio",
+          "Elevata ripetibilità"
+        ]
+      },
+      {
+        "title": "Millturn con asse Y e utensili motorizzati",
+        "body": "Lavorazione combinata su tornio con asse Y e utensili motorizzati. La lavorazione in sub-mandrino permette di completare i pezzi in un solo fissaggio.",
+        "points": [
+          "Lavorazione da barra o sbozzato",
+          "Trasferimento al sub-mandrino",
+          "Fori laterali e dettagli funzionali"
+        ]
+      },
+      {
+        "title": "Produzione in serie di geometrie complesse",
+        "body": "Il nostro focus — specializzati in serie da 500 pezzi in su, dove la complessità geometrica richiede un approccio di processo accurato e un flusso stabile.",
+        "points": [
+          "Flusso di serie stabile",
+          "Qualità costante dal primo all'ultimo pezzo",
+          "Documentazione tracciabile"
+        ]
+      },
+      {
+        "title": "Inserti metallici",
+        "body": "Inserti per sedi di cuscinetti, boccole filettate e gruppi funzionali che devono lavorare senza errori nell'applicazione finale.",
+        "points": [
+          "Boccole per cuscinetti e filettate",
+          "Intervalli di tolleranza stretti",
+          "Documentazione tracciabile"
+        ]
+      },
+      {
+        "title": "Supporto di processo e qualità",
+        "body": "Valutazione tecnica di ogni RFQ, scelta della tecnologia e controllo documentato — dal lancio della serie alla consegna.",
+        "points": [
+          "Feedback DFM",
+          "Controllo CMM interno con strumentazione Mitutoyo",
+          "Documentazione di tracciabilità"
+        ]
+      },
+      {
+        "title": "Documentazione PPAP e imballaggio",
+        "body": "Esperienza con la documentazione PPAP per la filiera Tier 1. Pezzi imballati secondo specifica del cliente — imballaggio standard o dedicato per una consegna sicura.",
+        "points": [
+          "Esperienza con processi PPAP (Tier 1)",
+          "FAIR, certificati materiale, rapporti di misura",
+          "Imballaggio adeguato secondo specifica"
+        ]
+      }
     ],
-    "machinePark": { "eyebrow": "Capacità", "title": "Parco macchine flessibile e moderno", "intro": "Il nostro approccio si basa sulla giusta scelta tecnologica per ogni pezzo — dal tornio con asse Y alla lavorazione in sub-mandrino in un solo fissaggio — il tutto supportato da processi certificati e controllo CMM interno.",
+    "machinePark": {
+      "eyebrow": "Capacità",
+      "title": "Parco macchine flessibile e moderno",
+      "intro": "Il nostro approccio si basa sulla giusta scelta tecnologica per ogni pezzo — dal tornio con asse Y alla lavorazione in sub-mandrino in un solo fissaggio — il tutto supportato da processi certificati e controllo CMM interno.",
       "specs": [
-        { "label": "Diametro max. di tornitura", "value": "fino a ø 200 mm" },
-        { "label": "Serie", "value": "da 500 pezzi" },
-        { "label": "Materiali", "value": "Acciai, acciai inox, alluminio, ottone, plastomeri" },
-        { "label": "Controllo", "value": "CMM interno + documentazione tracciabile" }
-      ] },
-    "specs": { "eyebrow": "Specifiche tecniche", "title": "Specifiche a colpo d'occhio", "intro": "Caratteristiche tecniche per aiutarvi a valutare rapidamente se siamo il partner giusto per la vostra RFQ.",
+        {
+          "label": "Diametro max. di tornitura",
+          "value": "fino a ø 200 mm"
+        },
+        {
+          "label": "Serie",
+          "value": "da 500 pezzi"
+        },
+        {
+          "label": "Materiali",
+          "value": "Acciai, acciai inox, alluminio, ottone, plastomeri"
+        },
+        {
+          "label": "Controllo",
+          "value": "CMM interno + documentazione tracciabile"
+        }
+      ]
+    },
+    "specs": {
+      "eyebrow": "Specifiche tecniche",
+      "title": "Specifiche a colpo d'occhio",
+      "intro": "Caratteristiche tecniche per aiutarvi a valutare rapidamente se siamo il partner giusto per la vostra RFQ.",
       "rows": [
-        { "label": "Diametro max. di tornitura", "value": "fino a ø 200 mm" },
-        { "label": "Tecnologie", "value": "Asse Y · utensili motorizzati · sub-mandrino (lavorazione in un solo fissaggio)" },
-        { "label": "Materiali", "value": "Acciai · acciai inox · alluminio · ottone · plastomeri" },
-        { "label": "Dimensione serie", "value": "Da 500 pezzi in su — flessibilità per consegne in serie più grandi" },
-        { "label": "Tolleranze", "value": "Tolleranze strette, intervalli specifici per RFQ" },
-        { "label": "Finitura superficiale", "value": "Ra secondo specifica del disegno" },
-        { "label": "Controllo qualità", "value": "CMM interno (Mitutoyo) · documentazione tracciabile al 100%" },
-        { "label": "Certificazioni di sistema", "value": "ISO 9001 · ISO 14001 (SIQ, IQNet)" },
-        { "label": "Mercati di consegna", "value": "SI · IT · AT · DE" },
-        { "label": "Risposta RFQ", "value": "Risposta tecnicamente valutata entro 72 ore" }
+        {
+          "label": "Diametro max. di tornitura",
+          "value": "fino a ø 200 mm"
+        },
+        {
+          "label": "Tecnologie",
+          "value": "Asse Y · utensili motorizzati · sub-mandrino (lavorazione in un solo fissaggio)"
+        },
+        {
+          "label": "Materiali",
+          "value": "Acciai · acciai inox · alluminio · ottone · plastomeri"
+        },
+        {
+          "label": "Dimensione serie",
+          "value": "Da 500 pezzi in su — flessibilità per consegne in serie più grandi"
+        },
+        {
+          "label": "Tolleranze",
+          "value": "Tolleranze strette, intervalli specifici per RFQ"
+        },
+        {
+          "label": "Finitura superficiale",
+          "value": "Ra secondo specifica del disegno"
+        },
+        {
+          "label": "Controllo qualità",
+          "value": "CMM interno (Mitutoyo) · documentazione tracciabile al 100%"
+        },
+        {
+          "label": "Certificazioni di sistema",
+          "value": "ISO 9001 · ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Mercati di consegna",
+          "value": "Slovenia e UE"
+        },
+        {
+          "label": "Risposta RFQ",
+          "value": "Risposta tecnicamente valutata entro 72 ore"
+        }
       ],
       "footnote": "Parametri specifici (lunghezza max. del pezzo, intervalli di tolleranza, Ra di finitura) sono determinati per ogni RFQ. Inviateci un disegno o un modello 3D e prepariamo una risposta tecnicamente valutata."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Le domande più frequenti dei buyer",
+      "intro": "Risposte rapide alle domande più comuni provenienti dalle RFQ.",
+      "items": [
+        {
+          "q": "Qual è la dimensione minima della serie?",
+          "a": "Siamo specializzati in serie da 500 pezzi in su. Pezzi singoli e prototipi non rientrano nel nostro focus, per mantenere flusso stabile e prezzi competitivi."
+        },
+        {
+          "q": "Gestite la documentazione PPAP?",
+          "a": "Sì. Come fornitore Tier 2 per partner Tier 1 prepariamo regolarmente elementi PPAP — FAIR, certificati materiale, rapporti di misura, documentazione di processo. Operiamo con un sistema di gestione certificato ISO 9001 e 14001."
+        },
+        {
+          "q": "Quali materiali lavorate?",
+          "a": "Acciai al carbonio e inox, alluminio e leghe di alluminio, acciai al cromo-molibdeno, ottone. Su richiesta lavoriamo anche materiali speciali o forgiati forniti dal cliente."
+        },
+        {
+          "q": "Quanto è rapida la risposta alle RFQ?",
+          "a": "Cerchiamo di rispondere a ogni RFQ con una risposta tecnicamente valutata entro 72 ore. Se vi serve una risposta più rapida, indicatelo nella richiesta."
+        },
+        {
+          "q": "Qual è il diametro massimo del pezzo?",
+          "a": "Il diametro massimo di tornitura è ø 200 mm. Parametri specifici (lunghezza, tolleranze, Ra) sono determinati per ogni RFQ — inviateci un disegno o un modello 3D e prepariamo una risposta."
+        }
+      ]
     }
   },
   "onas": {
-    "meta": { "title": "Chi siamo — Un decennio di lavorazione CNC di precisione", "description": "MOH è un partner sloveno per la lavorazione CNC di precisione. Fornitore Tier 2 per partner Tier 1 nel settore automotive. Clienti in Slovenia, Italia, Austria e Germania." },
-    "hero": { "eyebrow": "Chi siamo", "title": "Un decennio di lavorazione CNC di precisione", "intro": "MOH è un'azienda slovena di lavorazione CNC. Da 10 anni siamo un partner affidabile per i fornitori Tier 1 nel settore automotive e per clienti esigenti in Slovenia, Italia, Austria e Germania." },
-    "story": { "eyebrow": "La nostra storia", "title": "Specializzati in pezzi complessi",
-      "paragraphs": [
-        "MOH è nato attorno a una semplice convinzione: un pezzo complesso richiede un processo ponderato. Da un decennio consegniamo pezzi dove conta ogni micrometro di tolleranza, ogni dettaglio e ogni scadenza.",
-        "Come partner Tier 2 nella catena di fornitura Tier 1 dell'industria automotive, comprendiamo cosa significa responsabilità nella supply chain. Ogni pezzo che esce dalla nostra produzione segue un processo certificato, documentato e costantemente verificabile.",
-        "Il nostro obiettivo non è essere i più grandi. Il nostro obiettivo è essere affidabili. I clienti si rivolgono a noi quando il loro progetto richiede un partner esperto che risolve, non solo produce."
-      ],
-      "directorName": "Matevž Boh", "directorRole": "Direttore"
+    "meta": {
+      "title": "Chi siamo — Un decennio di lavorazione CNC di precisione",
+      "description": "MOH è un partner sloveno per la lavorazione CNC di precisione. Fornitore Tier 2 per partner Tier 1 nel settore automotive. Clienti in Slovenia e in tutta l'UE."
     },
-    "team": { "eyebrow": "Il nostro team", "title": "Le persone che fanno la differenza", "intro": "Dietro ogni pezzo preciso ci sono persone esperte. Il nostro team riunisce operatori, programmatori e controllori con un decennio di esperienza pratica — ciascuno contribuisce affinché il millesimo pezzo sia uguale al primo." },
-    "pillars": { "eyebrow": "Su cosa puntiamo", "title": "Tre pilastri della collaborazione", "intro": "La nostra promessa non sta in frasi di marketing, ma in ciò che conta nel settore: affidabilità, competenza e comunicazione aperta.",
+    "hero": {
+      "eyebrow": "Chi siamo",
+      "title": "Un decennio di lavorazione CNC di precisione",
+      "intro": "MOH è un'azienda slovena di lavorazione CNC. Da 10 anni siamo un partner affidabile per i fornitori Tier 1 nel settore automotive e per clienti esigenti in Slovenia e in tutta l'UE."
+    },
+    "story": {
+      "eyebrow": "Dal direttore",
+      "title": "Credo in un processo ponderato.",
+      "paragraphs": [
+        "Dieci anni fa ho fondato MOH attorno a una semplice convinzione: un pezzo complesso richiede un processo ponderato. La penso ancora così oggi — e così la pensa tutto il team che ogni giorno lavora nel nostro stabilimento di Škofja Loka.",
+        "Siamo un partner Tier 2 nella catena di fornitura Tier 1 dell'industria automotive. So cosa significa responsabilità in una supply chain. Ogni pezzo che esce dalla nostra produzione è il risultato di un processo certificato, documentato e costantemente verificabile. Non perché debba esserlo, ma perché è l'unico modo per ricambiare con qualità la fiducia che ci accordate.",
+        "Il nostro obiettivo non è essere i più grandi. Il nostro obiettivo è essere affidabili. I clienti si rivolgono a noi quando il loro progetto richiede un partner che risolve, non solo produce."
+      ],
+      "directorName": "Matevž Boh",
+      "directorRole": "Direttore"
+    },
+    "team": {
+      "eyebrow": "Il nostro team",
+      "title": "Le persone che fanno la differenza",
+      "intro": "Dietro ogni pezzo preciso ci sono persone esperte. Il nostro team riunisce operatori, programmatori e controllori con un decennio di esperienza pratica — ciascuno contribuisce affinché il millesimo pezzo sia uguale al primo."
+    },
+    "pillars": {
+      "eyebrow": "Su cosa puntiamo",
+      "title": "Tre pilastri della collaborazione",
+      "intro": "La nostra promessa non sta in frasi di marketing, ma in ciò che conta nel settore: affidabilità, competenza e comunicazione aperta.",
       "items": [
-        { "title": "Partnership di lungo periodo", "body": "I nostri rapporti con i clienti durano anni. Sappiamo che in una catena di fornitura industriale la fiducia conta più del prezzo più basso." },
-        { "title": "Competenza tecnica", "body": "Un decennio di esperienza con geometrie complesse ci permette di proporre miglioramenti di processo già in fase di RFQ e ridurre i rischi." },
-        { "title": "Consegne internazionali", "body": "I nostri pezzi sono prodotti in Slovenia e raggiungono clienti in Italia, Austria e Germania — con documentazione e scadenze conformi agli standard del settore Tier 1." }
-      ] },
+        {
+          "title": "Partnership di lungo periodo",
+          "body": "I nostri rapporti con i clienti durano anni. Sappiamo che in una catena di fornitura industriale la fiducia conta più del prezzo più basso."
+        },
+        {
+          "title": "Competenza tecnica",
+          "body": "Un decennio di esperienza con geometrie complesse ci permette di proporre miglioramenti di processo già in fase di RFQ e ridurre i rischi."
+        },
+        {
+          "title": "Consegne internazionali",
+          "body": "I nostri pezzi sono prodotti in Slovenia e raggiungono clienti in tutta l'UE — con documentazione e scadenze conformi agli standard del settore Tier 1."
+        }
+      ]
+    },
+    "expertise": {
+      "eyebrow": "Competenze",
+      "title": "Aree che padroneggiamo",
+      "items": [
+        "Tornitura CNC",
+        "Produzione in serie di pezzi metallici",
+        "Millturn con asse Y e utensili motorizzati",
+        "Lavorazione in sub-mandrino in un unico fissaggio",
+        "Operazioni di finitura su forgiati e pressofusi",
+        "Documentazione PPAP",
+        "Fornitura automotive Tier 2",
+        "Componenti idraulici",
+        "Ferramenta per arredo in inox",
+        "Controllo dimensionale CMM",
+        "Gestione qualità ISO 9001 / ISO 14001"
+      ]
+    },
     "facts": {
-      "presenceLabel": "Presenza nel settore", "presenceValue": "10 anni", "presenceBody": "Un decennio di lavoro su pezzi complessi e serie per clienti esigenti.",
-      "positionLabel": "Posizione nella supply chain", "positionValue": "Tier 2", "positionBody": "Fornitore per partner Tier 1 nel settore automotive.",
-      "marketsLabel": "Mercati", "marketsBody": "Consegne in Slovenia e nei mercati centroeuropei limitrofi.",
-      "countries": ["Slovenia", "Italia", "Austria", "Germania"]
+      "presenceLabel": "Presenza nel settore",
+      "presenceValue": "10 anni",
+      "presenceBody": "Un decennio di lavoro su pezzi complessi e serie per clienti esigenti.",
+      "positionLabel": "Posizione nella supply chain",
+      "positionValue": "Tier 2",
+      "positionBody": "Fornitore per partner Tier 1 nel settore automotive.",
+      "marketsLabel": "Mercati",
+      "marketsBody": "Consegne in Slovenia e nei mercati centroeuropei limitrofi.",
+      "countries": [
+        "Slovenia",
+        "UE"
+      ]
     }
   },
   "kakovost": {
-    "meta": { "title": "Qualità — ISO 9001 e ISO 14001", "description": "Qualità senza compromessi. Certificazioni ISO 9001 e ISO 14001, controllo CMM interno, tracciabilità documentata e processo di controllo maturo." },
-    "hero": { "eyebrow": "Qualità", "title": "Qualità senza compromessi", "intro": "I nostri clienti contano sul fatto che ogni pezzo consegnato corrisponda alla specifica. Sistema di gestione certificato, controllo CMM interno e tracciabilità documentata sono il fondamento, non un extra." },
-    "certificates": { "eyebrow": "Certificazioni", "title": "ISO 9001 e ISO 14001",
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Qualità — domande frequenti",
+      "intro": "Risposte rapide su certificazioni, misurazione e tracciabilità.",
+      "items": [
+        {
+          "q": "Siete certificati?",
+          "a": "Sì — ISO 9001 e ISO 14001, rilasciate da SIQ (Q-2272 / E-645). Entrambi i sistemi di gestione sono sottoposti ad audit annuale."
+        },
+        {
+          "q": "Quali misurazioni e documentazione fornite?",
+          "a": "Controllo dimensionale su CMM Mitutoyo, con protocolli di misura, certificati di materiale e documentazione a livello PPAP per lotto su richiesta."
+        },
+        {
+          "q": "Come garantite la tracciabilità lungo una serie?",
+          "a": "Tracciabilità di misura documentata per lotto, con controllo del primo pezzo e controllo in processo su ogni serie — la base che i partner Tier 1 si aspettano."
+        }
+      ]
+    },
+    "meta": {
+      "title": "Qualità — ISO 9001 e ISO 14001",
+      "description": "Qualità senza compromessi. Certificazioni ISO 9001 e ISO 14001, controllo CMM interno, tracciabilità documentata e processo di controllo maturo."
+    },
+    "hero": {
+      "eyebrow": "Qualità",
+      "title": "Qualità senza compromessi",
+      "intro": "I nostri clienti contano sul fatto che ogni pezzo consegnato corrisponda alla specifica. Sistema di gestione certificato, controllo CMM interno e tracciabilità documentata sono il fondamento, non un extra."
+    },
+    "certificates": {
+      "eyebrow": "Certificazioni",
+      "title": "ISO 9001 e ISO 14001",
       "intro": "I nostri processi sono allineati agli standard internazionali per la gestione della qualità e ambientale. Siamo certificati presso l'Istituto sloveno per la qualità e la metrologia (SIQ) e parte della rete internazionale IQNet.",
       "items": [
-        { "label": "ISO 9001", "name": "Sistema di gestione della qualità", "body": "Processi certificati per garantire qualità stabile, tracciabilità e miglioramento continuo." },
-        { "label": "ISO 14001", "name": "Sistema di gestione ambientale", "body": "La responsabilità ambientale è integrata nei nostri processi — dalla scelta dei materiali alla gestione dei rifiuti." }
+        {
+          "label": "ISO 9001",
+          "name": "Sistema di gestione della qualità",
+          "body": "Processi certificati per garantire qualità stabile, tracciabilità e miglioramento continuo."
+        },
+        {
+          "label": "ISO 14001",
+          "name": "Sistema di gestione ambientale",
+          "body": "La responsabilità ambientale è integrata nei nostri processi — dalla scelta dei materiali alla gestione dei rifiuti."
+        }
       ],
-      "badgeTitle": "Marchi di certificazione", "issuer": "Emesso da SIQ Lubiana · membro IQNet"
+      "badgeTitle": "Marchi di certificazione",
+      "issuer": "Emesso da SIQ Lubiana · membro IQNet"
     },
-    "cmm": { "eyebrow": "Sala metrologica", "title": "Controllo CMM interno",
+    "cmm": {
+      "eyebrow": "Sala metrologica",
+      "title": "Controllo CMM interno",
       "intro": "Le macchine di misura a coordinate ci permettono una verifica dimensionale oggettiva di pezzi esigenti. Ogni rapporto di misura viene archiviato e legato a uno specifico lotto.",
-      "points": ["Rapporti dimensionali di primo, intermedio e fine controllo", "Verifica dei requisiti geometrici e di tolleranza (GD&T)", "Tracciabilità delle misure su lotto e operazione specifici", "Controllo statistico di processo per la produzione in serie"]
+      "points": [
+        "Rapporti dimensionali di primo, intermedio e fine controllo",
+        "Verifica dei requisiti geometrici e di tolleranza (GD&T)",
+        "Tracciabilità delle misure su lotto e operazione specifici",
+        "Controllo statistico di processo per la produzione in serie"
+      ]
     },
-    "process": { "eyebrow": "Filosofia della qualità", "title": "Quattro passi — sempre uguali", "intro": "La qualità non è casuale. Ogni pezzo è il risultato di un processo strutturato che seguiamo in modo coerente, indipendentemente dalla dimensione del lotto.",
+    "process": {
+      "eyebrow": "Filosofia della qualità",
+      "title": "Quattro passi — sempre uguali",
+      "intro": "La qualità non è casuale. Ogni pezzo è il risultato di un processo strutturato che seguiamo in modo coerente, indipendentemente dalla dimensione del lotto.",
       "items": [
-        { "step": "01", "title": "Valutazione tecnica", "body": "Ogni RFQ viene esaminata con logica DFM. Identifichiamo geometrie a rischio e proponiamo miglioramenti prima dell'avvio della serie." },
-        { "step": "02", "title": "Controllo CMM interno", "body": "I controlli dimensionali avvengono nella nostra sala metrologica. La CMM garantisce una verifica oggettiva degli intervalli di tolleranza." },
-        { "step": "03", "title": "Documentazione di tracciabilità", "body": "Ogni lotto è accompagnato da documentazione tracciabile — dal materiale al trattamento termico fino al protocollo di misura finale." },
-        { "step": "04", "title": "Stabilità del lotto", "body": "Il controllo di processo garantisce che il millesimo pezzo sia uguale al primo. Monitoriamo costantemente i parametri produttivi chiave." }
+        {
+          "step": "01",
+          "title": "Valutazione tecnica",
+          "body": "Ogni RFQ viene esaminata con logica DFM. Identifichiamo geometrie a rischio e proponiamo miglioramenti prima dell'avvio della serie."
+        },
+        {
+          "step": "02",
+          "title": "Controllo CMM interno",
+          "body": "I controlli dimensionali avvengono nella nostra sala metrologica. La CMM garantisce una verifica oggettiva degli intervalli di tolleranza."
+        },
+        {
+          "step": "03",
+          "title": "Documentazione di tracciabilità",
+          "body": "Ogni lotto è accompagnato da documentazione tracciabile — dal materiale al trattamento termico fino al protocollo di misura finale."
+        },
+        {
+          "step": "04",
+          "title": "Stabilità del lotto",
+          "body": "Il controllo di processo garantisce che il millesimo pezzo sia uguale al primo. Monitoriamo costantemente i parametri produttivi chiave."
+        }
       ]
     }
   },
   "kontakt": {
-    "meta": { "title": "Contatti — RFQ e richieste", "description": "Inviateci una richiesta (RFQ). Email info@moh.si. Risposta rapida e tecnicamente valutata a ogni richiesta." },
-    "hero": { "eyebrow": "Contatti", "title": "Inviateci una richiesta (RFQ)", "intro": "Siamo a una sola email di distanza. Inviateci documentazione o una breve descrizione del pezzo, e a breve riceverete una risposta tecnicamente valutata." },
-    "contact": { "title": "Contatti", "intro": "Per RFQ e domande tecniche siamo raggiungibili attraverso tutti i canali sottostanti.",
-      "emailLabel": "Email", "phoneLabel": "Telefono",
-      "whatsappLabel": "WhatsApp", "whatsappHint": "Per domande rapide e l'invio di foto dei pezzi.",
-      "locationLabel": "Sede", "addressLine1": "Kidričeva cesta 101", "addressLine2": "4220 Škofja Loka, Slovenia",
-      "hoursLabel": "Orari", "hoursValue": "Lun–Ven, 8:00–17:00",
-      "companyLabel": "Azienda", "companyValue": "MOH", "companyMeta": "Partner Tier 2 · ISO 9001 · ISO 14001"
+    "meta": {
+      "title": "Contatti — RFQ e richieste",
+      "description": "Inviateci una richiesta (RFQ). Email info@moh.si. Risposta rapida e tecnicamente valutata a ogni richiesta."
+    },
+    "hero": {
+      "eyebrow": "Contatti",
+      "title": "Inviateci una richiesta (RFQ)",
+      "intro": "Siamo a una sola email di distanza. Inviateci documentazione o una breve descrizione del pezzo, e a breve riceverete una risposta tecnicamente valutata."
+    },
+    "contact": {
+      "title": "Contatti",
+      "intro": "Per RFQ e domande tecniche siamo raggiungibili attraverso tutti i canali sottostanti.",
+      "emailLabel": "Email",
+      "phoneLabel": "Telefono",
+      "whatsappLabel": "WhatsApp",
+      "whatsappHint": "Per domande rapide e l'invio di foto dei pezzi.",
+      "locationLabel": "Sede",
+      "addressLine1": "Kidričeva cesta 101",
+      "addressLine2": "4220 Škofja Loka, Slovenia",
+      "hoursLabel": "Orari",
+      "hoursValue": "Lun–Ven, 8:00–17:00",
+      "companyLabel": "Azienda",
+      "companyValue": "MOH",
+      "companyMeta": "Partner Tier 2 · ISO 9001 · ISO 14001",
+      "vatLabel": "P. IVA",
+      "vatValue": "SI21221685"
     }
   },
   "rfqForm": {
@@ -169,19 +649,212 @@
     "intro": "Inviate ciò che avete ora — disegni, modelli 3D, descrizioni o foto. Prima ci inviate la documentazione, prima rispondiamo.",
     "ariaLabel": "Modulo RFQ",
     "fields": {
-      "name": "Nome e cognome", "namePh": "Mario Rossi",
-      "company": "Azienda", "companyPh": "La vostra azienda Srl",
-      "email": "Email", "emailPh": "voi@azienda.it",
-      "phone": "Telefono", "phonePh": "+386 ...",
-      "quantity": "Quantità annuale prevista", "quantityPh": "es. 5.000 pz / anno",
-      "material": "Materiale", "materialPh": "es. acciaio inox 1.4305",
+      "name": "Nome e cognome",
+      "namePh": "Mario Rossi",
+      "company": "Azienda",
+      "companyPh": "La vostra azienda Srl",
+      "email": "Email",
+      "emailPh": "voi@azienda.it",
+      "phone": "Telefono",
+      "phonePh": "+386 ...",
+      "quantity": "Quantità annuale prevista",
+      "quantityPh": "es. 5.000 pz / anno",
+      "material": "Materiale",
+      "materialPh": "es. acciaio inox 1.4305",
       "message": "Descrizione del pezzo / progetto",
       "messagePh": "Breve descrizione del pezzo, tolleranze critiche, tempistica di consegna prevista, tipo di operazioni (tornitura, foratura, alesatura, lavorazione superficiale)..."
     },
-    "files": { "label": "Documentazione tecnica", "hint": "STEP, STP, PDF, DWG, DXF, ZIP, immagini. Max 5 file, 10 MB per file.", "attachButton": "Allega file", "countSuffix": "/ 5 file", "removeAria": "Rimuovi" },
+    "files": {
+      "label": "Documentazione tecnica",
+      "hint": "STEP, STP, PDF, DWG, DXF, ZIP, immagini. Max 5 file, 10 MB per file.",
+      "attachButton": "Allega file",
+      "countSuffix": "/ 5 file",
+      "removeAria": "Rimuovi"
+    },
     "consent": "Inviando, accettate di essere contattati riguardo la vostra richiesta.",
-    "submit": "Invia richiesta", "submitting": "Invio in corso…",
-    "success": { "title": "Grazie — richiesta ricevuta.", "body": "Abbiamo ricevuto la vostra richiesta. A breve riceverete una risposta tecnicamente valutata.", "another": "Invia un'altra richiesta" },
-    "errors": { "generic": "Invio non riuscito. Riprovate più tardi.", "network": "Impossibile connettersi. Riprovate più tardi o scrivete a info@moh.si." }
+    "submit": "Invia richiesta",
+    "submitting": "Invio in corso…",
+    "success": {
+      "title": "Grazie — richiesta ricevuta.",
+      "body": "Abbiamo ricevuto la vostra richiesta. A breve riceverete una risposta tecnicamente valutata.",
+      "another": "Invia un'altra richiesta"
+    },
+    "errors": {
+      "generic": "Invio non riuscito. Riprovate più tardi.",
+      "network": "Impossibile connettersi. Riprovate più tardi o scrivete a info@moh.si."
+    }
+  },
+  "legal": {
+    "privacyLink": "Privacy",
+    "imprintLink": "Note legali",
+    "termsLink": "Termini e condizioni",
+    "terms": {
+      "meta": {
+        "title": "Termini e condizioni",
+        "description": "Condizioni generali di utilizzo del sito www.moh.si — diritti e obblighi degli utenti, disponibilità, limitazione di responsabilità e risoluzione delle controversie."
+      },
+      "hero": {
+        "eyebrow": "Note legali",
+        "title": "Condizioni generali",
+        "intro": "Condizioni generali di utilizzo del sito www.moh.si. Utilizzando il sito, l'utente accetta le condizioni di seguito riportate."
+      },
+      "updatedLabel": "Ultimo aggiornamento",
+      "updatedDate": "14 maggio 2026",
+      "sections": [
+        {
+          "title": "Disposizioni generali",
+          "body": "Le presenti condizioni generali di utilizzo (di seguito: condizioni di utilizzo) del sito www.moh.si (di seguito: il sito) disciplinano l'uso dei contenuti del sito. Costituiscono un accordo giuridicamente valido e vincolante tra MOH d.o.o., Ulica Jerneja Petriča 7, 1291 Škofljica (di seguito: il fornitore), e qualsiasi persona che visiti e/o utilizzi il sito in qualsiasi modo (di seguito: l'utente). Il fornitore si riserva il diritto di modificare e/o eliminare qualsiasi parte del sito senza preavviso. Per garantire la migliore esperienza possibile, il fornitore aggiorna costantemente il sito. L'utente prende atto e accetta che la forma e la natura del sito possano cambiare di volta in volta senza preavviso."
+        },
+        {
+          "title": "Disponibilità del sito",
+          "body": "Il sito è generalmente accessibile 24 ore su 24. Il fornitore si riserva il diritto a brevi interruzioni dell'accesso per motivi tecnici, nonché a interruzioni più lunghe connesse a lavori di manutenzione e/o sostituzione di apparecchiature. Il fornitore non garantisce l'accesso in caso di guasti nelle reti dei fornitori di connessione internet o di qualsiasi guasto, errore e/o altra interruzione tecnica causati da terzi (interruzione della connessione internet, interruzione dell'alimentazione elettrica …), né in casi di forza maggiore."
+        },
+        {
+          "title": "Limitazioni di accesso",
+          "body": "In caso di sospetto abuso di cui alla sezione sulla violazione delle condizioni di utilizzo, il fornitore si riserva il diritto di limitare o interrompere l'accesso ai contenuti del sito per il singolo indirizzo IP dell'utente."
+        },
+        {
+          "title": "Limiti di età e responsabilità",
+          "body": "Non vi sono limiti di età per l'uso del sito. L'uso del sito è destinato all'uso personale dell'utente. Non è consentita la registrazione di altre persone o la compilazione di moduli per conto di altre persone; l'utente lo garantisce con piena responsabilità per i danni e assume la legittimazione passiva in caso di controversia."
+        },
+        {
+          "title": "Protezione dei dati personali e cookie",
+          "body": "L'informativa sulla protezione dei dati personali e l'informativa sui cookie costituiscono parte integrante delle presenti condizioni generali e sono disponibili nel documento Informativa sulla privacy."
+        },
+        {
+          "title": "Esclusione di responsabilità",
+          "body": "L'utente è consapevole che le tecnologie web per la trasmissione e l'accesso ai contenuti non sono in ogni momento pienamente affidabili. Il fornitore non assume alcuna responsabilità per eventuali guasti di sistemi di terzi (fornitori di internet ed energia elettrica …). Il fornitore non è responsabile del malfunzionamento dei servizi dovuto a un uso improprio o alla mancanza di conoscenze dell'utente. Per utilizzare i servizi l'utente necessita di software e hardware adeguati (computer, browser web, accesso a internet). Tutte le informazioni, i materiali e i contenuti del sito hanno natura informativa; il fornitore si adopera per la loro attualità, completezza e correttezza ma non ne assume la responsabilità. Senza il previo consenso del fornitore non è consentito copiare, stampare o salvare le immagini pubblicate; è inoltre espressamente vietato l'uso di elementi grafici e marchi."
+        },
+        {
+          "title": "Obblighi dell'utente",
+          "body": "L'utente si impegna a non utilizzare i contenuti pubblicati sul sito per scopi commerciali, illegali o diversi da quelli definiti nelle presenti condizioni di utilizzo; a non distribuire contenuti protetti da copyright; a non tentare di ottenere, raccogliere e/o conservare i dati personali di altri utenti; a non copiare, conservare o trasmettere in alcun modo i contenuti del sito, in tutto o in parte; e a non utilizzare codice informatico, programmi dannosi o qualsiasi cosa che possa disturbare, disabilitare o danneggiare il sito e/o il fornitore e il suo software e hardware."
+        },
+        {
+          "title": "Reclami",
+          "body": "In caso di problemi o domande è possibile inviare un messaggio a info@moh.si."
+        },
+        {
+          "title": "Violazione delle condizioni di utilizzo",
+          "body": "Il fornitore si riserva il diritto di impedire l'accesso al sito agli utenti che violano le condizioni di utilizzo o le condizioni generali. Se un utente con la propria condotta causa al fornitore un danno qualsiasi, ne risponde pienamente sul piano morale, materiale e penale. Eventuali violazioni possono essere segnalate a info@moh.si."
+        },
+        {
+          "title": "Modifiche e integrazioni",
+          "body": "Il fornitore può modificare e/o integrare le presenti condizioni di utilizzo in caso di modifiche delle normative che disciplinano la gestione del sito, la protezione dei dati e altri ambiti correlati, nonché in caso di modifiche della propria politica aziendale, di cui informerà gli utenti in modo adeguato (in particolare tramite il sito www.moh.si o via e-mail). Le modifiche e/o integrazioni entrano in vigore allo scadere di un termine di otto giorni dalla pubblicazione; se una modifica è necessaria per conformarsi alle normative, può eccezionalmente entrare in vigore in un tempo più breve. L'utente che non accetta le modifiche deve cessare di utilizzare il sito entro otto giorni dalla pubblicazione dell'avviso, altrimenti le modifiche si considerano accettate."
+        },
+        {
+          "title": "Reclami e controversie",
+          "body": "Il fornitore non riconosce alcun organismo di risoluzione extragiudiziale delle controversie dei consumatori come competente a risolvere una controversia con i consumatori. In conformità ai requisiti di legge, il fornitore pubblica un collegamento alla piattaforma per la risoluzione online delle controversie dei consumatori: https://webgate.ec.europa.eu/odr/. Tale disciplina deriva dalla legge slovena sulla risoluzione extragiudiziale delle controversie dei consumatori (Gazzetta Ufficiale RS, n. 81/15) e dal Regolamento (UE) n. 524/2013 del Parlamento europeo e del Consiglio sulla risoluzione delle controversie online."
+        }
+      ]
+    },
+    "privacy": {
+      "meta": {
+        "title": "Informativa sulla privacy",
+        "description": "Informativa sulla privacy di MOH d.o.o. — come trattiamo i dati personali raccolti tramite il sito e il modulo RFQ."
+      },
+      "hero": {
+        "eyebrow": "Privacy",
+        "title": "Informativa sulla privacy",
+        "intro": "MOH d.o.o. rispetta la vostra privacy. Di seguito è descritto quali dati vengono raccolti tramite il sito, come li trattiamo e quali diritti avete."
+      },
+      "updatedLabel": "Ultimo aggiornamento",
+      "updatedDate": "14 maggio 2026",
+      "sections": [
+        {
+          "title": "Titolare del trattamento",
+          "body": "Il titolare del trattamento dei dati personali raccolti tramite questo sito è MOH d.o.o., Kidričeva cesta 101, 4220 Škofja Loka, Slovenia. P. IVA: SI21221685. Email: info@moh.si."
+        },
+        {
+          "title": "Dati raccolti",
+          "body": "Tramite il modulo di richiesta (RFQ) raccogliamo: nome e cognome, ragione sociale, indirizzo email, numero di telefono, quantità annua prevista, materiale, descrizione del progetto e file allegati (disegni, modelli 3D, foto). Tutti i dati sono forniti volontariamente per ottenere una risposta tecnicamente valutata."
+        },
+        {
+          "title": "Finalità del trattamento",
+          "body": "Trattiamo i vostri dati esclusivamente per rispondere alla vostra richiesta, predisporre un'offerta tecnica e per le successive comunicazioni relative al progetto."
+        },
+        {
+          "title": "Base giuridica",
+          "body": "Il trattamento si basa su (a) misure precontrattuali su richiesta dell'interessato (art. 6, par. 1, lett. b GDPR), e (b) legittimo interesse del titolare a rispondere a richieste commerciali (art. 6, par. 1, lett. f GDPR)."
+        },
+        {
+          "title": "Responsabili del trattamento",
+          "body": "Per l'invio del modulo utilizziamo Resend (Resend, Inc., USA) come responsabile esterno del trattamento per l'invio email. Il sito è ospitato da Vercel Inc. (USA). Con entrambi i fornitori sono in essere Clausole Contrattuali Standard (SCC) per i trasferimenti internazionali conformi al GDPR."
+        },
+        {
+          "title": "Periodo di conservazione",
+          "body": "Conserviamo i dati delle richieste fino al termine della comunicazione e ulteriori 3 anni per eventuali reclami o obblighi di legge. Trascorso tale periodo, i dati vengono cancellati."
+        },
+        {
+          "title": "I vostri diritti",
+          "body": "Avete diritto di accesso ai vostri dati, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione al trattamento. Per esercitare tali diritti scrivete a info@moh.si. Potete anche presentare reclamo al Garante per la protezione dei dati personali sloveno (www.ip-rs.si)."
+        },
+        {
+          "title": "Cookie",
+          "body": "Questo sito non utilizza cookie di tracciamento o pubblicitari. Utilizziamo solo cookie strettamente necessari per memorizzare la lingua e il tema (chiaro/scuro)."
+        },
+        {
+          "title": "Modifiche all'informativa",
+          "body": "Ci riserviamo il diritto di aggiornare la presente informativa. La versione più recente è sempre pubblicata su questa pagina con la data dell'ultimo aggiornamento."
+        }
+      ]
+    },
+    "imprint": {
+      "meta": {
+        "title": "Note legali",
+        "description": "Note legali di MOH d.o.o. — informazioni generali sull'azienda, contatti, identificazione, dichiarazioni di responsabilità."
+      },
+      "hero": {
+        "eyebrow": "Note legali",
+        "title": "Note legali",
+        "intro": "Informazioni generali sull'azienda MOH d.o.o. in conformità alla normativa vigente."
+      },
+      "companyTitle": "Informazioni generali",
+      "items": [
+        {
+          "label": "Ragione sociale",
+          "value": "MOH d.o.o."
+        },
+        {
+          "label": "Sede legale",
+          "value": "Kidričeva cesta 101, 4220 Škofja Loka, Slovenia"
+        },
+        {
+          "label": "Direttore",
+          "value": "Matevž Boh"
+        },
+        {
+          "label": "P. IVA",
+          "value": "SI21221685"
+        },
+        {
+          "label": "Numero di registrazione",
+          "value": "7008848000"
+        },
+        {
+          "label": "Tribunale di registrazione",
+          "value": "Tribunale distrettuale di Kranj, iscritta il 04/02/2016"
+        },
+        {
+          "label": "Email",
+          "value": "info@moh.si"
+        },
+        {
+          "label": "Telefono",
+          "value": "+386 41 639 099"
+        }
+      ],
+      "liability": {
+        "title": "Responsabilità sui contenuti",
+        "body": "I contenuti di questo sito sono stati preparati con la massima cura. Ciononostante MOH d.o.o. non si assume alcuna responsabilità per la correttezza, completezza o attualità di tutte le informazioni pubblicate. Le specifiche tecniche, le tolleranze, le condizioni di consegna e i prezzi vengono definiti per ogni RFQ e fanno parte di una specifica offerta o contratto."
+      },
+      "externalLinks": {
+        "title": "Link esterni",
+        "body": "Questo sito può contenere link a siti esterni non sotto il nostro controllo. Non rispondiamo dei contenuti dei siti esterni. La responsabilità per contenuti, design e legalità dei siti esterni spetta esclusivamente ai loro gestori."
+      },
+      "copyright": {
+        "title": "Diritti d'autore",
+        "body": "Contenuti, fotografie, design e struttura di questo sito sono protetti da diritti d'autore. Riproduzione, distribuzione o pubblicazione senza il previo consenso scritto di MOH d.o.o. non sono consentiti."
+      }
+    }
   }
 }

@@ -6,6 +6,7 @@ import { ThemeProvider } from "../components/ThemeProvider";
 import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { DEFAULT_LOCALE, LOCALES, getDictionary, hasLocale } from "./dictionaries";
+import { localizedPath } from "../i18n";
 
 const ibmPlexSans = IBM_Plex_Sans({
   variable: "--font-ibm-plex-sans",
@@ -62,19 +63,19 @@ export async function generateMetadata({
     title: { default: m.title, template: "%s | MOH" },
     description: m.description,
     alternates: {
-      canonical: `/${locale}`,
+      canonical: localizedPath(locale, "home"),
       languages: {
-        sl: "/sl",
-        en: "/en",
-        de: "/de",
-        it: "/it",
-        "x-default": "/sl",
+        sl: localizedPath("sl", "home"),
+        en: localizedPath("en", "home"),
+        de: localizedPath("de", "home"),
+        it: localizedPath("it", "home"),
+        "x-default": localizedPath("sl", "home"),
       },
     },
     openGraph: {
       type: "website",
       locale: m.ogLocale,
-      url: `https://moh.si/${locale}`,
+      url: `https://moh.si${localizedPath(locale, "home")}`,
       siteName: "MOH",
       title: m.title,
       description: m.description,
@@ -85,6 +86,12 @@ export async function generateMetadata({
       description: m.description,
     },
     robots: { index: true, follow: true },
+    other: {
+      "geo.region": "SI-052",
+      "geo.placename": "Škofja Loka",
+      "geo.position": "46.1655;14.3061",
+      ICBM: "46.1655, 14.3061",
+    },
   };
 }
 
@@ -100,6 +107,33 @@ const jsonLd = {
   image: "https://moh.si/opengraph-image",
   telephone: "+386 41 639 099",
   email: "info@moh.si",
+  vatID: "SI21221685",
+  slogan: "Precizno CNC struženje · Tier 2 partner Tier 1 dobaviteljem",
+  foundingDate: "2016",
+  foundingLocation: {
+    "@type": "Place",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Škofja Loka",
+      addressCountry: "SI",
+    },
+  },
+  knowsAbout: [
+    "CNC turning",
+    "CNC machining",
+    "Serial production of metal parts",
+    "Millturn machining with Y-axis and driven tools",
+    "Sub-spindle single-setup machining",
+    "Finishing operations on forgings and die-cast blanks",
+    "PPAP documentation",
+    "Tier 2 automotive supply",
+    "Hydraulic components",
+    "Stainless steel furniture hardware",
+    "CMM dimensional inspection",
+    "ISO 9001 / ISO 14001 quality management",
+  ],
+  keywords:
+    "CNC struženje, CNC turning, serijska proizvodnja, Tier 2 dobavitelj, PPAP, Mitutoyo CMM, ISO 9001, ISO 14001, avtomobilska industrija, hidravlika, nerjavna jekla, Škofja Loka, Slovenija",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Kidričeva cesta 101",
@@ -107,7 +141,20 @@ const jsonLd = {
     postalCode: "4220",
     addressCountry: "SI",
   },
-  areaServed: ["SI", "IT", "AT", "DE"],
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 46.1655,
+    longitude: 14.3061,
+  },
+  hasMap: "https://www.google.com/maps?q=46.1655,14.3061",
+  makesOffer: [
+    "CNC turning", "Serial production", "Millturn (Y-axis, driven tools, sub-spindle)",
+    "Metal inserts", "Finishing of forgings and die-cast blanks", "PPAP documentation and packaging",
+  ].map((s) => ({
+    "@type": "Offer",
+    itemOffered: { "@type": "Service", name: s, provider: { "@type": "Organization", name: "MOH" } },
+  })),
+  areaServed: { "@type": "Place", name: "Europe" },
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -119,9 +166,9 @@ const jsonLd = {
     { "@type": "EducationalOccupationalCredential", name: "ISO 14001", credentialCategory: "certification" },
   ],
   sameAs: [
-    "https://www.facebook.com/MOH-CNC-100594281855803",
+    "https://www.linkedin.com/company/moh-d-o-o/",
     "https://www.instagram.com/mohcnc/",
-    "https://www.linkedin.com/company/moh-cnc/",
+    "https://www.facebook.com/profile.php?id=100082137743296",
   ],
 };
 

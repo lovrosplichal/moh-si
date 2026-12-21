@@ -21,6 +21,9 @@ export type IndustryLayoutDict = {
   materialsIntro: string;
   specsEyebrow: string;
   specsTitle: string;
+  faqEyebrow: string;
+  faqTitle: string;
+  faqIntro: string;
 };
 
 const DEFAULT_LAYOUT: IndustryLayoutDict = {
@@ -36,6 +39,9 @@ const DEFAULT_LAYOUT: IndustryLayoutDict = {
   materialsIntro: "Materiali, ki jih najpogosteje obdelujemo za to panogo. Specifične zlitine se določijo po RFQ.",
   specsEyebrow: "Specifikacije",
   specsTitle: "Tehnične karakteristike",
+  faqEyebrow: "Pogosta vprašanja",
+  faqTitle: "Pogosta vprašanja za to panogo",
+  faqIntro: "Hitri odgovori na vprašanja, ki jih najpogosteje dobimo iz povpraševanj v tej panogi.",
 };
 
 export type IndustryLandingProps = {
@@ -46,6 +52,7 @@ export type IndustryLandingProps = {
   capabilities: { title: string; body: string }[];
   materials: string[];
   specs: { label: string; value: string }[];
+  faq?: { q: string; a: string }[];
   imageSrc: string;
   imageAlt: string;
   ctaNote?: string;
@@ -65,6 +72,7 @@ export function IndustryLanding({
   capabilities,
   materials,
   specs,
+  faq,
   imageSrc,
   imageAlt,
   ctaNote,
@@ -217,6 +225,44 @@ export function IndustryLanding({
           </div>
         </Container>
       </section>
+
+      {/* FAQ */}
+      {faq && faq.length > 0 && (
+        <section className="border-t border-border bg-surface">
+          <Container className="py-20 sm:py-24">
+            <div className="mx-auto max-w-2xl text-center">
+              <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-brand">
+                <span className="h-px w-6 bg-brand" /> {L.faqEyebrow}
+              </p>
+              <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
+                {L.faqTitle}
+              </h2>
+              <p className="mt-4 text-base text-muted">{L.faqIntro}</p>
+            </div>
+            <div className="mx-auto mt-12 max-w-3xl space-y-3">
+              {faq.map((item, i) => (
+                <details
+                  key={i}
+                  className="group rounded-xl border border-border bg-background open:border-brand/40 open:shadow-sm"
+                >
+                  <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 sm:p-6">
+                    <span className="text-base font-semibold leading-snug">{item.q}</span>
+                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-soft text-brand transition-transform group-open:rotate-45">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" className="h-3.5 w-3.5">
+                        <line x1="12" y1="5" x2="12" y2="19" />
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                      </svg>
+                    </span>
+                  </summary>
+                  <div className="border-t border-border px-5 pb-5 pt-4 text-sm leading-relaxed text-muted sm:px-6 sm:pb-6">
+                    {item.a}
+                  </div>
+                </details>
+              ))}
+            </div>
+          </Container>
+        </section>
+      )}
 
       {/* Industry-specific closing note */}
       {ctaNote && (

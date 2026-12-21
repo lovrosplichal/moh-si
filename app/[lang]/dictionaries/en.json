@@ -1,167 +1,647 @@
 {
-  "nav": { "home": "Home", "services": "Services", "industries": "Industries", "quality": "Quality", "about": "About us", "contact": "Contact" },
-  "cta": { "inquiry": "Inquiry", "sendRfq": "Send RFQ", "menuOpen": "Open menu", "menuClose": "Close menu", "ariaHome": "MOH — Home" },
-  "common": { "readMore": "Read more", "learnCapabilities": "Explore capabilities", "sendInquiry": "Send inquiry" },
-  "ctaSection": { "title": "Have drawings or technical documentation?", "body": "Send us an RFQ and we'll come back with a technically evaluated quote shortly.", "buttonPrimary": "Send RFQ" },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "industries": "Industries",
+    "quality": "Quality",
+    "about": "About us",
+    "contact": "Contact"
+  },
+  "cta": {
+    "inquiry": "Inquiry",
+    "sendRfq": "Send RFQ",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "ariaHome": "MOH — Home"
+  },
+  "common": {
+    "readMore": "Read more",
+    "learnCapabilities": "Explore capabilities",
+    "sendInquiry": "Send inquiry"
+  },
+  "ctaSection": {
+    "title": "Have drawings or technical documentation?",
+    "body": "Send us an RFQ and we'll come back with a technically evaluated quote shortly.",
+    "buttonPrimary": "Send RFQ"
+  },
   "footer": {
     "tagline": "Precision CNC turning and serial production of complex components. Tier 2 supplier to Tier 1 partners in the automotive industry.",
-    "navigationTitle": "Navigation", "contactTitle": "Contact",
-    "address": "Kidričeva cesta 101\n4220 Škofja Loka, Slovenia", "hours": "Mon–Fri, 8:00–17:00",
-    "rights": "All rights reserved", "precisionEu": "Precision CNC machining · Slovenia · EU",
-    "facebookAria": "MOH on Facebook", "instagramAria": "MOH on Instagram", "linkedinAria": "MOH on LinkedIn"
+    "navigationTitle": "Navigation",
+    "contactTitle": "Contact",
+    "address": "Kidričeva cesta 101\n4220 Škofja Loka, Slovenia",
+    "hours": "Mon–Fri, 8:00–17:00",
+    "rights": "All rights reserved",
+    "precisionEu": "Precision CNC machining · Slovenia · EU",
+    "linkedinAria": "MOH on LinkedIn",
+    "vatLabel": "VAT ID",
+    "vatValue": "SI21221685"
   },
-  "topbar": { "address": "Kidričeva cesta 101, Škofja Loka", "hours": "Mon–Fri, 8:00–17:00" },
-  "languages": { "switcherLabel": "Language", "sl": "Slovensko", "en": "English", "de": "Deutsch", "it": "Italiano" },
+  "topbar": {
+    "address": "Kidričeva cesta 101, Škofja Loka",
+    "hours": "Mon–Fri, 8:00–17:00"
+  },
+  "languages": {
+    "switcherLabel": "Language",
+    "sl": "Slovensko",
+    "en": "English",
+    "de": "Deutsch",
+    "it": "Italiano"
+  },
   "home": {
-    "hero": { "chip": "Precision CNC turning · Tier 2 partner · Škofja Loka, EU", "title": "Complete CNC metal machining", "subtitle": "Flexibility and reliability — our daily standard.", "ctaAbout": "About us", "ctaServices": "Services", "ctaInquiry": "Inquiry", "isoLabel": "Certified management system" },
+    "hero": {
+      "chip": "Precision CNC turning · Tier 2 partner · Škofja Loka, EU",
+      "title": "Complete CNC metal machining",
+      "subtitle": "Flexibility and reliability — our daily standard.",
+      "ctaAbout": "About us",
+      "ctaServices": "Services",
+      "ctaInquiry": "Inquiry",
+      "isoLabel": "Certified management system"
+    },
     "supplyChain": [
-      { "eyebrow": "Our focus", "value": "Batches of 500+", "body": "Specialised in serial production, not single pieces." },
-      { "eyebrow": "Experience", "value": "10 years", "body": "A decade working on complex parts and demanding series." },
-      { "eyebrow": "Position", "value": "Tier 2", "body": "Supplier to Tier 1 partners in the automotive industry." },
-      { "eyebrow": "Markets", "value": "SI · IT · AT · DE", "body": "Deliveries across Slovenia and into neighbouring Central European markets." }
+      {
+        "eyebrow": "Our focus",
+        "value": "Batches of 500+",
+        "body": "Specialised in serial production, not single pieces."
+      },
+      {
+        "eyebrow": "Experience",
+        "value": "10 years",
+        "body": "A decade working on complex parts and demanding series."
+      },
+      {
+        "eyebrow": "Position",
+        "value": "Tier 2",
+        "body": "Supplier to Tier 1 partners in the automotive industry."
+      },
+      {
+        "eyebrow": "Markets",
+        "value": "Slovenia & EU",
+        "body": "Deliveries across Slovenia and the EU; export-oriented and open to clients in other countries."
+      }
     ],
-    "approach": { "eyebrow": "Our approach", "title": "Flexibility and reliability.", "body": "We respond fast and adapt to the specific demands of each project. Strong production organisation ensures smooth integration of every step.", "cta": "Learn more about us" },
-    "services": { "eyebrow": "Services", "title": "Three core services", "items": [
-      { "title": "CNC TURNING", "body": "Precision turning of complex parts with Y-axis, driven tools and sub-spindle machining in a single setup." },
-      { "title": "SERIAL PRODUCTION", "body": "Specialised in batches of 500 pieces and up, where consistent quality and stable throughput matter." },
-      { "title": "QUALITY CONTROL", "body": "In-house CMM inspection with Mitutoyo measuring equipment and documented traceability for every batch." }
-    ] },
-    "why": { "eyebrow": "Why MOH", "title": "Reliability. Speed. Precision.", "items": [
-      { "title": "Fast response", "body": "Technically evaluated reply to your RFQ within 72 hours." },
-      { "title": "Experienced team", "body": "Operators with a decade of hands-on practice." },
-      { "title": "Certified quality", "body": "Mitutoyo CMM control, ISO 9001 and 14001." }
-    ] },
-    "gallery": { "eyebrow": "Gallery", "title": "A look inside production", "subtitle": "From precise parts to the shop floor — where quality is built together." },
-    "stats": { "eyebrow": "In numbers", "title": "A decade we can measure", "items": [
-      { "value": "800+", "label": "Completed projects" }, { "value": "80+", "label": "Satisfied clients" },
-      { "value": "10+", "label": "Years in the industry" }, { "value": "100%", "label": "Traceable batches" }
-    ] },
-    "testimonials": { "eyebrow": "References", "title": "What our clients say", "starsAria": "5 stars", "items": [
-      { "quote": "Reliability. Always available, fast and realistic about deadlines.", "role": "R&D engineer", "context": "Tier 1 supplier, automotive, SI" },
-      { "quote": "No claims on delivered parts. Quality that the Tier 1 supply chain expects.", "role": "Production manager", "context": "Hydraulics manufacturer, AT" },
-      { "quote": "Fast RFQ responses and consistent deliveries. Technical know-how that shows.", "role": "Purchasing manager", "context": "Industrial partner, DE" }
-    ] },
-    "location": { "eyebrow": "Where we are", "title": "Find us in Škofja Loka.", "body": "Our doors are open to partners and inquiries. Call, send an email or stop by in person.", "addressLabel": "Address", "phoneLabel": "Phone", "emailLabel": "Email", "hoursLabel": "Working hours", "hoursValue": "Mon–Fri, 8:00–17:00", "openInMaps": "Open in Google Maps" },
-    "ctaBar": { "title": "Send us an inquiry.", "subtitle": "Technically evaluated reply within 72 hours.", "button": "Inquiry" }
+    "approach": {
+      "eyebrow": "Our approach",
+      "title": "Flexibility and reliability.",
+      "body": "We respond fast and adapt to the specific demands of each project. Strong production organisation ensures smooth integration of every step.",
+      "cta": "Learn more about us"
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "Three core services",
+      "items": [
+        {
+          "title": "CNC TURNING",
+          "body": "Precision turning of complex parts with Y-axis, driven tools and sub-spindle machining in a single setup."
+        },
+        {
+          "title": "SERIAL PRODUCTION",
+          "body": "Specialised in batches of 500 pieces and up, where consistent quality and stable throughput matter."
+        },
+        {
+          "title": "QUALITY CONTROL",
+          "body": "In-house CMM inspection with Mitutoyo measuring equipment and documented traceability for every batch."
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "Why MOH",
+      "title": "Reliability. Speed. Precision.",
+      "items": [
+        {
+          "title": "Fast response",
+          "body": "Technically evaluated reply to your RFQ within 72 hours."
+        },
+        {
+          "title": "Experienced team",
+          "body": "Operators with a decade of hands-on practice."
+        },
+        {
+          "title": "Certified quality",
+          "body": "Mitutoyo CMM control, ISO 9001 and 14001."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "title": "A look inside production",
+      "subtitle": "From precise parts to the shop floor — where quality is built together."
+    },
+    "stats": {
+      "eyebrow": "In numbers",
+      "title": "A decade we can measure",
+      "items": [
+        {
+          "value": "800+",
+          "label": "Completed projects"
+        },
+        {
+          "value": "80+",
+          "label": "Satisfied clients"
+        },
+        {
+          "value": "10+",
+          "label": "Years in the industry"
+        },
+        {
+          "value": "100%",
+          "label": "Traceable batches"
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "References",
+      "title": "What our clients say",
+      "starsAria": "5 stars",
+      "items": [
+        {
+          "quote": "Reliability. Always available, fast and realistic about deadlines.",
+          "role": "R&D engineer",
+          "context": "Tier 1 supplier, automotive, SI"
+        },
+        {
+          "quote": "No claims on delivered parts. Quality that the Tier 1 supply chain expects.",
+          "role": "Production manager",
+          "context": "Hydraulics manufacturer, AT"
+        },
+        {
+          "quote": "Fast RFQ responses and consistent deliveries. Technical know-how that shows.",
+          "role": "Purchasing manager",
+          "context": "Industrial partner, DE"
+        }
+      ]
+    },
+    "location": {
+      "eyebrow": "Where we are",
+      "title": "Find us in Škofja Loka.",
+      "body": "Our doors are open to partners and inquiries. Call, send an email or stop by in person.",
+      "addressLabel": "Address",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "hoursLabel": "Working hours",
+      "hoursValue": "Mon–Fri, 8:00–17:00",
+      "openInMaps": "Open in Google Maps"
+    },
+    "ctaBar": {
+      "title": "Send us an inquiry.",
+      "subtitle": "Technically evaluated reply within 72 hours.",
+      "button": "Inquiry"
+    }
   },
   "start": {
-    "hero": { "chip": "MOH · Precision CNC machining · Tier 2 partner", "titlePart1": "Which", "titleHighlight": "industry", "titlePart2": "are you in?", "subtitle": "Pick your industry and we'll show you exactly how we can help — from capabilities to certifications that matter for you." },
+    "hero": {
+      "chip": "MOH · Precision CNC machining · Tier 2 partner",
+      "titlePart1": "Which",
+      "titleHighlight": "industry",
+      "titlePart2": "are you in?",
+      "subtitle": "Pick your industry and we'll show you exactly how we can help — from capabilities to certifications that matter for you."
+    },
     "cardCta": "Explore capabilities",
     "industries": {
-      "automotive": { "title": "Automotive", "tag": "Main sector", "body": "Complete CNC machining from bar stock plus finishing operations on forgings — automotive assemblies." },
-      "furniture": { "title": "Furniture hardware", "tag": "Stainless", "body": "Rosettes, spacers, screws and door-handle components — mainly in stainless steels." },
-      "motorsport": { "title": "Motorsport", "tag": "Performance", "body": "Bushings, shafts, aluminium housings and spacers for motorsport and performance applications." },
-      "hydraulics": { "title": "Hydraulics", "tag": "Assemblies", "body": "Stainless couplings, hydraulic pistons and gland nuts for hydraulic assemblies." }
+      "automotive": {
+        "title": "Automotive",
+        "tag": "Main sector",
+        "body": "Complete CNC machining from bar stock plus finishing operations on forgings — automotive assemblies."
+      },
+      "furniture": {
+        "title": "Furniture hardware",
+        "tag": "Stainless",
+        "body": "Rosettes, spacers, screws and door-handle components — mainly in stainless steels."
+      },
+      "motorsport": {
+        "title": "Motorsport",
+        "tag": "Performance",
+        "body": "Bushings, shafts, aluminium housings and spacers for motorsport and performance applications."
+      },
+      "hydraulics": {
+        "title": "Hydraulics",
+        "tag": "Assemblies",
+        "body": "Stainless couplings, hydraulic pistons and gland nuts for hydraulic assemblies."
+      }
     },
-    "trustPoints": { "tier2": "Tier 2 partner", "iso": "ISO 9001 + 14001", "markets": "SI · IT · AT · DE", "location": "Škofja Loka, EU" },
+    "trustPoints": {
+      "tier2": "Tier 2 partner",
+      "iso": "ISO 9001 + 14001",
+      "markets": "Slovenia & EU",
+      "location": "Škofja Loka, EU"
+    },
     "fallback": "Or continue to the general introduction"
   },
   "panogeIndex": {
-    "hero": { "eyebrow": "Industries", "title": "Where every micrometre counts", "intro": "We cover the automotive industry (as a Tier 2 partner), furniture hardware, motorsport and hydraulic assemblies — areas where mistakes are not an option." },
-    "featured": { "eyebrow": "Our main segment", "title": "Automotive industry", "tag": "Main sector",
+    "meta": {
+      "title": "Industries — automotive, motorsport, hydraulics, furniture",
+      "description": "Precision CNC machining for the automotive industry, motorsport, hydraulics and furniture hardware. Tier 2 supplier, batches from 500, ISO 9001/14001."
+    },
+    "hero": {
+      "eyebrow": "Industries",
+      "title": "Where every micrometre counts",
+      "intro": "We cover the automotive industry (as a Tier 2 partner), furniture hardware, motorsport and hydraulic assemblies — areas where mistakes are not an option."
+    },
+    "featured": {
+      "eyebrow": "Our main segment",
+      "title": "Automotive industry",
+      "tag": "Main sector",
       "intro": "Our core segment. As a Tier 2 supplier to Tier 1 partners, we manufacture in two production streams — complete serial machining from round bar stock and finishing CNC operations on forgings and die-cast blanks.",
-      "bullets": ["From bar to finished part — turning, Y-axis, driven tools, sub-spindle", "Finishing operations on forgings — drilling, honing, surface machining", "Documented traceability and in-house CMM inspection on every batch"],
+      "bullets": [
+        "From bar to finished part — turning, Y-axis, driven tools, sub-spindle",
+        "Finishing operations on forgings — drilling, honing, surface machining",
+        "Documented traceability and in-house CMM inspection on every batch"
+      ],
       "cta": "Explore capabilities"
     },
-    "others": { "eyebrow": "Other industries", "title": "Where else our parts end up", "cta": "Explore capabilities", "items": [
-      { "key": "furniture", "title": "Furniture hardware", "tag": "Stainless", "body": "Rosettes, spacers, screws, inserts and door-handle components — mainly in stainless steels. Consistent series, clean finishing." },
-      { "key": "motorsport", "title": "Motorsport", "tag": "Performance", "body": "Precision turned parts — bushings, shafts, aluminium housings, spacers and functional components for motorsport and performance applications. On request we also machine material supplied by the customer." },
-      { "key": "hydraulics", "title": "Hydraulics", "tag": "Assemblies", "body": "Turned and milled parts for hydraulic assemblies — stainless couplings, cylinder housings, piston rods and gland nuts. Tight geometry, controlled surfaces and reliable material traceability per batch." }
-    ] },
-    "shared": { "eyebrow": "Shared capabilities", "title": "What applies across all sectors", "intro": "Regardless of the sector — our process, certifications and response times stay the same.",
-      "items": ["Batches from 500 pieces upwards", "In-house Mitutoyo CMM", "ISO 9001 + 14001", "SI · IT · AT · DE", "RFQ reply within 72 h"] }
+    "others": {
+      "eyebrow": "Other industries",
+      "title": "Where else our parts end up",
+      "cta": "Explore capabilities",
+      "items": [
+        {
+          "key": "furniture",
+          "title": "Furniture hardware",
+          "tag": "Stainless",
+          "body": "Rosettes, spacers, screws, inserts and door-handle components — mainly in stainless steels. Consistent series, clean finishing."
+        },
+        {
+          "key": "motorsport",
+          "title": "Motorsport",
+          "tag": "Performance",
+          "body": "Precision turned parts — bushings, shafts, aluminium housings, spacers and functional components for motorsport and performance applications. On request we also machine material supplied by the customer."
+        },
+        {
+          "key": "hydraulics",
+          "title": "Hydraulics",
+          "tag": "Assemblies",
+          "body": "Turned and milled parts for hydraulic assemblies — stainless couplings, cylinder housings, piston rods and gland nuts. Tight geometry, controlled surfaces and reliable material traceability per batch."
+        }
+      ]
+    },
+    "shared": {
+      "eyebrow": "Shared capabilities",
+      "title": "What applies across all sectors",
+      "intro": "Regardless of the sector — our process, certifications and response times stay the same.",
+      "items": [
+        "Batches from 500 pieces upwards",
+        "In-house Mitutoyo CMM",
+        "ISO 9001 + 14001",
+        "Slovenia & EU",
+        "RFQ reply within 72 h"
+      ]
+    }
   },
   "storitve": {
-    "meta": { "title": "Services — CNC turning and serial production", "description": "Precision CNC turning up to ø 200 mm, millturn with Y-axis, sub-spindle machining and serial production of complex parts. Specialised in batches of 500 pieces and up." },
-    "hero": { "eyebrow": "Services", "title": "CNC turning and serial production", "intro": "We specialise in precision CNC turning of complex parts and serial production from 500 pieces and up. We don't make one-off pieces or prototypes — that's not our focus." },
+    "meta": {
+      "title": "Services — CNC turning and serial production",
+      "description": "Precision CNC turning up to ø 200 mm, millturn with Y-axis, sub-spindle machining and serial production of complex parts. Specialised in batches of 500 pieces and up."
+    },
+    "hero": {
+      "eyebrow": "Services",
+      "title": "CNC turning and serial production",
+      "intro": "We specialise in precision CNC turning of complex parts and serial production from 500 pieces and up. We don't make one-off pieces or prototypes — that's not our focus."
+    },
     "capabilities": [
-      { "title": "CNC turning", "body": "Precision turned parts up to ø 200 mm. Stable surface quality and tight tolerances for demanding applications.", "points": ["Internal and external threads", "Conical and radius seats", "High repeatability"] },
-      { "title": "Millturn with Y-axis and driven tools", "body": "Combined machining on a lathe with Y-axis and driven tools. Sub-spindle machining allows finishing parts in a single setup.", "points": ["Machining from bar or blank", "Sub-spindle handover", "Side bores and functional details"] },
-      { "title": "Serial production of complex geometries", "body": "Our focus — specialised in batches of 500 pieces and up, where geometric complexity demands a deliberate process approach and stable throughput.", "points": ["Stable batch throughput", "Consistent quality from first to last piece", "Traceable documentation"] },
-      { "title": "Metal inserts", "body": "Inserts for bearing seats, threaded bushings and functional assemblies that must work flawlessly in the final application.", "points": ["Bearing and threaded bushings", "Tight tolerance ranges", "Traceable documentation"] },
-      { "title": "Process and quality support", "body": "Technical evaluation of every RFQ, technology selection and documented control — from batch launch to delivery.", "points": ["DFM feedback", "In-house CMM control with Mitutoyo equipment", "Traceability documentation"] }
+      {
+        "title": "CNC turning",
+        "body": "Precision turned parts up to ø 200 mm. Stable surface quality and tight tolerances for demanding applications.",
+        "points": [
+          "Internal and external threads",
+          "Conical and radius seats",
+          "High repeatability"
+        ]
+      },
+      {
+        "title": "Millturn with Y-axis and driven tools",
+        "body": "Combined machining on a lathe with Y-axis and driven tools. Sub-spindle machining allows finishing parts in a single setup.",
+        "points": [
+          "Machining from bar or blank",
+          "Sub-spindle handover",
+          "Side bores and functional details"
+        ]
+      },
+      {
+        "title": "Serial production of complex geometries",
+        "body": "Our focus — specialised in batches of 500 pieces and up, where geometric complexity demands a deliberate process approach and stable throughput.",
+        "points": [
+          "Stable batch throughput",
+          "Consistent quality from first to last piece",
+          "Traceable documentation"
+        ]
+      },
+      {
+        "title": "Metal inserts",
+        "body": "Inserts for bearing seats, threaded bushings and functional assemblies that must work flawlessly in the final application.",
+        "points": [
+          "Bearing and threaded bushings",
+          "Tight tolerance ranges",
+          "Traceable documentation"
+        ]
+      },
+      {
+        "title": "Process and quality support",
+        "body": "Technical evaluation of every RFQ, technology selection and documented control — from batch launch to delivery.",
+        "points": [
+          "DFM feedback",
+          "In-house CMM control with Mitutoyo equipment",
+          "Traceability documentation"
+        ]
+      },
+      {
+        "title": "PPAP documentation and packaging",
+        "body": "Experience with PPAP documentation for the Tier 1 supply chain. Parts packaged per customer specification — standard or custom packaging for safe delivery.",
+        "points": [
+          "Experience with PPAP processes (Tier 1)",
+          "FAIR, material certificates, measurement reports",
+          "Appropriate packaging per specification"
+        ]
+      }
     ],
-    "machinePark": { "eyebrow": "Capabilities", "title": "Flexible, modern machine park", "intro": "Our approach is built on the right technology choice for each part — from Y-axis lathe to sub-spindle machining in a single setup — all backed by certified processes and in-house CMM control.",
+    "machinePark": {
+      "eyebrow": "Capabilities",
+      "title": "Flexible, modern machine park",
+      "intro": "Our approach is built on the right technology choice for each part — from Y-axis lathe to sub-spindle machining in a single setup — all backed by certified processes and in-house CMM control.",
       "specs": [
-        { "label": "Max. turning diameter", "value": "up to ø 200 mm" },
-        { "label": "Batches", "value": "from 500 pieces" },
-        { "label": "Materials", "value": "Steels, stainless steels, aluminium, brass, plastomers" },
-        { "label": "Inspection", "value": "In-house CMM + traceable documentation" }
-      ] },
-    "specs": { "eyebrow": "Technical specifications", "title": "Specifications at a glance", "intro": "Technical characteristics to help you quickly assess whether we're the right partner for your RFQ.",
+        {
+          "label": "Max. turning diameter",
+          "value": "up to ø 200 mm"
+        },
+        {
+          "label": "Batches",
+          "value": "from 500 pieces"
+        },
+        {
+          "label": "Materials",
+          "value": "Steels, stainless steels, aluminium, brass, plastomers"
+        },
+        {
+          "label": "Inspection",
+          "value": "In-house CMM + traceable documentation"
+        }
+      ]
+    },
+    "specs": {
+      "eyebrow": "Technical specifications",
+      "title": "Specifications at a glance",
+      "intro": "Technical characteristics to help you quickly assess whether we're the right partner for your RFQ.",
       "rows": [
-        { "label": "Max. turning diameter", "value": "up to ø 200 mm" },
-        { "label": "Technologies", "value": "Y-axis · driven tools · sub-spindle (single-setup machining)" },
-        { "label": "Materials", "value": "Steels · stainless steels · aluminium · brass · plastomers" },
-        { "label": "Batch size", "value": "From 500 pieces upwards — flexible for larger serial deliveries" },
-        { "label": "Tolerances", "value": "Tight tolerances, specific ranges per RFQ" },
-        { "label": "Surface finish", "value": "Ra per drawing specification" },
-        { "label": "Quality control", "value": "In-house CMM (Mitutoyo) · 100% traceable documentation" },
-        { "label": "System certifications", "value": "ISO 9001 · ISO 14001 (SIQ, IQNet)" },
-        { "label": "Delivery markets", "value": "SI · IT · AT · DE" },
-        { "label": "RFQ response", "value": "Technically evaluated reply within 72 hours" }
+        {
+          "label": "Max. turning diameter",
+          "value": "up to ø 200 mm"
+        },
+        {
+          "label": "Technologies",
+          "value": "Y-axis · driven tools · sub-spindle (single-setup machining)"
+        },
+        {
+          "label": "Materials",
+          "value": "Steels · stainless steels · aluminium · brass · plastomers"
+        },
+        {
+          "label": "Batch size",
+          "value": "From 500 pieces upwards — flexible for larger serial deliveries"
+        },
+        {
+          "label": "Tolerances",
+          "value": "Tight tolerances, specific ranges per RFQ"
+        },
+        {
+          "label": "Surface finish",
+          "value": "Ra per drawing specification"
+        },
+        {
+          "label": "Quality control",
+          "value": "In-house CMM (Mitutoyo) · 100% traceable documentation"
+        },
+        {
+          "label": "System certifications",
+          "value": "ISO 9001 · ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Delivery markets",
+          "value": "Slovenia & EU"
+        },
+        {
+          "label": "RFQ response",
+          "value": "Technically evaluated reply within 72 hours"
+        }
       ],
       "footnote": "Specific parameters (max. part length, tolerance ranges, Ra surface finish) are determined per RFQ. Send us a drawing or 3D model and we'll prepare a technically evaluated response."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "What buyers ask us most",
+      "intro": "Quick answers to the most common questions from RFQs.",
+      "items": [
+        {
+          "q": "What's the minimum batch size you accept?",
+          "a": "We're specialised in batches of 500 pieces and up. We don't make single pieces or prototypes — that's not our focus, so we can keep batch throughput stable and prices competitive."
+        },
+        {
+          "q": "Do you handle PPAP documentation?",
+          "a": "Yes. As a Tier 2 supplier to Tier 1 partners we routinely prepare PPAP elements — FAIR, material certificates, measurement reports, process documentation. We operate an ISO 9001 and 14001 certified management system."
+        },
+        {
+          "q": "What materials do you machine?",
+          "a": "Carbon and stainless steels, aluminium and aluminium alloys, chrome-molybdenum steels, brass. On request we also machine special materials or forgings supplied by the customer."
+        },
+        {
+          "q": "How fast is your RFQ response?",
+          "a": "We aim to reply to every RFQ with a technically evaluated response within 72 hours. If you need a faster answer, mark it in your inquiry."
+        },
+        {
+          "q": "What's the maximum part diameter you can turn?",
+          "a": "Max turning diameter is ø 200 mm. Specific parameters (length, tolerances, Ra) are determined per RFQ — send us a drawing or 3D model and we'll prepare a response."
+        }
+      ]
     }
   },
   "onas": {
-    "meta": { "title": "About us — A decade of precision CNC machining", "description": "MOH is a Slovenian partner for precision CNC machining. Tier 2 supplier to Tier 1 partners in the automotive industry. Clients in Slovenia, Italy, Austria and Germany." },
-    "hero": { "eyebrow": "About us", "title": "A decade of precision CNC machining", "intro": "MOH is a Slovenian CNC machining company. For 10 years now we've been a reliable partner to Tier 1 suppliers in the automotive industry and to demanding clients across Slovenia, Italy, Austria and Germany." },
-    "story": { "eyebrow": "Our story", "title": "Specialised in complex parts",
-      "paragraphs": [
-        "MOH was built around a simple belief: a complex part demands a deliberate process. For a decade we've been delivering parts where every micrometre of tolerance, every detail and every deadline counts.",
-        "As a Tier 2 partner inside the Tier 1 supply chain of the automotive industry, we understand what responsibility in a supply chain means. Every part that leaves our production goes through a process that is certified, documented and consistently verifiable.",
-        "Our path isn't about being the biggest. Our path is about being reliable. Clients come to us when their project demands an experienced partner who solves, not just produces."
-      ],
-      "directorName": "Matevž Boh", "directorRole": "Director"
+    "meta": {
+      "title": "About us — A decade of precision CNC machining",
+      "description": "MOH is a Slovenian partner for precision CNC machining. Tier 2 supplier to Tier 1 partners in the automotive industry. Clients in Slovenia and across the EU."
     },
-    "team": { "eyebrow": "Our team", "title": "The people who make the difference", "intro": "Behind every precise part stand experienced people. Our team brings together operators, programmers and inspectors with a decade of practice — each individual contributes to making the thousandth piece equal to the first." },
-    "pillars": { "eyebrow": "What we stand on", "title": "Three pillars of cooperation", "intro": "Our promise isn't marketing slogans, but what counts in the industry: reliability, expertise and open communication.",
+    "hero": {
+      "eyebrow": "About us",
+      "title": "A decade of precision CNC machining",
+      "intro": "MOH is a Slovenian CNC machining company. For 10 years now we've been a reliable partner to Tier 1 suppliers in the automotive industry and to demanding clients in Slovenia and across the EU."
+    },
+    "story": {
+      "eyebrow": "From the director",
+      "title": "I believe in a deliberate process.",
+      "paragraphs": [
+        "Ten years ago I started MOH around a simple conviction: a complex part demands a deliberate process. I still think that way today — and so does the whole team that works in our plant in Škofja Loka every day.",
+        "We are a Tier 2 partner in the Tier 1 supply chain of the automotive industry. I know what responsibility in a supply chain means. Every part that leaves our production is the result of a process that is certified, documented and consistently verifiable. Not because it has to be, but because it's the only way we can return the trust you place in us with quality.",
+        "Our path isn't about being the biggest. Our path is about being reliable. Clients come to us when their project demands a partner who solves, not just produces."
+      ],
+      "directorName": "Matevž Boh",
+      "directorRole": "Director"
+    },
+    "team": {
+      "eyebrow": "Our team",
+      "title": "The people who make the difference",
+      "intro": "Behind every precise part stand experienced people. Our team brings together operators, programmers and inspectors with a decade of practice — each individual contributes to making the thousandth piece equal to the first."
+    },
+    "pillars": {
+      "eyebrow": "What we stand on",
+      "title": "Three pillars of cooperation",
+      "intro": "Our promise isn't marketing slogans, but what counts in the industry: reliability, expertise and open communication.",
       "items": [
-        { "title": "Long-term partnerships", "body": "Our client relationships last for years. We understand that in an industrial supply chain trust matters more than the lowest price." },
-        { "title": "Technical expertise", "body": "A decade of experience with complex geometries lets us propose process improvements right at the RFQ stage and reduce risk." },
-        { "title": "International deliveries", "body": "Our parts are made in Slovenia and travel to clients in Italy, Austria and Germany — with documentation and deadlines that meet Tier 1 industry standards." }
-      ] },
+        {
+          "title": "Long-term partnerships",
+          "body": "Our client relationships last for years. We understand that in an industrial supply chain trust matters more than the lowest price."
+        },
+        {
+          "title": "Technical expertise",
+          "body": "A decade of experience with complex geometries lets us propose process improvements right at the RFQ stage and reduce risk."
+        },
+        {
+          "title": "International deliveries",
+          "body": "Our parts are made in Slovenia and travel to clients across the EU — with documentation and deadlines that meet Tier 1 industry requirements."
+        }
+      ]
+    },
+    "expertise": {
+      "eyebrow": "Expertise",
+      "title": "Areas we master",
+      "items": [
+        "CNC turning",
+        "Serial production of metal parts",
+        "Millturn with Y-axis and driven tools",
+        "Sub-spindle single-setup machining",
+        "Finishing operations on forgings and die-cast blanks",
+        "PPAP documentation",
+        "Tier 2 automotive supply",
+        "Hydraulic components",
+        "Stainless furniture hardware",
+        "CMM dimensional inspection",
+        "ISO 9001 / ISO 14001 quality management"
+      ]
+    },
     "facts": {
-      "presenceLabel": "Industry presence", "presenceValue": "10 years", "presenceBody": "A decade of work on complex parts and series for demanding clients.",
-      "positionLabel": "Supply chain position", "positionValue": "Tier 2", "positionBody": "Supplier to Tier 1 partners in the automotive industry.",
-      "marketsLabel": "Markets", "marketsBody": "Deliveries across Slovenia and into neighbouring Central European markets.",
-      "countries": ["Slovenia", "Italy", "Austria", "Germany"]
+      "presenceLabel": "Industry presence",
+      "presenceValue": "10 years",
+      "presenceBody": "A decade of work on complex parts and series for demanding clients.",
+      "positionLabel": "Supply chain position",
+      "positionValue": "Tier 2",
+      "positionBody": "Supplier to Tier 1 partners in the automotive industry.",
+      "marketsLabel": "Markets",
+      "marketsBody": "Deliveries across Slovenia and the EU; export-oriented and open to clients in other countries.",
+      "countries": [
+        "Slovenia",
+        "EU"
+      ]
     }
   },
   "kakovost": {
-    "meta": { "title": "Quality — ISO 9001 and ISO 14001", "description": "Quality without compromise. ISO 9001 and ISO 14001 certifications, in-house CMM control, documented traceability and a mature inspection process." },
-    "hero": { "eyebrow": "Quality", "title": "Quality without compromise", "intro": "Our clients rely on every delivered part matching the specification. A certified management system, in-house CMM control and documented traceability are the foundation, not an extra." },
-    "certificates": { "eyebrow": "Certificates", "title": "ISO 9001 and ISO 14001",
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Quality — frequently asked questions",
+      "intro": "Quick answers on certifications, measurement and traceability.",
+      "items": [
+        {
+          "q": "Are you certified?",
+          "a": "Yes — ISO 9001 and ISO 14001, issued by SIQ (Q-2272 / E-645). Both management systems are audited annually."
+        },
+        {
+          "q": "What measurement and documentation do you provide?",
+          "a": "Dimensional inspection on a Mitutoyo CMM, with measurement protocols, material certificates and PPAP-level documentation per batch on request."
+        },
+        {
+          "q": "How do you ensure traceability across a series?",
+          "a": "Documented measurement traceability per batch, with first-article inspection and in-process control on every run — the basis Tier 1 partners expect."
+        }
+      ]
+    },
+    "meta": {
+      "title": "Quality — ISO 9001 and ISO 14001",
+      "description": "Quality without compromise. ISO 9001 and ISO 14001 certifications, in-house CMM control, documented traceability and a mature inspection process."
+    },
+    "hero": {
+      "eyebrow": "Quality",
+      "title": "Quality without compromise",
+      "intro": "Our clients rely on every delivered part matching the specification. A certified management system, in-house CMM control and documented traceability are the foundation, not an extra."
+    },
+    "certificates": {
+      "eyebrow": "Certificates",
+      "title": "ISO 9001 and ISO 14001",
       "intro": "Our processes are aligned with international standards for quality management and environmental management. We're certified by the Slovenian Institute of Quality and Metrology (SIQ) and part of the international IQNet network.",
       "items": [
-        { "label": "ISO 9001", "name": "Quality management system", "body": "Certified processes for stable quality, traceability and continuous improvement." },
-        { "label": "ISO 14001", "name": "Environmental management system", "body": "Environmental responsibility is built into our processes — from material selection to waste management." }
+        {
+          "label": "ISO 9001",
+          "name": "Quality management system",
+          "body": "Certified processes for stable quality, traceability and continuous improvement."
+        },
+        {
+          "label": "ISO 14001",
+          "name": "Environmental management system",
+          "body": "Environmental responsibility is built into our processes — from material selection to waste management."
+        }
       ],
-      "badgeTitle": "Certification marks", "issuer": "Issued by SIQ Ljubljana · IQNet member"
+      "badgeTitle": "Certification marks",
+      "issuer": "Issued by SIQ Ljubljana · IQNet member"
     },
-    "cmm": { "eyebrow": "Measuring room", "title": "In-house CMM control",
+    "cmm": {
+      "eyebrow": "Measuring room",
+      "title": "In-house CMM control",
       "intro": "Coordinate measuring machines let us objectively verify the dimensions of demanding parts. Every measurement report is archived and tied to a specific batch.",
-      "points": ["Dimensional reports for first, in-process and final inspection", "Verification of geometric and tolerance requirements (GD&T)", "Traceability of measurements to a specific batch and operation", "Statistical process control for serial production"]
+      "points": [
+        "Dimensional reports for first, in-process and final inspection",
+        "Verification of geometric and tolerance requirements (GD&T)",
+        "Traceability of measurements to a specific batch and operation",
+        "Statistical process control for serial production"
+      ]
     },
-    "process": { "eyebrow": "Quality philosophy", "title": "Four steps — every time the same", "intro": "Quality isn't accidental. Every part is the result of a structured process we follow consistently, regardless of batch size.",
+    "process": {
+      "eyebrow": "Quality philosophy",
+      "title": "Four steps — every time the same",
+      "intro": "Quality isn't accidental. Every part is the result of a structured process we follow consistently, regardless of batch size.",
       "items": [
-        { "step": "01", "title": "Technical evaluation", "body": "Every RFQ is reviewed with DFM thinking. We identify risky geometries and propose improvements before the batch is launched." },
-        { "step": "02", "title": "In-house CMM control", "body": "Dimensional inspections are done in our own measuring room. The CMM provides objective verification of tolerance ranges." },
-        { "step": "03", "title": "Traceability documentation", "body": "Every batch is accompanied by traceable documentation — from material and heat treatment to the final measurement report." },
-        { "step": "04", "title": "Batch stability", "body": "Process control ensures the thousandth piece equals the first. We continuously monitor the key production parameters." }
+        {
+          "step": "01",
+          "title": "Technical evaluation",
+          "body": "Every RFQ is reviewed with DFM thinking. We identify risky geometries and propose improvements before the batch is launched."
+        },
+        {
+          "step": "02",
+          "title": "In-house CMM control",
+          "body": "Dimensional inspections are done in our own measuring room. The CMM provides objective verification of tolerance ranges."
+        },
+        {
+          "step": "03",
+          "title": "Traceability documentation",
+          "body": "Every batch is accompanied by traceable documentation — from material and heat treatment to the final measurement report."
+        },
+        {
+          "step": "04",
+          "title": "Batch stability",
+          "body": "Process control ensures the thousandth piece equals the first. We continuously monitor the key production parameters."
+        }
       ]
     }
   },
   "kontakt": {
-    "meta": { "title": "Contact — RFQ and inquiries", "description": "Send us an RFQ. Email info@moh.si. Fast technically evaluated response to every inquiry." },
-    "hero": { "eyebrow": "Contact", "title": "Send us an RFQ", "intro": "We're just one email away. Send us documentation or a brief description of the part and we'll come back shortly with a technically evaluated response." },
-    "contact": { "title": "Contact", "intro": "For RFQs and technical questions we're reachable through all the channels below.",
-      "emailLabel": "Email", "phoneLabel": "Phone",
-      "whatsappLabel": "WhatsApp", "whatsappHint": "For quick questions and sending part photos.",
-      "locationLabel": "Location", "addressLine1": "Kidričeva cesta 101", "addressLine2": "4220 Škofja Loka, Slovenia",
-      "hoursLabel": "Working hours", "hoursValue": "Mon–Fri, 8:00–17:00",
-      "companyLabel": "Company", "companyValue": "MOH", "companyMeta": "Tier 2 partner · ISO 9001 · ISO 14001"
+    "meta": {
+      "title": "Contact — RFQ and inquiries",
+      "description": "Send us an RFQ. Email info@moh.si. Fast technically evaluated response to every inquiry."
+    },
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Send us an RFQ",
+      "intro": "We're just one email away. Send us documentation or a brief description of the part and we'll come back shortly with a technically evaluated response."
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "For RFQs and technical questions we're reachable through all the channels below.",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "whatsappLabel": "WhatsApp",
+      "whatsappHint": "For quick questions and sending part photos.",
+      "locationLabel": "Location",
+      "addressLine1": "Kidričeva cesta 101",
+      "addressLine2": "4220 Škofja Loka, Slovenia",
+      "hoursLabel": "Working hours",
+      "hoursValue": "Mon–Fri, 8:00–17:00",
+      "companyLabel": "Company",
+      "companyValue": "MOH",
+      "companyMeta": "Tier 2 partner · ISO 9001 · ISO 14001",
+      "vatLabel": "VAT ID",
+      "vatValue": "SI21221685"
     }
   },
   "rfqForm": {
@@ -169,19 +649,212 @@
     "intro": "Send what you have right now — drawings, 3D models, descriptions or photos. The sooner you send the documentation, the sooner we respond.",
     "ariaLabel": "RFQ form",
     "fields": {
-      "name": "Full name", "namePh": "John Smith",
-      "company": "Company", "companyPh": "Your company Ltd.",
-      "email": "Email", "emailPh": "you@company.com",
-      "phone": "Phone", "phonePh": "+386 ...",
-      "quantity": "Estimated annual quantity", "quantityPh": "e.g. 5,000 pcs / year",
-      "material": "Material", "materialPh": "e.g. stainless steel 1.4305",
+      "name": "Full name",
+      "namePh": "John Smith",
+      "company": "Company",
+      "companyPh": "Your company Ltd.",
+      "email": "Email",
+      "emailPh": "you@company.com",
+      "phone": "Phone",
+      "phonePh": "+386 ...",
+      "quantity": "Estimated annual quantity",
+      "quantityPh": "e.g. 5,000 pcs / year",
+      "material": "Material",
+      "materialPh": "e.g. stainless steel 1.4305",
       "message": "Part / project description",
       "messagePh": "Short description of the part, critical tolerances, expected lead time, type of operations (turning, drilling, honing, surface machining)..."
     },
-    "files": { "label": "Technical documentation", "hint": "STEP, STP, PDF, DWG, DXF, ZIP, images. Max 5 files, 10 MB per file.", "attachButton": "Attach files", "countSuffix": "/ 5 files", "removeAria": "Remove" },
+    "files": {
+      "label": "Technical documentation",
+      "hint": "STEP, STP, PDF, DWG, DXF, ZIP, images. Max 5 files, 10 MB per file.",
+      "attachButton": "Attach files",
+      "countSuffix": "/ 5 files",
+      "removeAria": "Remove"
+    },
     "consent": "By submitting you agree to be contacted regarding your inquiry.",
-    "submit": "Send inquiry", "submitting": "Sending…",
-    "success": { "title": "Thank you — inquiry received.", "body": "We've received your inquiry. We'll come back shortly with a technically evaluated response.", "another": "Send another inquiry" },
-    "errors": { "generic": "Sending failed. Please try again later.", "network": "Couldn't connect. Please try again later or email info@moh.si." }
+    "submit": "Send inquiry",
+    "submitting": "Sending…",
+    "success": {
+      "title": "Thank you — inquiry received.",
+      "body": "We've received your inquiry. We'll come back shortly with a technically evaluated response.",
+      "another": "Send another inquiry"
+    },
+    "errors": {
+      "generic": "Sending failed. Please try again later.",
+      "network": "Couldn't connect. Please try again later or email info@moh.si."
+    }
+  },
+  "legal": {
+    "privacyLink": "Privacy",
+    "imprintLink": "Imprint",
+    "termsLink": "Terms & Conditions",
+    "terms": {
+      "meta": {
+        "title": "Terms & Conditions",
+        "description": "General terms of use for the www.moh.si website — user rights and obligations, availability, limitation of liability and dispute resolution."
+      },
+      "hero": {
+        "eyebrow": "Legal",
+        "title": "General Terms & Conditions",
+        "intro": "General terms of use for the www.moh.si website. By using the website, the user agrees to the terms set out below."
+      },
+      "updatedLabel": "Last updated",
+      "updatedDate": "May 14, 2026",
+      "sections": [
+        {
+          "title": "General provisions",
+          "body": "These general terms of use (hereinafter: terms of use) of the www.moh.si site (hereinafter: the website) govern the use of content on the website. They constitute a legally valid and binding agreement between MOH d.o.o., Ulica Jerneja Petriča 7, 1291 Škofljica (hereinafter: the provider), and any person who visits and/or uses the website in any way (hereinafter: the user). The provider reserves the right to modify and/or delete any part of the website without prior notice. To ensure the best possible experience, the provider continuously updates the website. The user acknowledges and agrees that the form and nature of the website may change from time to time without prior notice."
+        },
+        {
+          "title": "Website availability",
+          "body": "The website is generally accessible 24 hours a day. The provider reserves the right to brief interruptions of access for technical reasons, as well as longer interruptions related to maintenance and/or equipment replacement. The provider does not guarantee access in the event of outages in internet service providers' networks or any outages, errors and/or other technical disruptions caused by third parties (internet connection failure, power failure …), or in cases of force majeure."
+        },
+        {
+          "title": "Access restrictions",
+          "body": "Where abuse referred to in the section on breach of the terms of use is suspected, the provider reserves the right to restrict or terminate access to the website content for an individual user IP address."
+        },
+        {
+          "title": "Age limits and responsibility",
+          "body": "There are no age restrictions for using the website. Use of the website is intended for the user's own use. Registering other persons or completing forms on behalf of other persons is not permitted; the user warrants this with full liability for damages and assumes passive standing in the event of a dispute."
+        },
+        {
+          "title": "Personal data and cookies",
+          "body": "The personal data protection policy and the website cookie policy form an integral part of these general terms and conditions and are available in the Privacy Policy document."
+        },
+        {
+          "title": "Disclaimer",
+          "body": "The user is aware that web technologies for transmitting and accessing content are not fully reliable at all times. The provider assumes no responsibility for any outages of third-party systems (internet and power providers …). The provider is not responsible for malfunctioning of services resulting from improper use or the user's lack of knowledge. To use the services, the user needs suitable software and hardware (computer, web browser, internet access). All information, materials and content on the website are informative in nature; the provider strives for their currency, completeness and accuracy but assumes no responsibility for them. Copying, printing or saving published images is not permitted without the provider's prior consent; the use of graphic elements and trademarks is likewise expressly prohibited."
+        },
+        {
+          "title": "User obligations",
+          "body": "The user undertakes not to use the content published on the website for commercial, illegal or other purposes other than those defined in these terms of use; not to distribute copyrighted content; not to attempt to obtain, collect and/or store the personal data of other users; not to copy, store or transmit all or parts of the website content in any way; and not to use computer code, malicious programs or anything that could disrupt, disable or damage the website and/or the provider and its software and hardware."
+        },
+        {
+          "title": "Complaints",
+          "body": "In the event of problems or questions, you can send a message to info@moh.si."
+        },
+        {
+          "title": "Breach of the terms of use",
+          "body": "The provider reserves the right to block access to the website for users who breach the terms of use or the general terms and conditions. If a user causes the provider any damage through their conduct, they are fully morally, materially and criminally liable for it. Any breaches may be reported to info@moh.si."
+        },
+        {
+          "title": "Changes and amendments",
+          "body": "The provider may amend and/or supplement these terms of use in the event of changes to regulations governing the operation of the website, data protection and other related areas, and in the event of changes to its own business policy, of which it will notify users in an appropriate manner (in particular via the www.moh.si website or by email). Changes and/or amendments take effect upon expiry of an eight-day period from publication; where a change is necessary to comply with regulations, it may exceptionally take effect within a shorter period. A user who does not agree with the changes must stop using the website within eight days of the notice being published, otherwise the changes are deemed accepted."
+        },
+        {
+          "title": "Complaints and disputes",
+          "body": "The provider does not recognise any out-of-court consumer dispute resolution body as competent to resolve a consumer dispute. In accordance with statutory requirements, the provider publishes a link to the online consumer dispute resolution platform: https://webgate.ec.europa.eu/odr/. This arrangement derives from the Slovenian Out-of-Court Settlement of Consumer Disputes Act (Official Gazette RS, No. 81/15) and Regulation (EU) No 524/2013 of the European Parliament and of the Council on online dispute resolution."
+        }
+      ]
+    },
+    "privacy": {
+      "meta": {
+        "title": "Privacy Policy",
+        "description": "MOH d.o.o. privacy policy — how we process personal data collected via the website and RFQ form."
+      },
+      "hero": {
+        "eyebrow": "Privacy",
+        "title": "Privacy Policy",
+        "intro": "At MOH d.o.o. we respect your privacy. Below is a description of what data is collected via the website, how we process it, and what rights you have."
+      },
+      "updatedLabel": "Last updated",
+      "updatedDate": "May 14, 2026",
+      "sections": [
+        {
+          "title": "Data controller",
+          "body": "The controller of personal data collected via this website is MOH d.o.o., Kidričeva cesta 101, 4220 Škofja Loka, Slovenia. VAT ID: SI21221685. Email: info@moh.si."
+        },
+        {
+          "title": "What data is collected",
+          "body": "Through the RFQ form we collect: full name, company name, email address, phone number, estimated annual quantity, material, project description, and attached files (drawings, 3D models, photos). All data is voluntarily provided in order to obtain a technically evaluated response."
+        },
+        {
+          "title": "Purpose of processing",
+          "body": "We process your data exclusively for the purpose of responding to your inquiry, preparing a technical quote, and any follow-up communication related to the project."
+        },
+        {
+          "title": "Legal basis",
+          "body": "Processing is based on (a) steps taken prior to entering into a contract at the request of the data subject (Art. 6(1)(b) GDPR), and (b) the legitimate interest of the controller in responding to business inquiries (Art. 6(1)(f) GDPR)."
+        },
+        {
+          "title": "Data processors",
+          "body": "When delivering the form we use Resend (Resend, Inc., USA) as a contractual processor for email delivery. The website is hosted by Vercel Inc. (USA). Both providers have Standard Contractual Clauses (SCC) in place for international data transfers in compliance with GDPR."
+        },
+        {
+          "title": "Retention period",
+          "body": "We retain RFQ data until the conclusion of communication and an additional 3 years for potential claims or legal obligations. After that period, the data is deleted."
+        },
+        {
+          "title": "Your rights",
+          "body": "You have the right to access your data, request correction, deletion, restriction of processing, portability, and to object to processing. To exercise these rights contact us at info@moh.si. You may also lodge a complaint with the Slovenian Information Commissioner (www.ip-rs.si)."
+        },
+        {
+          "title": "Cookies",
+          "body": "This website does not use tracking or advertising cookies. We only use strictly necessary cookies for storing language and theme preferences (light/dark)."
+        },
+        {
+          "title": "Changes to this policy",
+          "body": "We reserve the right to update this privacy policy. The latest version is always published on this page with the date of last update."
+        }
+      ]
+    },
+    "imprint": {
+      "meta": {
+        "title": "Imprint",
+        "description": "MOH d.o.o. imprint — general company information, contact details, identification, liability disclaimers."
+      },
+      "hero": {
+        "eyebrow": "Imprint",
+        "title": "Imprint",
+        "intro": "General company information about MOH d.o.o. in accordance with applicable legislation."
+      },
+      "companyTitle": "General information",
+      "items": [
+        {
+          "label": "Company name",
+          "value": "MOH d.o.o."
+        },
+        {
+          "label": "Registered office",
+          "value": "Kidričeva cesta 101, 4220 Škofja Loka, Slovenia"
+        },
+        {
+          "label": "Director",
+          "value": "Matevž Boh"
+        },
+        {
+          "label": "VAT ID",
+          "value": "SI21221685"
+        },
+        {
+          "label": "Registration number",
+          "value": "7008848000"
+        },
+        {
+          "label": "Court of registration",
+          "value": "District Court of Kranj, registered on 4 Feb 2016"
+        },
+        {
+          "label": "Email",
+          "value": "info@moh.si"
+        },
+        {
+          "label": "Phone",
+          "value": "+386 41 639 099"
+        }
+      ],
+      "liability": {
+        "title": "Content liability",
+        "body": "The content of this website has been prepared with the greatest care. Nevertheless MOH d.o.o. assumes no liability for the accuracy, completeness, or up-to-dateness of all published information. Technical specifications, tolerances, delivery terms, and prices are determined per RFQ and form part of a specific quote or contract."
+      },
+      "externalLinks": {
+        "title": "External links",
+        "body": "This website may contain links to external sites that are not under our control. We accept no liability for the content of external sites. Responsibility for the content, design, and legality of external sites rests solely with their respective operators."
+      },
+      "copyright": {
+        "title": "Copyright",
+        "body": "The content, photographs, design, and structure of this website are protected by copyright. Reproduction, distribution, or publication without prior written permission from MOH d.o.o. is not permitted."
+      }
+    }
   }
 }

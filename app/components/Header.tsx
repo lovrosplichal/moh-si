@@ -7,6 +7,7 @@ import { Clock, Mail, MapPin, Menu, Phone, X } from "lucide-react";
 import { useState } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { localizedPath, pathInfo, type RouteKey } from "../i18n";
 
 type HeaderDict = {
   nav: { home: string; services: string; industries: string; quality: string; about: string; contact: string };
@@ -19,13 +20,15 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
-  const NAV = [
-    { href: `/${lang}`, label: dict.nav.home, exact: true },
-    { href: `/${lang}/storitve`, label: dict.nav.services },
-    { href: `/${lang}/panoge`, label: dict.nav.industries },
-    { href: `/${lang}/kakovost`, label: dict.nav.quality },
-    { href: `/${lang}/o-nas`, label: dict.nav.about },
-    { href: `/${lang}/kontakt`, label: dict.nav.contact },
+  const activeKey = pathname ? pathInfo(pathname)?.key : undefined;
+
+  const NAV: { key: RouteKey; label: string }[] = [
+    { key: "home", label: dict.nav.home },
+    { key: "services", label: dict.nav.services },
+    { key: "industries", label: dict.nav.industries },
+    { key: "quality", label: dict.nav.quality },
+    { key: "about", label: dict.nav.about },
+    { key: "contact", label: dict.nav.contact },
   ];
 
   return (
@@ -55,7 +58,7 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
 
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
         <Link
-          href={`/${lang}`}
+          href={localizedPath(lang, "home")}
           aria-label={dict.cta.ariaHome}
           className="flex items-center"
           onClick={() => setOpen(false)}
@@ -72,13 +75,11 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
 
         <nav className="hidden items-center gap-8 md:flex">
           {NAV.map((item) => {
-            const active = item.exact
-              ? pathname === item.href
-              : pathname.startsWith(item.href);
+            const active = item.key === activeKey;
             return (
               <Link
-                key={item.href}
-                href={item.href}
+                key={item.key}
+                href={localizedPath(lang, item.key)}
                 className={`text-sm transition-colors ${
                   active
                     ? "text-foreground font-medium"
@@ -93,7 +94,7 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
 
         <div className="flex items-center gap-2">
           <Link
-            href={`/${lang}/kontakt`}
+            href={localizedPath(lang, "contact")}
             className="hidden rounded-md bg-brand px-4 py-2 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-brand-hover md:inline-flex"
           >
             {dict.cta.inquiry}
@@ -115,8 +116,8 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
           <nav className="mx-auto flex max-w-7xl flex-col gap-1 px-6 py-4">
             {NAV.map((item) => (
               <Link
-                key={item.href}
-                href={item.href}
+                key={item.key}
+                href={localizedPath(lang, item.key)}
                 onClick={() => setOpen(false)}
                 className="rounded-md px-3 py-2 text-sm text-muted hover:bg-foreground/5 hover:text-foreground"
               >
@@ -127,7 +128,7 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
               <LanguageSwitcher currentLang={lang} dict={dict.languages} />
             </div>
             <Link
-              href={`/${lang}/kontakt`}
+              href={localizedPath(lang, "contact")}
               onClick={() => setOpen(false)}
               className="mt-2 rounded-md bg-foreground px-3 py-2 text-center text-sm font-medium text-background"
             >

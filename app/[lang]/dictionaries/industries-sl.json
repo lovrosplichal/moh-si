@@ -11,37 +11,100 @@
     "materialsTitle": "Tipični materiali",
     "materialsIntro": "Materiali, ki jih najpogosteje obdelujemo za to panogo. Specifične zlitine se določijo po RFQ.",
     "specsEyebrow": "Specifikacije",
-    "specsTitle": "Tehnične karakteristike"
+    "specsTitle": "Tehnične karakteristike",
+    "faqEyebrow": "Pogosta vprašanja",
+    "faqTitle": "Pogosta vprašanja za to panogo",
+    "faqIntro": "Hitri odgovori na vprašanja, ki jih najpogosteje dobimo iz povpraševanj v tej panogi."
   },
   "industries": {
     "avtomobilska": {
-      "meta": { "title": "Avtomobilska — kompletna CNC obdelava in finišne operacije", "description": "Tier 2 partner Tier 1 dobaviteljem v avtomobilski industriji. Kompletna serijska obdelava iz okroglih palic in finišne CNC operacije na odkovkih ter tlačno litih kosih." },
+      "meta": {
+        "title": "Avtomobilska — kompletna CNC obdelava in finišne operacije",
+        "description": "Tier 2 partner Tier 1 dobaviteljem v avtomobilski industriji. Kompletna serijska obdelava iz okroglih palic in finišne CNC operacije na odkovkih ter tlačno litih kosih."
+      },
       "eyebrow": "Avtomobilska",
       "title": "Kompletna CNC obdelava avtomobilskih kosov — od palice do gotovega",
       "intro": "Naš osrednji segment. Kot Tier 2 dobavitelj Tier 1 partnerjem v avtomobilski industriji izdelujemo komponente v dveh proizvodnih tokovih: kompletna serijska obdelava iz okroglih palic — od palice do gotovega kosa — ter finišne CNC operacije na odkovkih in tlačno litih kosih (vrtanje, honanje, površinska obdelava). Dosledna serijska ponovljivost, ozke tolerance in dokumentirana sledljivost so naš standard v obeh tokovih.",
       "reasons": [
-        { "title": "Od palice do gotovega kosa", "body": "Kompletna serijska CNC obdelava iz okroglih palic — struženje, rezkanje, vrtanje in subspindle prevzem za dokončanje kosa v eni vpetosti." },
-        { "title": "Finišne operacije na surovcih", "body": "Strojna obdelava odkovkov in tlačno litih kosov — vrtanje in honanje izvrtin, površinska obdelava in dimenzionalno preverjanje funkcionalnih geometrij." },
-        { "title": "Sledljivost in certifikati", "body": "ISO 9001 in 14001 certificiran sistem vodenja. Dokumentirana sledljivost meritev za vsako serijo — temelj, ki ga Tier 1 partnerji pričakujejo." }
+        {
+          "title": "Od palice do gotovega kosa",
+          "body": "Kompletna serijska CNC obdelava iz okroglih palic — struženje, rezkanje, vrtanje in subspindle prevzem za dokončanje kosa v eni vpetosti."
+        },
+        {
+          "title": "Finišne operacije na surovcih",
+          "body": "Strojna obdelava odkovkov in tlačno litih kosov — vrtanje in honanje izvrtin, površinska obdelava in dimenzionalno preverjanje funkcionalnih geometrij."
+        },
+        {
+          "title": "Sledljivost in certifikati",
+          "body": "ISO 9001 in 14001 certificiran sistem vodenja. Dokumentirana sledljivost meritev za vsako serijo — temelj, ki ga Tier 1 partnerji pričakujejo."
+        }
       ],
       "capabilities": [
-        { "title": "Kompletna obdelava iz palic", "body": "Struženje, rezkanje, vrtanje in dokončanje kosa v eni vpetosti." },
-        { "title": "Y-os in subspindle", "body": "Stranske izvrtine in funkcionalni detajli v enem ciklu, prevzem s subspindle." },
-        { "title": "Strojna obdelava odkovkov", "body": "Finišne CNC operacije na že odkovanih ali tlačno litih surovcih." },
-        { "title": "Vrtanje in honanje izvrtin", "body": "Natančne notranje geometrije z ozkimi tolerancami in dobrim Ra." },
-        { "title": "Tolerančna verifikacija", "body": "GD&T kontrola dimenzij na lastni CMM opremi (Mitutoyo)." },
-        { "title": "Dokumentacija sledljivosti", "body": "Materialni certifikati, meritveni protokoli, procesna dokumentacija." }
+        {
+          "title": "Kompletna obdelava iz palic",
+          "body": "Struženje, rezkanje, vrtanje in dokončanje kosa v eni vpetosti."
+        },
+        {
+          "title": "Y-os in subspindle",
+          "body": "Stranske izvrtine in funkcionalni detajli v enem ciklu, prevzem s subspindle."
+        },
+        {
+          "title": "Strojna obdelava odkovkov",
+          "body": "Finišne CNC operacije na že odkovanih ali tlačno litih surovcih."
+        },
+        {
+          "title": "Vrtanje in honanje izvrtin",
+          "body": "Natančne notranje geometrije z ozkimi tolerancami in dobrim Ra."
+        },
+        {
+          "title": "Tolerančna verifikacija",
+          "body": "GD&T kontrola dimenzij na lastni CMM opremi (Mitutoyo)."
+        },
+        {
+          "title": "Dokumentacija sledljivosti",
+          "body": "Materialni certifikati, meritveni protokoli, procesna dokumentacija."
+        }
       ],
-      "materials": ["Karbonska jekla", "Nerjavna jekla", "Aluminij in aluminijaste zlitine", "Hrome-molibdenska jekla", "Medenina"],
+      "materials": [
+        "Karbonska jekla",
+        "Nerjavna jekla",
+        "Aluminij in aluminijaste zlitine",
+        "Hrome-molibdenska jekla",
+        "Medenina"
+      ],
       "specs": [
-        { "label": "Velikost serij", "value": "Od 500 kosov navzgor — fleksibilnost za večje serijske dobave" },
-        { "label": "Maks. premer palice / kosa", "value": "do ø 200 mm" },
-        { "label": "Tehnologije", "value": "Struženje · Y-os · gnana orodja · subspindle · vrtanje · honanje" },
-        { "label": "Tolerance", "value": "IT6–IT9 standardno, ozke po RFQ" },
-        { "label": "Kontrola", "value": "Lastna CMM Mitutoyo + 100 % sledljiva dokumentacija" },
-        { "label": "Certifikati", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "Dobavni trgi", "value": "SI · IT · AT · DE" },
-        { "label": "Odziv na RFQ", "value": "Tehnično ovrednoten odziv v 72 urah" }
+        {
+          "label": "Velikost serij",
+          "value": "Od 500 kosov navzgor — fleksibilnost za večje serijske dobave"
+        },
+        {
+          "label": "Maks. premer palice / kosa",
+          "value": "do ø 200 mm"
+        },
+        {
+          "label": "Tehnologije",
+          "value": "Struženje · Y-os · gnana orodja · subspindle · vrtanje · honanje"
+        },
+        {
+          "label": "Tolerance",
+          "value": "IT6–IT9 standardno, ozke po RFQ"
+        },
+        {
+          "label": "Kontrola",
+          "value": "Lastna CMM Mitutoyo + 100 % sledljiva dokumentacija"
+        },
+        {
+          "label": "Certifikati",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Dobavni trgi",
+          "value": "Slovenija in EU"
+        },
+        {
+          "label": "Odziv na RFQ",
+          "value": "Tehnično ovrednoten odziv v 72 urah"
+        }
       ],
       "imageAlt": "Precizno obdelan kovinski kos z izvrtinami — primer dokončanega avtomobilskega kosa",
       "galleryTitle": "Avtomobilski kosi v praksi",
@@ -54,35 +117,106 @@
         "Industrijska robotska roka v avtomatizirani CNC proizvodnji",
         "Polirani kovinski kosi pripravljeni za dobavo"
       ],
-      "ctaNote": "Imate avtomobilski RFQ — bodisi za kompletno obdelavo iz palic ali finišne operacije na odkovkih? Pošljite nam risbo ali 3D model, pripravimo tehnično ovrednoten odziv s predlogi procesnih izboljšav."
+      "ctaNote": "Imate avtomobilski RFQ — bodisi za kompletno obdelavo iz palic ali finišne operacije na odkovkih? Pošljite nam risbo ali 3D model, pripravimo tehnično ovrednoten odziv s predlogi procesnih izboljšav.",
+      "faq": [
+        {
+          "q": "Ali obdelujete kovane in tlačno lite polizdelke?",
+          "a": "Da. Finišna obdelava polizdelkov, ki nam jih dostavi kupec (kovani ali tlačno liti), na primer precizno vrtanje in struženje izvrtin ter karakteristik, je jedro našega dela v avtomobilski panogi."
+        },
+        {
+          "q": "Imate izkušnje s PPAP za Tier 1 dobavno verigo?",
+          "a": "Da. Kot Tier 2 dobavitelj imamo izkušnje s PPAP dokumentacijo — FAIR, materialni certifikati in meritveni protokoli po seriji."
+        },
+        {
+          "q": "Kakšne velikosti serij izdelujete?",
+          "a": "Serije od 500 kosov navzgor. Posameznih prototipov ne izdelujemo, da ohranjamo stabilno serijsko pretočnost in konkurenčne cene."
+        }
+      ]
     },
     "dekorativni": {
-      "meta": { "title": "Pohištveni elementi — inox rozete, distančniki, vijaki", "description": "Precizni struženi in rezkani kosi za pohištvene in dekorativne aplikacije — rozete, distančniki, inserti, vijaki. Pretežno iz nerjavnih jekel (inox), z dosledno serijsko ponovljivostjo." },
+      "meta": {
+        "title": "Pohištveni elementi — inox rozete, distančniki, vijaki",
+        "description": "Precizni struženi in rezkani kosi za pohištvene in dekorativne aplikacije — rozete, distančniki, inserti, vijaki. Pretežno iz nerjavnih jekel (inox), z dosledno serijsko ponovljivostjo."
+      },
       "eyebrow": "Pohištveni elementi",
       "title": "Precizni kovinski kosi za pohištvene in dekorativne aplikacije",
       "intro": "Rozete, distančniki, inserti in vijaki — funkcionalni kovinski kosi, ki sestavljajo pohištvena in vratna okovja. Pretežno iz nerjavnih jekel (inox), z manjšim deležem medenine, aluminija in posebnih zlitin. Pohištvena okovja, kjer šteje konsistentna serijska ponovljivost in čista končna obdelava.",
       "reasons": [
-        { "title": "Konsistentna serijska ponovljivost", "body": "Tisočti kos je vizualno in dimenzionalno enak prvemu. Pomembno, ker se odstopanja takoj opazijo, ko se kosi montirajo v vidne dele pohištva." },
-        { "title": "Inox kot primarni material", "body": "Nerjavna jekla pokrivajo skoraj vse naše pohištvene serije — zaradi vzdržljivosti, videza in primernosti za nadaljnjo površinsko obdelavo." },
-        { "title": "Pripravljenost za polirno obdelavo", "body": "Kosi pripravljeni za nadaljnjo površinsko obdelavo — poliranje, brušenje, galvanske ali PVD prevleke." }
+        {
+          "title": "Konsistentna serijska ponovljivost",
+          "body": "Tisočti kos je vizualno in dimenzionalno enak prvemu. Pomembno, ker se odstopanja takoj opazijo, ko se kosi montirajo v vidne dele pohištva."
+        },
+        {
+          "title": "Inox kot primarni material",
+          "body": "Nerjavna jekla pokrivajo skoraj vse naše pohištvene serije — zaradi vzdržljivosti, videza in primernosti za nadaljnjo površinsko obdelavo."
+        },
+        {
+          "title": "Pripravljenost za polirno obdelavo",
+          "body": "Kosi pripravljeni za nadaljnjo površinsko obdelavo — poliranje, brušenje, galvanske ali PVD prevleke."
+        }
       ],
       "capabilities": [
-        { "title": "Rozete in vratna okovja", "body": "Struženi in rezkani kosi za vratne in pohištvene rozete." },
-        { "title": "Distančniki", "body": "Precizni distančniki za pohištvene in vratne sklope." },
-        { "title": "Vijaki in spojni elementi", "body": "Standardni in specialni vijaki po risbi — pretežno inox." },
-        { "title": "Inserti in puše", "body": "Navojni inserti in puše za pohištvena okovja." },
-        { "title": "Funkcionalna okovja", "body": "Manjši funkcionalni kosi, ki se montirajo v vidne dele pohištva." },
-        { "title": "Dokumentacija po seriji", "body": "Materialni certifikati in sledljivost po seriji." }
+        {
+          "title": "Rozete in vratna okovja",
+          "body": "Struženi in rezkani kosi za vratne in pohištvene rozete."
+        },
+        {
+          "title": "Distančniki",
+          "body": "Precizni distančniki za pohištvene in vratne sklope."
+        },
+        {
+          "title": "Vijaki in spojni elementi",
+          "body": "Standardni in specialni vijaki po risbi — pretežno inox."
+        },
+        {
+          "title": "Inserti in puše",
+          "body": "Navojni inserti in puše za pohištvena okovja."
+        },
+        {
+          "title": "Funkcionalna okovja",
+          "body": "Manjši funkcionalni kosi, ki se montirajo v vidne dele pohištva."
+        },
+        {
+          "title": "Dokumentacija po seriji",
+          "body": "Materialni certifikati in sledljivost po seriji."
+        }
       ],
-      "materials": ["Nerjavna jekla (inox)", "Medenina", "Aluminij", "Karbonska jekla", "Posebne zlitine po RFQ"],
+      "materials": [
+        "Nerjavna jekla (inox)",
+        "Medenina",
+        "Aluminij",
+        "Karbonska jekla",
+        "Posebne zlitine po RFQ"
+      ],
       "specs": [
-        { "label": "Velikost serij", "value": "Od 500 kosov navzgor — fleksibilnost za večje serijske dobave" },
-        { "label": "Maks. premer", "value": "do ø 200 mm" },
-        { "label": "Tolerance", "value": "ozke tolerance, specifični razponi po risbi" },
-        { "label": "Površinska obdelava", "value": "Ra primerno za nadaljnjo polirno obdelavo" },
-        { "label": "Kontrola", "value": "Lastna CMM Mitutoyo + sledljiva dokumentacija" },
-        { "label": "Certifikati", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "Odziv na RFQ", "value": "Tehnično ovrednoten odziv v 72 urah" }
+        {
+          "label": "Velikost serij",
+          "value": "Od 500 kosov navzgor — fleksibilnost za večje serijske dobave"
+        },
+        {
+          "label": "Maks. premer",
+          "value": "do ø 200 mm"
+        },
+        {
+          "label": "Tolerance",
+          "value": "ozke tolerance, specifični razponi po risbi"
+        },
+        {
+          "label": "Površinska obdelava",
+          "value": "Ra primerno za nadaljnjo polirno obdelavo"
+        },
+        {
+          "label": "Kontrola",
+          "value": "Lastna CMM Mitutoyo + sledljiva dokumentacija"
+        },
+        {
+          "label": "Certifikati",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Odziv na RFQ",
+          "value": "Tehnično ovrednoten odziv v 72 urah"
+        }
       ],
       "imageAlt": "Premium inox kljuka — kompleksen pohištveni element iz nerjavnega jekla",
       "galleryTitle": "Inox elementi v praksi",
@@ -95,36 +229,110 @@
         "Polirana kljuka na belih vratih — končni pohištveni element",
         "Notranjost CNC stružnice MOH — proizvodnja inox kosov"
       ],
-      "ctaNote": "Razvijate pohištveno linijo, vratna okovja ali dekorativne sisteme? Pošljite nam risbo — rozete, distančniki, vijaki in inserti v inox-u so naš dnevni teren."
+      "ctaNote": "Razvijate pohištveno linijo, vratna okovja ali dekorativne sisteme? Pošljite nam risbo — rozete, distančniki, vijaki in inserti v inox-u so naš dnevni teren.",
+      "faq": [
+        {
+          "q": "Kakšne pohištvene in arhitekturne elemente izdelujete?",
+          "a": "Nerjavne rozete, distančnike, vijake in podobne precizne elemente — inox je prevladujoč material; finišna obdelava in poliranje izbranih karakteristik."
+        },
+        {
+          "q": "Ali delate iz materiala, ki ga dostavi kupec?",
+          "a": "Da. Obdelujemo po risbah kupca in lahko delamo iz dostavljenega materiala; specifične zlitine se določijo po RFQ."
+        },
+        {
+          "q": "Kakšna je najmanjša serija?",
+          "a": "Serije od 500 kosov navzgor."
+        }
+      ]
     },
     "motorsport": {
-      "meta": { "title": "Motorsport — puše, gredi, aluminijasta ohišja", "description": "Precizni struženi in rezkani kosi za motorsport in performance aplikacije — puše, gredi, aluminijasta ohišja in distančniki. Obdelava materiala stranke po dogovoru." },
+      "meta": {
+        "title": "Motorsport — puše, gredi, aluminijasta ohišja",
+        "description": "Precizni struženi in rezkani kosi za motorsport in performance aplikacije — puše, gredi, aluminijasta ohišja in distančniki. Obdelava materiala stranke po dogovoru."
+      },
       "eyebrow": "Motorsport",
       "title": "CNC kosi za motorsport in performance aplikacije",
       "intro": "Precizni struženi in rezkani kosi — puše, gredi, aluminijasta ohišja, distančniki in funkcionalni kosi, ki najdejo uporabo v motorsport in performance aplikacijah. Obdelujemo različne materiale; če stranka želi, lahko obdelujemo tudi material, ki ga sama dobavi. Ozke tolerance, zanesljiva dokumentacija in fleksibilne serije — za razvojne in serijske projekte.",
       "reasons": [
-        { "title": "Puše, gredi, ohišja", "body": "Široka paleta kosov za motorsport — struženi vrteči elementi, puše, tulci, aluminijasta ohišja, distančniki in inserti." },
-        { "title": "Materialna fleksibilnost", "body": "Obdelujemo aluminij, nerjavna in visokotrdnostna jekla, medenino. Po dogovoru obdelamo tudi posebne materiale, ki nam jih dobavi stranka." },
-        { "title": "Ozke tolerance in dokumentacija", "body": "Tolerance verificirane na lastni CMM opremi (Mitutoyo) z dokumentiranimi meritvami za vsako kritično dimenzijo." }
+        {
+          "title": "Puše, gredi, ohišja",
+          "body": "Široka paleta kosov za motorsport — struženi vrteči elementi, puše, tulci, aluminijasta ohišja, distančniki in inserti."
+        },
+        {
+          "title": "Materialna fleksibilnost",
+          "body": "Obdelujemo aluminij, nerjavna in visokotrdnostna jekla, medenino. Po dogovoru obdelamo tudi posebne materiale, ki nam jih dobavi stranka."
+        },
+        {
+          "title": "Ozke tolerance in dokumentacija",
+          "body": "Tolerance verificirane na lastni CMM opremi (Mitutoyo) z dokumentiranimi meritvami za vsako kritično dimenzijo."
+        }
       ],
       "capabilities": [
-        { "title": "Puše in tulci", "body": "Struženi precizni kosi, primerni za vlažna ležajna mesta in funkcionalne sklope." },
-        { "title": "Gredi in vrteči elementi", "body": "Struženi kosi z ozko geometrijo in primernimi površinami." },
-        { "title": "Aluminijasta ohišja", "body": "Lažja ohišja za elektronske, mehanske in svetlobne sklope." },
-        { "title": "Distančniki in inserti", "body": "Manjši precizni kosi z ozkimi tolerancami." },
-        { "title": "Obdelava materiala stranke", "body": "Po dogovoru obdelamo materiale ali odkovke, ki nam jih dobavi naročnik." },
-        { "title": "CMM verifikacija", "body": "Dokumentirana kontrola kritičnih dimenzij na lastni Mitutoyo CMM opremi." }
+        {
+          "title": "Puše in tulci",
+          "body": "Struženi precizni kosi, primerni za vlažna ležajna mesta in funkcionalne sklope."
+        },
+        {
+          "title": "Gredi in vrteči elementi",
+          "body": "Struženi kosi z ozko geometrijo in primernimi površinami."
+        },
+        {
+          "title": "Aluminijasta ohišja",
+          "body": "Lažja ohišja za elektronske, mehanske in svetlobne sklope."
+        },
+        {
+          "title": "Distančniki in inserti",
+          "body": "Manjši precizni kosi z ozkimi tolerancami."
+        },
+        {
+          "title": "Obdelava materiala stranke",
+          "body": "Po dogovoru obdelamo materiale ali odkovke, ki nam jih dobavi naročnik."
+        },
+        {
+          "title": "CMM verifikacija",
+          "body": "Dokumentirana kontrola kritičnih dimenzij na lastni Mitutoyo CMM opremi."
+        }
       ],
-      "materials": ["Aluminijaste zlitine", "Visokotrdnostna jekla", "Nerjavna jekla", "Medenina", "Materiali, dobavljeni s strani naročnika"],
+      "materials": [
+        "Aluminijaste zlitine",
+        "Visokotrdnostna jekla",
+        "Nerjavna jekla",
+        "Medenina",
+        "Materiali, dobavljeni s strani naročnika"
+      ],
       "specs": [
-        { "label": "Velikost serij", "value": "Od 500 kosov navzgor — fleksibilno za razvojne in serijske projekte" },
-        { "label": "Maks. premer", "value": "do ø 200 mm" },
-        { "label": "Tipični kosi", "value": "Puše · gredi · aluminijasta ohišja · distančniki · inserti" },
-        { "label": "Tolerance", "value": "Ozke tolerance, specifični razponi po risbi" },
-        { "label": "Materiali", "value": "Standardni nabor + materiali, dobavljeni s strani naročnika" },
-        { "label": "Površinska obdelava", "value": "Ra po specifikaciji — kritične površine po RFQ" },
-        { "label": "Kontrola", "value": "Lastna CMM Mitutoyo, dokumentirane meritve" },
-        { "label": "Odziv na RFQ", "value": "Tehnično ovrednoten odziv v 72 urah" }
+        {
+          "label": "Velikost serij",
+          "value": "Od 500 kosov navzgor — fleksibilno za razvojne in serijske projekte"
+        },
+        {
+          "label": "Maks. premer",
+          "value": "do ø 200 mm"
+        },
+        {
+          "label": "Tipični kosi",
+          "value": "Puše · gredi · aluminijasta ohišja · distančniki · inserti"
+        },
+        {
+          "label": "Tolerance",
+          "value": "Ozke tolerance, specifični razponi po risbi"
+        },
+        {
+          "label": "Materiali",
+          "value": "Standardni nabor + materiali, dobavljeni s strani naročnika"
+        },
+        {
+          "label": "Površinska obdelava",
+          "value": "Ra po specifikaciji — kritične površine po RFQ"
+        },
+        {
+          "label": "Kontrola",
+          "value": "Lastna CMM Mitutoyo, dokumentirane meritve"
+        },
+        {
+          "label": "Odziv na RFQ",
+          "value": "Tehnično ovrednoten odziv v 72 urah"
+        }
       ],
       "imageAlt": "CNC struženje gredi s tričeljustno vpenjalno glavo — primer proizvodnje motorsport komponente",
       "galleryTitle": "Motorsport kosi v praksi",
@@ -137,35 +345,106 @@
         "Aluminijasti tlačno liti kosi — primeri ohišij",
         "CNC obdelava s hlajenjem v MOH — strojni park za motorsport kose"
       ],
-      "ctaNote": "Razvijate komponento za motorsport ali performance aplikacijo? Pošljite nam risbo — puše, gredi, ohišja in distančniki so naš dnevni teren. Po dogovoru obdelamo tudi material, ki nam ga dobavite sami."
+      "ctaNote": "Razvijate komponento za motorsport ali performance aplikacijo? Pošljite nam risbo — puše, gredi, ohišja in distančniki so naš dnevni teren. Po dogovoru obdelamo tudi material, ki nam ga dobavite sami.",
+      "faq": [
+        {
+          "q": "Kaj izdelujete za motošport?",
+          "a": "Precizno stružene in frezane komponente, kot so puše in gredi, pogosto iz materiala, ki ga dostavi kupec, v tesnih tolerancah."
+        },
+        {
+          "q": "Ali obdelujete material, ki ga priskrbi kupec?",
+          "a": "Da. Redno obdelujemo material, ki ga dostavi kupec — finišna obdelava in karakteristike v tesnih tolerancah po risbi."
+        },
+        {
+          "q": "Kakšna je velikost serije in odzivni čas?",
+          "a": "Serije od 500 kosov navzgor; na vsako povpraševanje si prizadevamo odgovoriti v 72 urah."
+        }
+      ]
     },
     "hidravlika": {
-      "meta": { "title": "Hidravlika — CNC kosi za zahtevne hidravlične sklope", "description": "Struženi in rezkani kosi za hidravlične sklope: ohišja, batnice, manifoldi, inserti. Stabilna pretočnost serij, materialna sledljivost in ozke geometrijske tolerance." },
+      "meta": {
+        "title": "Hidravlika — CNC kosi za zahtevne hidravlične sklope",
+        "description": "Struženi in rezkani kosi za hidravlične sklope: ohišja, batnice, manifoldi, inserti. Stabilna pretočnost serij, materialna sledljivost in ozke geometrijske tolerance."
+      },
       "eyebrow": "Hidravlika",
       "title": "CNC kosi za zahtevne hidravlične sklope",
       "intro": "Struženi in rezkani kosi za hidravlične sklope — ohišja, batnice, manifoldi in inserti. Hidravlika zahteva tesno geometrijo, kontrolirane površine in zanesljivo materialno sledljivost; vse to so naši standardi.",
       "reasons": [
-        { "title": "Tesna geometrija", "body": "Notranje cilindrične površine z ozkimi tolerancami in radiji, ki ohranjajo tesnost sklopov pod tlakom." },
-        { "title": "Kontrolirane površine", "body": "Površinska obdelava po specifikaciji risbe — kritične za delovanje tesnil in zmanjšanje obrabe." },
-        { "title": "Materialna sledljivost", "body": "Materialni certifikati in sledljivost po šaržah — temelj za hidravlične komponente, kjer napaka pomeni izpad sistema." }
+        {
+          "title": "Tesna geometrija",
+          "body": "Notranje cilindrične površine z ozkimi tolerancami in radiji, ki ohranjajo tesnost sklopov pod tlakom."
+        },
+        {
+          "title": "Kontrolirane površine",
+          "body": "Površinska obdelava po specifikaciji risbe — kritične za delovanje tesnil in zmanjšanje obrabe."
+        },
+        {
+          "title": "Materialna sledljivost",
+          "body": "Materialni certifikati in sledljivost po šaržah — temelj za hidravlične komponente, kjer napaka pomeni izpad sistema."
+        }
       ],
       "capabilities": [
-        { "title": "Ohišja cilindrov", "body": "Stružena ohišja z natančnimi notranjimi premeri." },
-        { "title": "Batnice in čepi", "body": "Visoko obremenjeni kosi z ozkimi tolerancami in dobro površinsko obdelavo." },
-        { "title": "Manifoldi in razdelilniki", "body": "Rezkani kosi z internimi kanali in priključnimi mesti." },
-        { "title": "Ventilski sedeži in inserti", "body": "Strogi tolerančni razponi za tesnost in funkcionalnost ventilov." },
-        { "title": "Navojni in cevni priključki", "body": "Standardni in specialni priključki po specifikaciji." },
-        { "title": "Sledljiva dokumentacija", "body": "Materialni certifikati in meritveni protokoli po seriji." }
+        {
+          "title": "Ohišja cilindrov",
+          "body": "Stružena ohišja z natančnimi notranjimi premeri."
+        },
+        {
+          "title": "Batnice in čepi",
+          "body": "Visoko obremenjeni kosi z ozkimi tolerancami in dobro površinsko obdelavo."
+        },
+        {
+          "title": "Manifoldi in razdelilniki",
+          "body": "Rezkani kosi z internimi kanali in priključnimi mesti."
+        },
+        {
+          "title": "Ventilski sedeži in inserti",
+          "body": "Strogi tolerančni razponi za tesnost in funkcionalnost ventilov."
+        },
+        {
+          "title": "Navojni in cevni priključki",
+          "body": "Standardni in specialni priključki po specifikaciji."
+        },
+        {
+          "title": "Sledljiva dokumentacija",
+          "body": "Materialni certifikati in meritveni protokoli po seriji."
+        }
       ],
-      "materials": ["Karbonska jekla", "Nerjavna jekla", "Hidravlična jekla (C45, 42CrMo ipd.)", "Medenina", "Aluminij"],
+      "materials": [
+        "Karbonska jekla",
+        "Nerjavna jekla",
+        "Hidravlična jekla (C45, 42CrMo ipd.)",
+        "Medenina",
+        "Aluminij"
+      ],
       "specs": [
-        { "label": "Velikost serij", "value": "Od 500 kosov navzgor — fleksibilnost za večje serijske dobave" },
-        { "label": "Maks. premer", "value": "do ø 200 mm" },
-        { "label": "Tolerance", "value": "ozke tolerance, hidravlični razponi po risbi" },
-        { "label": "Površinska obdelava", "value": "Ra po RFQ — kritične tesnilne površine fino obdelane" },
-        { "label": "Kontrola", "value": "Lastna CMM Mitutoyo + sledljiva dokumentacija" },
-        { "label": "Certifikati", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "Odziv na RFQ", "value": "Tehnično ovrednoten odziv v 72 urah" }
+        {
+          "label": "Velikost serij",
+          "value": "Od 500 kosov navzgor — fleksibilnost za večje serijske dobave"
+        },
+        {
+          "label": "Maks. premer",
+          "value": "do ø 200 mm"
+        },
+        {
+          "label": "Tolerance",
+          "value": "ozke tolerance, hidravlični razponi po risbi"
+        },
+        {
+          "label": "Površinska obdelava",
+          "value": "Ra po RFQ — kritične tesnilne površine fino obdelane"
+        },
+        {
+          "label": "Kontrola",
+          "value": "Lastna CMM Mitutoyo + sledljiva dokumentacija"
+        },
+        {
+          "label": "Certifikati",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Odziv na RFQ",
+          "value": "Tehnično ovrednoten odziv v 72 urah"
+        }
       ],
       "imageAlt": "Hidravlični cilinder z vijaki — primer komponente za hidravlični sklop",
       "galleryTitle": "Hidravlični kosi v praksi",
@@ -178,7 +457,21 @@
         "Kovinske prirobnice in spojke — komponente hidravličnih sklopov",
         "GROB G550 obdelovalni center v MOH proizvodnji"
       ],
-      "ctaNote": "Razvijate ali nadgrajujete hidravlični sistem? Pošljite nam risbe ohišij, batnic ali manifoldov — pripravimo tehnično ovrednoten odziv."
+      "ctaNote": "Razvijate ali nadgrajujete hidravlični sistem? Pošljite nam risbe ohišij, batnic ali manifoldov — pripravimo tehnično ovrednoten odziv.",
+      "faq": [
+        {
+          "q": "Katere hidravlične komponente obdelujete?",
+          "a": "Precizno stružene komponente, kot so cilindri, ohišja ventilov in puše, kjer sta dimenzijska natančnost in sledljivost materiala ključni."
+        },
+        {
+          "q": "Ali zagotavljate sledljivost materiala?",
+          "a": "Da. Materialni certifikati in sledljivost po seriji — temelj za hidravlične komponente, kjer napaka pomeni izpad sistema."
+        },
+        {
+          "q": "Kakšne velikosti serij?",
+          "a": "Serije od 500 kosov navzgor, z dokumentiranimi meritvenimi protokoli po seriji."
+        }
+      ]
     }
   }
 }

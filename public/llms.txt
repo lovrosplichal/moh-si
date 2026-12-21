@@ -1,0 +1,41 @@
+# MOH d.o.o.
+
+> MOH is a Slovenian precision CNC machining company and Tier 2 supplier to Tier 1 partners in the automotive industry. We specialize in CNC turning and serial production of complex metal parts from 500 pieces upwards, from round bar stock to finished part, plus finishing operations on forgings and die-cast blanks.
+
+Key facts:
+- Company: MOH d.o.o., Kidričeva cesta 101, 4220 Škofja Loka, Slovenia
+- VAT ID: SI21221685
+- Position: Tier 2 supplier to Tier 1 partners (automotive supply chain)
+- Founded: ~2016 (a decade in the industry)
+- Certifications: ISO 9001 and ISO 14001 (SIQ, IQNet)
+- Core capability: precision CNC turning up to ø 200 mm, Y-axis, driven tools, sub-spindle (single-setup machining)
+- Quality: in-house Mitutoyo CMM inspection, 100% documented traceability
+- Minimum batch: 500 pieces upwards (no single pieces / prototypes)
+- Materials: carbon steels, stainless steels, aluminium and alloys, chrome-molybdenum steels, brass; customer-supplied material by agreement
+- PPAP documentation supported (FAIR, material certificates, measurement reports)
+- RFQ response: technically evaluated reply within 72 hours
+- Delivery markets: Slovenia (SI), Italy (IT), Austria (AT), Germany (DE)
+- Industries served: automotive (main segment), furniture/decorative hardware (stainless rosettes, spacers, screws), motorsport & performance (bushings, shafts, aluminium housings), hydraulics (cylinder housings, piston rods, gland nuts, couplings)
+- Languages: Slovenian (sl), English (en), German (de), Italian (it)
+- Contact: info@moh.si · +386 41 639 099
+
+## Main pages
+
+- [Home](https://moh.si/en): Company overview, services, supply-chain position
+- [Services](https://moh.si/en/storitve): CNC turning, millturn (Y-axis + driven tools + sub-spindle), serial production, metal inserts, PPAP & packaging, full technical spec table and FAQ
+- [Industries](https://moh.si/en/panoge): Sectors served, with the automotive segment featured
+- [Automotive](https://moh.si/en/panoge/avtomobilska): Tier 2 automotive parts — complete machining from bar + finishing of forgings
+- [Furniture hardware](https://moh.si/en/panoge/dekorativni): Stainless rosettes, spacers, screws, inserts, door-handle components
+- [Motorsport](https://moh.si/en/panoge/motorsport): Bushings, shafts, aluminium housings; customer-supplied material processing
+- [Hydraulics](https://moh.si/en/panoge/hidravlika): Cylinder housings, piston rods, manifolds, gland nuts, couplings
+- [Quality](https://moh.si/en/kakovost): ISO 9001 / ISO 14001, in-house CMM control, four-step quality process
+- [About us](https://moh.si/en/o-nas): Company story, director, team, supply-chain position
+- [Contact / RFQ](https://moh.si/en/kontakt): Request for quote form, contact details, location
+
+## Optional
+
+- [Privacy policy](https://moh.si/en/zasebnost)
+- [Imprint](https://moh.si/en/impresum)
+- [Sitemap](https://moh.si/sitemap.xml)
+
+Localized versions are available by replacing `/en/` with `/sl/`, `/de/`, or `/it/` in any URL.

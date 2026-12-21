@@ -11,37 +11,100 @@
     "materialsTitle": "Typical materials",
     "materialsIntro": "Materials we most often machine for this sector. Specific alloys are determined per RFQ.",
     "specsEyebrow": "Specifications",
-    "specsTitle": "Technical characteristics"
+    "specsTitle": "Technical characteristics",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Frequently asked questions",
+    "faqIntro": "Quick answers to the questions we hear most often in this industry."
   },
   "industries": {
     "avtomobilska": {
-      "meta": { "title": "Automotive — complete CNC machining and finishing operations", "description": "Tier 2 supplier to Tier 1 partners in the automotive industry. Complete serial machining from round bar stock and finishing CNC operations on forgings and die-cast blanks." },
+      "meta": {
+        "title": "Automotive — complete CNC machining and finishing operations",
+        "description": "Tier 2 supplier to Tier 1 partners in the automotive industry. Complete serial machining from round bar stock and finishing CNC operations on forgings and die-cast blanks."
+      },
       "eyebrow": "Automotive",
       "title": "Complete CNC machining of automotive parts — from bar to finished",
       "intro": "Our core segment. As a Tier 2 supplier to Tier 1 partners in the automotive industry, we manufacture components in two production streams: complete serial machining from round bar stock — from bar to finished part — and finishing CNC operations on forgings and die-cast blanks (drilling, honing, surface machining). Consistent batch repeatability, tight tolerances and documented traceability are our standard in both streams.",
       "reasons": [
-        { "title": "From bar to finished part", "body": "Complete serial CNC machining from round bar stock — turning, milling, drilling and sub-spindle handover for finishing the part in a single setup." },
-        { "title": "Finishing operations on blanks", "body": "Machining of forgings and die-cast blanks — drilling and honing of bores, surface machining and dimensional verification of functional geometries." },
-        { "title": "Traceability and certifications", "body": "ISO 9001 and 14001 certified management system. Documented measurement traceability for every batch — the foundation Tier 1 partners expect." }
+        {
+          "title": "From bar to finished part",
+          "body": "Complete serial CNC machining from round bar stock — turning, milling, drilling and sub-spindle handover for finishing the part in a single setup."
+        },
+        {
+          "title": "Finishing operations on blanks",
+          "body": "Machining of forgings and die-cast blanks — drilling and honing of bores, surface machining and dimensional verification of functional geometries."
+        },
+        {
+          "title": "Traceability and certifications",
+          "body": "ISO 9001 and 14001 certified management system. Documented measurement traceability for every batch — the foundation Tier 1 partners expect."
+        }
       ],
       "capabilities": [
-        { "title": "Complete machining from bar", "body": "Turning, milling, drilling and finishing the part in a single setup." },
-        { "title": "Y-axis and sub-spindle", "body": "Side bores and functional details in one cycle, handover via sub-spindle." },
-        { "title": "Machining of forgings", "body": "Finishing CNC operations on already-forged or die-cast blanks." },
-        { "title": "Drilling and honing of bores", "body": "Precise internal geometries with tight tolerances and good Ra." },
-        { "title": "Tolerance verification", "body": "GD&T dimensional control on in-house CMM equipment (Mitutoyo)." },
-        { "title": "Traceability documentation", "body": "Material certificates, measurement reports, process documentation." }
+        {
+          "title": "Complete machining from bar",
+          "body": "Turning, milling, drilling and finishing the part in a single setup."
+        },
+        {
+          "title": "Y-axis and sub-spindle",
+          "body": "Side bores and functional details in one cycle, handover via sub-spindle."
+        },
+        {
+          "title": "Machining of forgings",
+          "body": "Finishing CNC operations on already-forged or die-cast blanks."
+        },
+        {
+          "title": "Drilling and honing of bores",
+          "body": "Precise internal geometries with tight tolerances and good Ra."
+        },
+        {
+          "title": "Tolerance verification",
+          "body": "GD&T dimensional control on in-house CMM equipment (Mitutoyo)."
+        },
+        {
+          "title": "Traceability documentation",
+          "body": "Material certificates, measurement reports, process documentation."
+        }
       ],
-      "materials": ["Carbon steels", "Stainless steels", "Aluminium and aluminium alloys", "Chrome-molybdenum steels", "Brass"],
+      "materials": [
+        "Carbon steels",
+        "Stainless steels",
+        "Aluminium and aluminium alloys",
+        "Chrome-molybdenum steels",
+        "Brass"
+      ],
       "specs": [
-        { "label": "Batch size", "value": "From 500 pieces upwards — flexible for larger serial deliveries" },
-        { "label": "Max. bar / part diameter", "value": "up to ø 200 mm" },
-        { "label": "Technologies", "value": "Turning · Y-axis · driven tools · sub-spindle · drilling · honing" },
-        { "label": "Tolerances", "value": "IT6–IT9 standard, tight per RFQ" },
-        { "label": "Inspection", "value": "In-house CMM Mitutoyo + 100% traceable documentation" },
-        { "label": "Certifications", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "Delivery markets", "value": "SI · IT · AT · DE" },
-        { "label": "RFQ response", "value": "Technically evaluated reply within 72 hours" }
+        {
+          "label": "Batch size",
+          "value": "From 500 pieces upwards — flexible for larger serial deliveries"
+        },
+        {
+          "label": "Max. bar / part diameter",
+          "value": "up to ø 200 mm"
+        },
+        {
+          "label": "Technologies",
+          "value": "Turning · Y-axis · driven tools · sub-spindle · drilling · honing"
+        },
+        {
+          "label": "Tolerances",
+          "value": "IT6–IT9 standard, tight per RFQ"
+        },
+        {
+          "label": "Inspection",
+          "value": "In-house CMM Mitutoyo + 100% traceable documentation"
+        },
+        {
+          "label": "Certifications",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Delivery markets",
+          "value": "Slovenia & EU"
+        },
+        {
+          "label": "RFQ response",
+          "value": "Technically evaluated reply within 72 hours"
+        }
       ],
       "imageAlt": "Precisely machined metal part with bores — example of a finished automotive part",
       "galleryTitle": "Automotive parts in practice",
@@ -54,35 +117,106 @@
         "Industrial robotic arm in automated CNC production",
         "Polished metal parts ready for delivery"
       ],
-      "ctaNote": "Have an automotive RFQ — either for complete machining from bar or finishing operations on forgings? Send us a drawing or 3D model and we'll prepare a technically evaluated response with process-improvement suggestions."
+      "ctaNote": "Have an automotive RFQ — either for complete machining from bar or finishing operations on forgings? Send us a drawing or 3D model and we'll prepare a technically evaluated response with process-improvement suggestions.",
+      "faq": [
+        {
+          "q": "Do you machine forged and die-cast blanks?",
+          "a": "Yes. Finishing operations on customer-supplied forgings and die-cast blanks — for example precision drilling and turning of holes and features — are core to our automotive work."
+        },
+        {
+          "q": "Do you have PPAP experience for the Tier 1 supply chain?",
+          "a": "Yes. As a Tier 2 supplier we have experience with PPAP documentation — FAIR, material certificates and measurement protocols per batch."
+        },
+        {
+          "q": "What series sizes do you run?",
+          "a": "Series from 500 pieces upward. We do not produce one-off prototypes, to keep serial throughput and pricing stable."
+        }
+      ]
     },
     "dekorativni": {
-      "meta": { "title": "Furniture hardware — stainless rosettes, spacers, screws", "description": "Precision turned and milled parts for furniture and decorative applications — rosettes, spacers, inserts, screws. Mainly in stainless steels, with consistent batch repeatability." },
+      "meta": {
+        "title": "Furniture hardware — stainless rosettes, spacers, screws",
+        "description": "Precision turned and milled parts for furniture and decorative applications — rosettes, spacers, inserts, screws. Mainly in stainless steels, with consistent batch repeatability."
+      },
       "eyebrow": "Furniture hardware",
       "title": "Precision metal parts for furniture and decorative applications",
       "intro": "Rosettes, spacers, inserts and screws — functional metal parts that make up furniture and door hardware. Mainly in stainless steels, with a smaller share of brass, aluminium and special alloys. Furniture hardware where consistent batch repeatability and clean finishing count.",
       "reasons": [
-        { "title": "Consistent batch repeatability", "body": "The thousandth piece is visually and dimensionally identical to the first. Important because deviations are immediately visible once parts are installed in visible furniture surfaces." },
-        { "title": "Stainless as the primary material", "body": "Stainless steels cover almost all our furniture series — for durability, appearance and suitability for further surface treatment." },
-        { "title": "Ready for polishing", "body": "Parts prepared for further surface treatment — polishing, grinding, electroplating or PVD coatings." }
+        {
+          "title": "Consistent batch repeatability",
+          "body": "The thousandth piece is visually and dimensionally identical to the first. Important because deviations are immediately visible once parts are installed in visible furniture surfaces."
+        },
+        {
+          "title": "Stainless as the primary material",
+          "body": "Stainless steels cover almost all our furniture series — for durability, appearance and suitability for further surface treatment."
+        },
+        {
+          "title": "Ready for polishing",
+          "body": "Parts prepared for further surface treatment — polishing, grinding, electroplating or PVD coatings."
+        }
       ],
       "capabilities": [
-        { "title": "Rosettes and door hardware", "body": "Turned and milled parts for door and furniture rosettes." },
-        { "title": "Spacers", "body": "Precision spacers for furniture and door assemblies." },
-        { "title": "Screws and connecting elements", "body": "Standard and special screws per drawing — mainly stainless." },
-        { "title": "Inserts and bushings", "body": "Threaded inserts and bushings for furniture hardware." },
-        { "title": "Functional fittings", "body": "Smaller functional parts that mount in visible furniture surfaces." },
-        { "title": "Per-batch documentation", "body": "Material certificates and traceability per batch." }
+        {
+          "title": "Rosettes and door hardware",
+          "body": "Turned and milled parts for door and furniture rosettes."
+        },
+        {
+          "title": "Spacers",
+          "body": "Precision spacers for furniture and door assemblies."
+        },
+        {
+          "title": "Screws and connecting elements",
+          "body": "Standard and special screws per drawing — mainly stainless."
+        },
+        {
+          "title": "Inserts and bushings",
+          "body": "Threaded inserts and bushings for furniture hardware."
+        },
+        {
+          "title": "Functional fittings",
+          "body": "Smaller functional parts that mount in visible furniture surfaces."
+        },
+        {
+          "title": "Per-batch documentation",
+          "body": "Material certificates and traceability per batch."
+        }
       ],
-      "materials": ["Stainless steels", "Brass", "Aluminium", "Carbon steels", "Special alloys per RFQ"],
+      "materials": [
+        "Stainless steels",
+        "Brass",
+        "Aluminium",
+        "Carbon steels",
+        "Special alloys per RFQ"
+      ],
       "specs": [
-        { "label": "Batch size", "value": "From 500 pieces upwards — flexible for larger serial deliveries" },
-        { "label": "Max. diameter", "value": "up to ø 200 mm" },
-        { "label": "Tolerances", "value": "Tight tolerances, specific ranges per drawing" },
-        { "label": "Surface finish", "value": "Ra suitable for further polishing" },
-        { "label": "Inspection", "value": "In-house CMM Mitutoyo + traceable documentation" },
-        { "label": "Certifications", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "RFQ response", "value": "Technically evaluated reply within 72 hours" }
+        {
+          "label": "Batch size",
+          "value": "From 500 pieces upwards — flexible for larger serial deliveries"
+        },
+        {
+          "label": "Max. diameter",
+          "value": "up to ø 200 mm"
+        },
+        {
+          "label": "Tolerances",
+          "value": "Tight tolerances, specific ranges per drawing"
+        },
+        {
+          "label": "Surface finish",
+          "value": "Ra suitable for further polishing"
+        },
+        {
+          "label": "Inspection",
+          "value": "In-house CMM Mitutoyo + traceable documentation"
+        },
+        {
+          "label": "Certifications",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "RFQ response",
+          "value": "Technically evaluated reply within 72 hours"
+        }
       ],
       "imageAlt": "Premium stainless door handle — complex furniture element in stainless steel",
       "galleryTitle": "Stainless elements in practice",
@@ -95,36 +229,110 @@
         "Polished handle on a white door — finished furniture element",
         "Inside of MOH CNC lathe — production of stainless parts"
       ],
-      "ctaNote": "Developing a furniture line, door hardware or decorative systems? Send us a drawing — rosettes, spacers, screws and inserts in stainless are our daily ground."
+      "ctaNote": "Developing a furniture line, door hardware or decorative systems? Send us a drawing — rosettes, spacers, screws and inserts in stainless are our daily ground.",
+      "faq": [
+        {
+          "q": "What furniture and architectural parts do you make?",
+          "a": "Stainless-steel rosettes, spacers, screws and similar precision hardware — inox is the dominant material; finishing and polishing of selected features."
+        },
+        {
+          "q": "Do you work with customer-supplied material?",
+          "a": "Yes. We machine to customer drawings and can work from customer-supplied material; specific alloys are defined per RFQ."
+        },
+        {
+          "q": "What is the minimum order?",
+          "a": "Series from 500 pieces upward."
+        }
+      ]
     },
     "motorsport": {
-      "meta": { "title": "Motorsport — bushings, shafts, aluminium housings", "description": "Precision turned and milled parts for motorsport and performance applications — bushings, shafts, aluminium housings and spacers. Machining of customer-supplied material on request." },
+      "meta": {
+        "title": "Motorsport — bushings, shafts, aluminium housings",
+        "description": "Precision turned and milled parts for motorsport and performance applications — bushings, shafts, aluminium housings and spacers. Machining of customer-supplied material on request."
+      },
       "eyebrow": "Motorsport",
       "title": "CNC parts for motorsport and performance applications",
       "intro": "Precision turned and milled parts — bushings, shafts, aluminium housings, spacers and functional components that find their use in motorsport and performance applications. We machine various materials; if the customer wishes, we can also machine material they supply themselves. Tight tolerances, reliable documentation and flexible batches — for development and serial projects.",
       "reasons": [
-        { "title": "Bushings, shafts, housings", "body": "A wide range of motorsport parts — turned rotating elements, bushings, sleeves, aluminium housings, spacers and inserts." },
-        { "title": "Material flexibility", "body": "We machine aluminium, stainless and high-strength steels, brass. On request we also machine special materials supplied by the customer." },
-        { "title": "Tight tolerances and documentation", "body": "Tolerances verified on in-house CMM equipment (Mitutoyo) with documented measurements for every critical dimension." }
+        {
+          "title": "Bushings, shafts, housings",
+          "body": "A wide range of motorsport parts — turned rotating elements, bushings, sleeves, aluminium housings, spacers and inserts."
+        },
+        {
+          "title": "Material flexibility",
+          "body": "We machine aluminium, stainless and high-strength steels, brass. On request we also machine special materials supplied by the customer."
+        },
+        {
+          "title": "Tight tolerances and documentation",
+          "body": "Tolerances verified on in-house CMM equipment (Mitutoyo) with documented measurements for every critical dimension."
+        }
       ],
       "capabilities": [
-        { "title": "Bushings and sleeves", "body": "Turned precision parts suitable for bearing seats and functional assemblies." },
-        { "title": "Shafts and rotating elements", "body": "Turned parts with tight geometry and suitable surfaces." },
-        { "title": "Aluminium housings", "body": "Lighter housings for electronic, mechanical and lighting assemblies." },
-        { "title": "Spacers and inserts", "body": "Smaller precision parts with tight tolerances." },
-        { "title": "Customer-supplied material", "body": "On request we machine materials or forgings supplied by the customer." },
-        { "title": "CMM verification", "body": "Documented control of critical dimensions on in-house Mitutoyo CMM." }
+        {
+          "title": "Bushings and sleeves",
+          "body": "Turned precision parts suitable for bearing seats and functional assemblies."
+        },
+        {
+          "title": "Shafts and rotating elements",
+          "body": "Turned parts with tight geometry and suitable surfaces."
+        },
+        {
+          "title": "Aluminium housings",
+          "body": "Lighter housings for electronic, mechanical and lighting assemblies."
+        },
+        {
+          "title": "Spacers and inserts",
+          "body": "Smaller precision parts with tight tolerances."
+        },
+        {
+          "title": "Customer-supplied material",
+          "body": "On request we machine materials or forgings supplied by the customer."
+        },
+        {
+          "title": "CMM verification",
+          "body": "Documented control of critical dimensions on in-house Mitutoyo CMM."
+        }
       ],
-      "materials": ["Aluminium alloys", "High-strength steels", "Stainless steels", "Brass", "Customer-supplied materials"],
+      "materials": [
+        "Aluminium alloys",
+        "High-strength steels",
+        "Stainless steels",
+        "Brass",
+        "Customer-supplied materials"
+      ],
       "specs": [
-        { "label": "Batch size", "value": "From 500 pieces upwards — flexible for development and serial projects" },
-        { "label": "Max. diameter", "value": "up to ø 200 mm" },
-        { "label": "Typical parts", "value": "Bushings · shafts · aluminium housings · spacers · inserts" },
-        { "label": "Tolerances", "value": "Tight tolerances, specific ranges per drawing" },
-        { "label": "Materials", "value": "Standard set + customer-supplied materials" },
-        { "label": "Surface finish", "value": "Ra per specification — critical surfaces per RFQ" },
-        { "label": "Inspection", "value": "In-house CMM Mitutoyo, documented measurements" },
-        { "label": "RFQ response", "value": "Technically evaluated reply within 72 hours" }
+        {
+          "label": "Batch size",
+          "value": "From 500 pieces upwards — flexible for development and serial projects"
+        },
+        {
+          "label": "Max. diameter",
+          "value": "up to ø 200 mm"
+        },
+        {
+          "label": "Typical parts",
+          "value": "Bushings · shafts · aluminium housings · spacers · inserts"
+        },
+        {
+          "label": "Tolerances",
+          "value": "Tight tolerances, specific ranges per drawing"
+        },
+        {
+          "label": "Materials",
+          "value": "Standard set + customer-supplied materials"
+        },
+        {
+          "label": "Surface finish",
+          "value": "Ra per specification — critical surfaces per RFQ"
+        },
+        {
+          "label": "Inspection",
+          "value": "In-house CMM Mitutoyo, documented measurements"
+        },
+        {
+          "label": "RFQ response",
+          "value": "Technically evaluated reply within 72 hours"
+        }
       ],
       "imageAlt": "CNC turning of a shaft in a three-jaw chuck — example of motorsport component production",
       "galleryTitle": "Motorsport parts in practice",
@@ -137,35 +345,106 @@
         "Aluminium die-cast blanks — examples of housings",
         "CNC machining with coolant at MOH — machine park for motorsport parts"
       ],
-      "ctaNote": "Developing a component for motorsport or a performance application? Send us a drawing — bushings, shafts, housings and spacers are our daily ground. On request we also machine material you supply yourself."
+      "ctaNote": "Developing a component for motorsport or a performance application? Send us a drawing — bushings, shafts, housings and spacers are our daily ground. On request we also machine material you supply yourself.",
+      "faq": [
+        {
+          "q": "What do you produce for motorsport?",
+          "a": "Precision turned and milled components such as bushings and shafts, often from customer-supplied material, to tight tolerances."
+        },
+        {
+          "q": "Do you machine customer-supplied material?",
+          "a": "Yes. We regularly machine material supplied by the customer — finishing and tight-tolerance features to drawing."
+        },
+        {
+          "q": "What about series size and response time?",
+          "a": "Series from 500 pieces upward; we aim to respond to every RFQ within 72 hours."
+        }
+      ]
     },
     "hidravlika": {
-      "meta": { "title": "Hydraulics — CNC parts for demanding hydraulic assemblies", "description": "Turned and milled parts for hydraulic assemblies: housings, piston rods, manifolds, inserts. Stable batch throughput, material traceability and tight geometric tolerances." },
+      "meta": {
+        "title": "Hydraulics — CNC parts for demanding hydraulic assemblies",
+        "description": "Turned and milled parts for hydraulic assemblies: housings, piston rods, manifolds, inserts. Stable batch throughput, material traceability and tight geometric tolerances."
+      },
       "eyebrow": "Hydraulics",
       "title": "CNC parts for demanding hydraulic assemblies",
       "intro": "Turned and milled parts for hydraulic assemblies — housings, piston rods, manifolds and inserts. Hydraulics demand tight geometry, controlled surfaces and reliable material traceability; all of these are our standards.",
       "reasons": [
-        { "title": "Tight geometry", "body": "Internal cylindrical surfaces with tight tolerances and radii that keep assemblies sealed under pressure." },
-        { "title": "Controlled surfaces", "body": "Surface machining per drawing specification — critical for seal performance and wear reduction." },
-        { "title": "Material traceability", "body": "Material certificates and batch traceability — the foundation for hydraulic components, where a failure means a system outage." }
+        {
+          "title": "Tight geometry",
+          "body": "Internal cylindrical surfaces with tight tolerances and radii that keep assemblies sealed under pressure."
+        },
+        {
+          "title": "Controlled surfaces",
+          "body": "Surface machining per drawing specification — critical for seal performance and wear reduction."
+        },
+        {
+          "title": "Material traceability",
+          "body": "Material certificates and batch traceability — the foundation for hydraulic components, where a failure means a system outage."
+        }
       ],
       "capabilities": [
-        { "title": "Cylinder housings", "body": "Turned housings with precise internal diameters." },
-        { "title": "Piston rods and plugs", "body": "Highly loaded parts with tight tolerances and good surface finish." },
-        { "title": "Manifolds and distributors", "body": "Milled parts with internal channels and connection points." },
-        { "title": "Valve seats and inserts", "body": "Strict tolerance ranges for sealing and valve functionality." },
-        { "title": "Threaded and pipe fittings", "body": "Standard and special fittings per specification." },
-        { "title": "Traceable documentation", "body": "Material certificates and measurement reports per batch." }
+        {
+          "title": "Cylinder housings",
+          "body": "Turned housings with precise internal diameters."
+        },
+        {
+          "title": "Piston rods and plugs",
+          "body": "Highly loaded parts with tight tolerances and good surface finish."
+        },
+        {
+          "title": "Manifolds and distributors",
+          "body": "Milled parts with internal channels and connection points."
+        },
+        {
+          "title": "Valve seats and inserts",
+          "body": "Strict tolerance ranges for sealing and valve functionality."
+        },
+        {
+          "title": "Threaded and pipe fittings",
+          "body": "Standard and special fittings per specification."
+        },
+        {
+          "title": "Traceable documentation",
+          "body": "Material certificates and measurement reports per batch."
+        }
       ],
-      "materials": ["Carbon steels", "Stainless steels", "Hydraulic steels (C45, 42CrMo etc.)", "Brass", "Aluminium"],
+      "materials": [
+        "Carbon steels",
+        "Stainless steels",
+        "Hydraulic steels (C45, 42CrMo etc.)",
+        "Brass",
+        "Aluminium"
+      ],
       "specs": [
-        { "label": "Batch size", "value": "From 500 pieces upwards — flexible for larger serial deliveries" },
-        { "label": "Max. diameter", "value": "up to ø 200 mm" },
-        { "label": "Tolerances", "value": "Tight tolerances, hydraulic ranges per drawing" },
-        { "label": "Surface finish", "value": "Ra per RFQ — critical sealing surfaces finely machined" },
-        { "label": "Inspection", "value": "In-house CMM Mitutoyo + traceable documentation" },
-        { "label": "Certifications", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "RFQ response", "value": "Technically evaluated reply within 72 hours" }
+        {
+          "label": "Batch size",
+          "value": "From 500 pieces upwards — flexible for larger serial deliveries"
+        },
+        {
+          "label": "Max. diameter",
+          "value": "up to ø 200 mm"
+        },
+        {
+          "label": "Tolerances",
+          "value": "Tight tolerances, hydraulic ranges per drawing"
+        },
+        {
+          "label": "Surface finish",
+          "value": "Ra per RFQ — critical sealing surfaces finely machined"
+        },
+        {
+          "label": "Inspection",
+          "value": "In-house CMM Mitutoyo + traceable documentation"
+        },
+        {
+          "label": "Certifications",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "RFQ response",
+          "value": "Technically evaluated reply within 72 hours"
+        }
       ],
       "imageAlt": "Hydraulic cylinder with bolts — example of a component for a hydraulic assembly",
       "galleryTitle": "Hydraulic parts in practice",
@@ -178,7 +457,21 @@
         "Metal flanges and couplings — components of hydraulic assemblies",
         "GROB G550 machining centre in MOH production"
       ],
-      "ctaNote": "Developing or upgrading a hydraulic system? Send us drawings of housings, piston rods or manifolds — we'll prepare a technically evaluated response."
+      "ctaNote": "Developing or upgrading a hydraulic system? Send us drawings of housings, piston rods or manifolds — we'll prepare a technically evaluated response.",
+      "faq": [
+        {
+          "q": "What hydraulic components do you machine?",
+          "a": "Precision turned components such as cylinders, valve bodies and bushings, where dimensional accuracy and material traceability are critical."
+        },
+        {
+          "q": "Do you provide material traceability?",
+          "a": "Yes. Material certificates and per-batch traceability — the basis for hydraulic components where a defect means system failure."
+        },
+        {
+          "q": "What series sizes?",
+          "a": "Series from 500 pieces upward, with documented measurement protocols per batch."
+        }
+      ]
     }
   }
 }

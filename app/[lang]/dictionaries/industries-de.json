@@ -11,37 +11,100 @@
     "materialsTitle": "Typische Materialien",
     "materialsIntro": "Materialien, die wir am häufigsten für diese Branche bearbeiten. Spezifische Legierungen werden pro RFQ festgelegt.",
     "specsEyebrow": "Spezifikationen",
-    "specsTitle": "Technische Eigenschaften"
+    "specsTitle": "Technische Eigenschaften",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Häufige Fragen",
+    "faqIntro": "Schnelle Antworten auf die Fragen, die wir in dieser Branche am häufigsten erhalten."
   },
   "industries": {
     "avtomobilska": {
-      "meta": { "title": "Automobil — komplette CNC-Bearbeitung und Finish-Operationen", "description": "Tier-2-Zulieferer für Tier-1-Partner in der Automobilindustrie. Komplette Serienbearbeitung aus Rundstangen und Finish-CNC-Operationen an Schmiedeteilen und Druckgussteilen." },
+      "meta": {
+        "title": "Automobil — komplette CNC-Bearbeitung und Finish-Operationen",
+        "description": "Tier-2-Zulieferer für Tier-1-Partner in der Automobilindustrie. Komplette Serienbearbeitung aus Rundstangen und Finish-CNC-Operationen an Schmiedeteilen und Druckgussteilen."
+      },
       "eyebrow": "Automobil",
       "title": "Komplette CNC-Bearbeitung von Automobilteilen — von der Stange bis zum fertigen Teil",
       "intro": "Unser Kernsegment. Als Tier-2-Zulieferer für Tier-1-Partner in der Automobilindustrie fertigen wir Komponenten in zwei Produktionsströmen: komplette Serienbearbeitung aus Rundstangen — von der Stange zum fertigen Teil — sowie Finish-CNC-Operationen an Schmiedeteilen und Druckgussteilen (Bohren, Honen, Oberflächenbearbeitung). Konstante Chargenwiederholbarkeit, enge Toleranzen und dokumentierte Rückverfolgbarkeit sind unser Maßstab in beiden Strömen.",
       "reasons": [
-        { "title": "Von der Stange zum fertigen Teil", "body": "Komplette CNC-Serienbearbeitung aus Rundstangen — Drehen, Fräsen, Bohren und Sub-Spindel-Übergabe zur Fertigstellung in einer Aufspannung." },
-        { "title": "Finish-Operationen an Rohlingen", "body": "Bearbeitung von Schmiedeteilen und Druckgussteilen — Bohren und Honen von Bohrungen, Oberflächenbearbeitung und dimensionale Prüfung funktionaler Geometrien." },
-        { "title": "Rückverfolgbarkeit und Zertifizierungen", "body": "Nach ISO 9001 und 14001 zertifiziertes Managementsystem. Dokumentierte Messdaten-Rückverfolgbarkeit für jede Charge — die Basis, die Tier-1-Partner erwarten." }
+        {
+          "title": "Von der Stange zum fertigen Teil",
+          "body": "Komplette CNC-Serienbearbeitung aus Rundstangen — Drehen, Fräsen, Bohren und Sub-Spindel-Übergabe zur Fertigstellung in einer Aufspannung."
+        },
+        {
+          "title": "Finish-Operationen an Rohlingen",
+          "body": "Bearbeitung von Schmiedeteilen und Druckgussteilen — Bohren und Honen von Bohrungen, Oberflächenbearbeitung und dimensionale Prüfung funktionaler Geometrien."
+        },
+        {
+          "title": "Rückverfolgbarkeit und Zertifizierungen",
+          "body": "Nach ISO 9001 und 14001 zertifiziertes Managementsystem. Dokumentierte Messdaten-Rückverfolgbarkeit für jede Charge — die Basis, die Tier-1-Partner erwarten."
+        }
       ],
       "capabilities": [
-        { "title": "Komplettbearbeitung aus Stange", "body": "Drehen, Fräsen, Bohren und Fertigstellung des Teils in einer Aufspannung." },
-        { "title": "Y-Achse und Sub-Spindel", "body": "Querbohrungen und Funktionsdetails in einem Zyklus, Übergabe per Sub-Spindel." },
-        { "title": "Bearbeitung von Schmiedeteilen", "body": "Finish-CNC-Operationen an bereits geschmiedeten oder druckgegossenen Rohlingen." },
-        { "title": "Bohren und Honen von Bohrungen", "body": "Präzise Innengeometrien mit engen Toleranzen und gutem Ra." },
-        { "title": "Toleranzprüfung", "body": "GD&T-Maßkontrolle auf hauseigener CMM-Ausrüstung (Mitutoyo)." },
-        { "title": "Rückverfolgbarkeits-Dokumentation", "body": "Materialzertifikate, Messprotokolle, Prozessdokumentation." }
+        {
+          "title": "Komplettbearbeitung aus Stange",
+          "body": "Drehen, Fräsen, Bohren und Fertigstellung des Teils in einer Aufspannung."
+        },
+        {
+          "title": "Y-Achse und Sub-Spindel",
+          "body": "Querbohrungen und Funktionsdetails in einem Zyklus, Übergabe per Sub-Spindel."
+        },
+        {
+          "title": "Bearbeitung von Schmiedeteilen",
+          "body": "Finish-CNC-Operationen an bereits geschmiedeten oder druckgegossenen Rohlingen."
+        },
+        {
+          "title": "Bohren und Honen von Bohrungen",
+          "body": "Präzise Innengeometrien mit engen Toleranzen und gutem Ra."
+        },
+        {
+          "title": "Toleranzprüfung",
+          "body": "GD&T-Maßkontrolle auf hauseigener CMM-Ausrüstung (Mitutoyo)."
+        },
+        {
+          "title": "Rückverfolgbarkeits-Dokumentation",
+          "body": "Materialzertifikate, Messprotokolle, Prozessdokumentation."
+        }
       ],
-      "materials": ["Kohlenstoffstähle", "Edelstähle", "Aluminium und Aluminiumlegierungen", "Chrom-Molybdän-Stähle", "Messing"],
+      "materials": [
+        "Kohlenstoffstähle",
+        "Edelstähle",
+        "Aluminium und Aluminiumlegierungen",
+        "Chrom-Molybdän-Stähle",
+        "Messing"
+      ],
       "specs": [
-        { "label": "Seriengröße", "value": "Ab 500 Stück aufwärts — flexibel für größere Serienlieferungen" },
-        { "label": "Max. Stangen-/Teiledurchmesser", "value": "bis ø 200 mm" },
-        { "label": "Technologien", "value": "Drehen · Y-Achse · angetriebene Werkzeuge · Sub-Spindel · Bohren · Honen" },
-        { "label": "Toleranzen", "value": "IT6–IT9 Standard, eng pro RFQ" },
-        { "label": "Kontrolle", "value": "Eigene CMM Mitutoyo + 100 % rückverfolgbare Dokumentation" },
-        { "label": "Zertifizierungen", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "Liefermärkte", "value": "SI · IT · AT · DE" },
-        { "label": "RFQ-Antwort", "value": "Technisch bewertete Antwort innerhalb von 72 Stunden" }
+        {
+          "label": "Seriengröße",
+          "value": "Ab 500 Stück aufwärts — flexibel für größere Serienlieferungen"
+        },
+        {
+          "label": "Max. Stangen-/Teiledurchmesser",
+          "value": "bis ø 200 mm"
+        },
+        {
+          "label": "Technologien",
+          "value": "Drehen · Y-Achse · angetriebene Werkzeuge · Sub-Spindel · Bohren · Honen"
+        },
+        {
+          "label": "Toleranzen",
+          "value": "IT6–IT9 Standard, eng pro RFQ"
+        },
+        {
+          "label": "Kontrolle",
+          "value": "Eigene CMM Mitutoyo + 100 % rückverfolgbare Dokumentation"
+        },
+        {
+          "label": "Zertifizierungen",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Liefermärkte",
+          "value": "Slowenien & EU"
+        },
+        {
+          "label": "RFQ-Antwort",
+          "value": "Technisch bewertete Antwort innerhalb von 72 Stunden"
+        }
       ],
       "imageAlt": "Präzise bearbeitetes Metallteil mit Bohrungen — Beispiel eines fertigen Automobilteils",
       "galleryTitle": "Automobilteile in der Praxis",
@@ -54,35 +117,106 @@
         "Industrieller Roboterarm in automatisierter CNC-Produktion",
         "Polierte Metallteile bereit zur Auslieferung"
       ],
-      "ctaNote": "Haben Sie eine Automotive-Anfrage — entweder für Komplettbearbeitung aus Stange oder Finish-Operationen an Schmiedeteilen? Senden Sie uns eine Zeichnung oder ein 3D-Modell, wir bereiten eine technisch bewertete Antwort mit Vorschlägen zur Prozessverbesserung vor."
+      "ctaNote": "Haben Sie eine Automotive-Anfrage — entweder für Komplettbearbeitung aus Stange oder Finish-Operationen an Schmiedeteilen? Senden Sie uns eine Zeichnung oder ein 3D-Modell, wir bereiten eine technisch bewertete Antwort mit Vorschlägen zur Prozessverbesserung vor.",
+      "faq": [
+        {
+          "q": "Bearbeiten Sie Schmiede- und Druckgussrohlinge?",
+          "a": "Ja. Die Endbearbeitung kundenseitig gelieferter Schmiede- und Druckgussrohlinge — etwa Präzisionsbohren und Drehen von Bohrungen und Merkmalen — ist ein Kern unserer Arbeit in der Automobilbranche."
+        },
+        {
+          "q": "Haben Sie PPAP-Erfahrung für die Tier-1-Lieferkette?",
+          "a": "Ja. Als Tier-2-Zulieferer haben wir Erfahrung mit PPAP-Dokumentation — FAIR, Materialzertifikate und Messprotokolle pro Charge."
+        },
+        {
+          "q": "Welche Seriengrößen fertigen Sie?",
+          "a": "Serien ab 500 Stück. Einzelne Prototypen fertigen wir nicht, um Serienfluss und Preise stabil zu halten."
+        }
+      ]
     },
     "dekorativni": {
-      "meta": { "title": "Möbelbeschläge — Edelstahl-Rosetten, Distanzstücke, Schrauben", "description": "Präzise Dreh- und Frästeile für Möbel- und dekorative Anwendungen — Rosetten, Distanzstücke, Einsätze, Schrauben. Überwiegend aus Edelstahl, mit konstanter Chargenwiederholbarkeit." },
+      "meta": {
+        "title": "Möbelbeschläge — Edelstahl-Rosetten, Distanzstücke, Schrauben",
+        "description": "Präzise Dreh- und Frästeile für Möbel- und dekorative Anwendungen — Rosetten, Distanzstücke, Einsätze, Schrauben. Überwiegend aus Edelstahl, mit konstanter Chargenwiederholbarkeit."
+      },
       "eyebrow": "Möbelbeschläge",
       "title": "Präzise Metallteile für Möbel- und dekorative Anwendungen",
       "intro": "Rosetten, Distanzstücke, Einsätze und Schrauben — funktionale Metallteile, die Möbel- und Türbeschläge bilden. Überwiegend aus Edelstahl, mit kleineren Anteilen Messing, Aluminium und Spezialwerkstoffen. Möbelbeschläge, bei denen konstante Chargenwiederholbarkeit und saubere Endbearbeitung zählen.",
       "reasons": [
-        { "title": "Konstante Chargenwiederholbarkeit", "body": "Das tausendste Stück ist visuell und dimensional identisch mit dem ersten. Wichtig, weil Abweichungen sofort sichtbar werden, sobald die Teile in sichtbare Möbelflächen eingebaut sind." },
-        { "title": "Edelstahl als Primärmaterial", "body": "Edelstähle decken fast alle unsere Möbel-Serien ab — wegen Beständigkeit, Optik und Eignung für weitere Oberflächenbehandlung." },
-        { "title": "Vorbereitet zum Polieren", "body": "Teile vorbereitet für weitere Oberflächenbehandlung — Polieren, Schleifen, Galvanik oder PVD-Beschichtungen." }
+        {
+          "title": "Konstante Chargenwiederholbarkeit",
+          "body": "Das tausendste Stück ist visuell und dimensional identisch mit dem ersten. Wichtig, weil Abweichungen sofort sichtbar werden, sobald die Teile in sichtbare Möbelflächen eingebaut sind."
+        },
+        {
+          "title": "Edelstahl als Primärmaterial",
+          "body": "Edelstähle decken fast alle unsere Möbel-Serien ab — wegen Beständigkeit, Optik und Eignung für weitere Oberflächenbehandlung."
+        },
+        {
+          "title": "Vorbereitet zum Polieren",
+          "body": "Teile vorbereitet für weitere Oberflächenbehandlung — Polieren, Schleifen, Galvanik oder PVD-Beschichtungen."
+        }
       ],
       "capabilities": [
-        { "title": "Rosetten und Türbeschläge", "body": "Dreh- und Frästeile für Tür- und Möbelrosetten." },
-        { "title": "Distanzstücke", "body": "Präzise Distanzstücke für Möbel- und Türbaugruppen." },
-        { "title": "Schrauben und Verbindungselemente", "body": "Standard- und Spezialschrauben gemäß Zeichnung — überwiegend Edelstahl." },
-        { "title": "Einsätze und Buchsen", "body": "Gewindeeinsätze und Buchsen für Möbelbeschläge." },
-        { "title": "Funktionsbeschläge", "body": "Kleinere Funktionsteile, die in sichtbare Möbelflächen montiert werden." },
-        { "title": "Dokumentation pro Charge", "body": "Materialzertifikate und Rückverfolgbarkeit pro Charge." }
+        {
+          "title": "Rosetten und Türbeschläge",
+          "body": "Dreh- und Frästeile für Tür- und Möbelrosetten."
+        },
+        {
+          "title": "Distanzstücke",
+          "body": "Präzise Distanzstücke für Möbel- und Türbaugruppen."
+        },
+        {
+          "title": "Schrauben und Verbindungselemente",
+          "body": "Standard- und Spezialschrauben gemäß Zeichnung — überwiegend Edelstahl."
+        },
+        {
+          "title": "Einsätze und Buchsen",
+          "body": "Gewindeeinsätze und Buchsen für Möbelbeschläge."
+        },
+        {
+          "title": "Funktionsbeschläge",
+          "body": "Kleinere Funktionsteile, die in sichtbare Möbelflächen montiert werden."
+        },
+        {
+          "title": "Dokumentation pro Charge",
+          "body": "Materialzertifikate und Rückverfolgbarkeit pro Charge."
+        }
       ],
-      "materials": ["Edelstähle", "Messing", "Aluminium", "Kohlenstoffstähle", "Spezielle Legierungen pro RFQ"],
+      "materials": [
+        "Edelstähle",
+        "Messing",
+        "Aluminium",
+        "Kohlenstoffstähle",
+        "Spezielle Legierungen pro RFQ"
+      ],
       "specs": [
-        { "label": "Seriengröße", "value": "Ab 500 Stück aufwärts — flexibel für größere Serienlieferungen" },
-        { "label": "Max. Durchmesser", "value": "bis ø 200 mm" },
-        { "label": "Toleranzen", "value": "Enge Toleranzen, spezifische Bereiche pro Zeichnung" },
-        { "label": "Oberflächenbearbeitung", "value": "Ra geeignet für weiteres Polieren" },
-        { "label": "Kontrolle", "value": "Eigene CMM Mitutoyo + rückverfolgbare Dokumentation" },
-        { "label": "Zertifizierungen", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "RFQ-Antwort", "value": "Technisch bewertete Antwort innerhalb von 72 Stunden" }
+        {
+          "label": "Seriengröße",
+          "value": "Ab 500 Stück aufwärts — flexibel für größere Serienlieferungen"
+        },
+        {
+          "label": "Max. Durchmesser",
+          "value": "bis ø 200 mm"
+        },
+        {
+          "label": "Toleranzen",
+          "value": "Enge Toleranzen, spezifische Bereiche pro Zeichnung"
+        },
+        {
+          "label": "Oberflächenbearbeitung",
+          "value": "Ra geeignet für weiteres Polieren"
+        },
+        {
+          "label": "Kontrolle",
+          "value": "Eigene CMM Mitutoyo + rückverfolgbare Dokumentation"
+        },
+        {
+          "label": "Zertifizierungen",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "RFQ-Antwort",
+          "value": "Technisch bewertete Antwort innerhalb von 72 Stunden"
+        }
       ],
       "imageAlt": "Premium-Edelstahl-Türgriff — komplexes Möbelelement aus Edelstahl",
       "galleryTitle": "Edelstahl-Elemente in der Praxis",
@@ -95,36 +229,110 @@
         "Polierter Griff auf einer weißen Tür — finales Möbelelement",
         "Inneres der MOH-CNC-Drehmaschine — Fertigung von Edelstahlteilen"
       ],
-      "ctaNote": "Entwickeln Sie eine Möbellinie, Türbeschläge oder dekorative Systeme? Senden Sie uns eine Zeichnung — Rosetten, Distanzstücke, Schrauben und Einsätze in Edelstahl sind unser tägliches Geschäft."
+      "ctaNote": "Entwickeln Sie eine Möbellinie, Türbeschläge oder dekorative Systeme? Senden Sie uns eine Zeichnung — Rosetten, Distanzstücke, Schrauben und Einsätze in Edelstahl sind unser tägliches Geschäft.",
+      "faq": [
+        {
+          "q": "Welche Möbel- und Architekturteile fertigen Sie?",
+          "a": "Rosetten, Distanzstücke, Schrauben und ähnliche Präzisionsbeschläge aus Edelstahl — Inox ist das dominierende Material; Endbearbeitung und Polieren ausgewählter Merkmale."
+        },
+        {
+          "q": "Arbeiten Sie mit kundenseitig geliefertem Material?",
+          "a": "Ja. Wir fertigen nach Kundenzeichnung und können aus geliefertem Material arbeiten; spezifische Legierungen werden pro RFQ festgelegt."
+        },
+        {
+          "q": "Wie hoch ist die Mindestbestellmenge?",
+          "a": "Serien ab 500 Stück."
+        }
+      ]
     },
     "motorsport": {
-      "meta": { "title": "Motorsport — Buchsen, Wellen, Aluminiumgehäuse", "description": "Präzise Dreh- und Frästeile für Motorsport- und Performance-Anwendungen — Buchsen, Wellen, Aluminiumgehäuse und Distanzstücke. Bearbeitung von kundenseitig geliefertem Material auf Anfrage." },
+      "meta": {
+        "title": "Motorsport — Buchsen, Wellen, Aluminiumgehäuse",
+        "description": "Präzise Dreh- und Frästeile für Motorsport- und Performance-Anwendungen — Buchsen, Wellen, Aluminiumgehäuse und Distanzstücke. Bearbeitung von kundenseitig geliefertem Material auf Anfrage."
+      },
       "eyebrow": "Motorsport",
       "title": "CNC-Teile für Motorsport- und Performance-Anwendungen",
       "intro": "Präzise Dreh- und Frästeile — Buchsen, Wellen, Aluminiumgehäuse, Distanzstücke und Funktionsteile, die in Motorsport- und Performance-Anwendungen zum Einsatz kommen. Wir bearbeiten verschiedene Materialien; auf Wunsch können wir auch vom Kunden geliefertes Material bearbeiten. Enge Toleranzen, verlässliche Dokumentation und flexible Serien — für Entwicklungs- und Serienprojekte.",
       "reasons": [
-        { "title": "Buchsen, Wellen, Gehäuse", "body": "Eine breite Palette von Motorsport-Teilen — gedrehte rotierende Elemente, Buchsen, Hülsen, Aluminiumgehäuse, Distanzstücke und Einsätze." },
-        { "title": "Materialflexibilität", "body": "Wir bearbeiten Aluminium, Edelstähle und hochfeste Stähle, Messing. Auf Anfrage bearbeiten wir auch Spezialmaterialien, die der Kunde liefert." },
-        { "title": "Enge Toleranzen und Dokumentation", "body": "Toleranzen auf hauseigener CMM-Ausrüstung (Mitutoyo) verifiziert, mit dokumentierten Messungen für jede kritische Dimension." }
+        {
+          "title": "Buchsen, Wellen, Gehäuse",
+          "body": "Eine breite Palette von Motorsport-Teilen — gedrehte rotierende Elemente, Buchsen, Hülsen, Aluminiumgehäuse, Distanzstücke und Einsätze."
+        },
+        {
+          "title": "Materialflexibilität",
+          "body": "Wir bearbeiten Aluminium, Edelstähle und hochfeste Stähle, Messing. Auf Anfrage bearbeiten wir auch Spezialmaterialien, die der Kunde liefert."
+        },
+        {
+          "title": "Enge Toleranzen und Dokumentation",
+          "body": "Toleranzen auf hauseigener CMM-Ausrüstung (Mitutoyo) verifiziert, mit dokumentierten Messungen für jede kritische Dimension."
+        }
       ],
       "capabilities": [
-        { "title": "Buchsen und Hülsen", "body": "Gedrehte Präzisionsteile, geeignet für Lagerstellen und Funktionsbaugruppen." },
-        { "title": "Wellen und rotierende Elemente", "body": "Gedrehte Teile mit enger Geometrie und passenden Oberflächen." },
-        { "title": "Aluminiumgehäuse", "body": "Leichtere Gehäuse für elektronische, mechanische und Beleuchtungsbaugruppen." },
-        { "title": "Distanzstücke und Einsätze", "body": "Kleinere Präzisionsteile mit engen Toleranzen." },
-        { "title": "Kundenmaterialbearbeitung", "body": "Auf Anfrage bearbeiten wir Materialien oder Schmiedeteile, die der Kunde liefert." },
-        { "title": "CMM-Verifikation", "body": "Dokumentierte Kontrolle kritischer Maße auf hauseigener Mitutoyo-CMM." }
+        {
+          "title": "Buchsen und Hülsen",
+          "body": "Gedrehte Präzisionsteile, geeignet für Lagerstellen und Funktionsbaugruppen."
+        },
+        {
+          "title": "Wellen und rotierende Elemente",
+          "body": "Gedrehte Teile mit enger Geometrie und passenden Oberflächen."
+        },
+        {
+          "title": "Aluminiumgehäuse",
+          "body": "Leichtere Gehäuse für elektronische, mechanische und Beleuchtungsbaugruppen."
+        },
+        {
+          "title": "Distanzstücke und Einsätze",
+          "body": "Kleinere Präzisionsteile mit engen Toleranzen."
+        },
+        {
+          "title": "Kundenmaterialbearbeitung",
+          "body": "Auf Anfrage bearbeiten wir Materialien oder Schmiedeteile, die der Kunde liefert."
+        },
+        {
+          "title": "CMM-Verifikation",
+          "body": "Dokumentierte Kontrolle kritischer Maße auf hauseigener Mitutoyo-CMM."
+        }
       ],
-      "materials": ["Aluminiumlegierungen", "Hochfeste Stähle", "Edelstähle", "Messing", "Vom Kunden geliefertes Material"],
+      "materials": [
+        "Aluminiumlegierungen",
+        "Hochfeste Stähle",
+        "Edelstähle",
+        "Messing",
+        "Vom Kunden geliefertes Material"
+      ],
       "specs": [
-        { "label": "Seriengröße", "value": "Ab 500 Stück aufwärts — flexibel für Entwicklungs- und Serienprojekte" },
-        { "label": "Max. Durchmesser", "value": "bis ø 200 mm" },
-        { "label": "Typische Teile", "value": "Buchsen · Wellen · Aluminiumgehäuse · Distanzstücke · Einsätze" },
-        { "label": "Toleranzen", "value": "Enge Toleranzen, spezifische Bereiche pro Zeichnung" },
-        { "label": "Materialien", "value": "Standardpalette + vom Kunden geliefertes Material" },
-        { "label": "Oberflächenbearbeitung", "value": "Ra nach Spezifikation — kritische Oberflächen pro RFQ" },
-        { "label": "Kontrolle", "value": "Eigene CMM Mitutoyo, dokumentierte Messungen" },
-        { "label": "RFQ-Antwort", "value": "Technisch bewertete Antwort innerhalb von 72 Stunden" }
+        {
+          "label": "Seriengröße",
+          "value": "Ab 500 Stück aufwärts — flexibel für Entwicklungs- und Serienprojekte"
+        },
+        {
+          "label": "Max. Durchmesser",
+          "value": "bis ø 200 mm"
+        },
+        {
+          "label": "Typische Teile",
+          "value": "Buchsen · Wellen · Aluminiumgehäuse · Distanzstücke · Einsätze"
+        },
+        {
+          "label": "Toleranzen",
+          "value": "Enge Toleranzen, spezifische Bereiche pro Zeichnung"
+        },
+        {
+          "label": "Materialien",
+          "value": "Standardpalette + vom Kunden geliefertes Material"
+        },
+        {
+          "label": "Oberflächenbearbeitung",
+          "value": "Ra nach Spezifikation — kritische Oberflächen pro RFQ"
+        },
+        {
+          "label": "Kontrolle",
+          "value": "Eigene CMM Mitutoyo, dokumentierte Messungen"
+        },
+        {
+          "label": "RFQ-Antwort",
+          "value": "Technisch bewertete Antwort innerhalb von 72 Stunden"
+        }
       ],
       "imageAlt": "CNC-Drehen einer Welle im Dreibackenfutter — Beispiel der Produktion einer Motorsport-Komponente",
       "galleryTitle": "Motorsport-Teile in der Praxis",
@@ -137,35 +345,106 @@
         "Aluminium-Druckgussrohlinge — Beispiele für Gehäuse",
         "CNC-Bearbeitung mit Kühlmittel bei MOH — Maschinenpark für Motorsport-Teile"
       ],
-      "ctaNote": "Entwickeln Sie eine Komponente für Motorsport oder eine Performance-Anwendung? Senden Sie uns eine Zeichnung — Buchsen, Wellen, Gehäuse und Distanzstücke sind unser tägliches Geschäft. Auf Anfrage bearbeiten wir auch Material, das Sie selbst liefern."
+      "ctaNote": "Entwickeln Sie eine Komponente für Motorsport oder eine Performance-Anwendung? Senden Sie uns eine Zeichnung — Buchsen, Wellen, Gehäuse und Distanzstücke sind unser tägliches Geschäft. Auf Anfrage bearbeiten wir auch Material, das Sie selbst liefern.",
+      "faq": [
+        {
+          "q": "Was fertigen Sie für den Motorsport?",
+          "a": "Präzisionsgedrehte und -gefräste Komponenten wie Buchsen und Wellen, oft aus kundenseitig geliefertem Material, in engen Toleranzen."
+        },
+        {
+          "q": "Bearbeiten Sie kundenseitig geliefertes Material?",
+          "a": "Ja. Wir bearbeiten regelmäßig vom Kunden geliefertes Material — Endbearbeitung und enge Toleranzmerkmale nach Zeichnung."
+        },
+        {
+          "q": "Wie sieht es mit Seriengröße und Reaktionszeit aus?",
+          "a": "Serien ab 500 Stück; wir bemühen uns, auf jede Anfrage innerhalb von 72 Stunden zu antworten."
+        }
+      ]
     },
     "hidravlika": {
-      "meta": { "title": "Hydraulik — CNC-Teile für anspruchsvolle Hydraulik-Baugruppen", "description": "Dreh- und Frästeile für Hydraulik-Baugruppen: Gehäuse, Kolbenstangen, Verteiler, Einsätze. Stabiler Chargen-Durchsatz, Materialrückverfolgbarkeit und enge geometrische Toleranzen." },
+      "meta": {
+        "title": "Hydraulik — CNC-Teile für anspruchsvolle Hydraulik-Baugruppen",
+        "description": "Dreh- und Frästeile für Hydraulik-Baugruppen: Gehäuse, Kolbenstangen, Verteiler, Einsätze. Stabiler Chargen-Durchsatz, Materialrückverfolgbarkeit und enge geometrische Toleranzen."
+      },
       "eyebrow": "Hydraulik",
       "title": "CNC-Teile für anspruchsvolle Hydraulik-Baugruppen",
       "intro": "Dreh- und Frästeile für Hydraulik-Baugruppen — Gehäuse, Kolbenstangen, Verteiler und Einsätze. Hydraulik verlangt enge Geometrie, kontrollierte Oberflächen und zuverlässige Materialrückverfolgbarkeit; all dies sind unsere Standards.",
       "reasons": [
-        { "title": "Enge Geometrie", "body": "Innere zylindrische Oberflächen mit engen Toleranzen und Radien, die die Baugruppen unter Druck dicht halten." },
-        { "title": "Kontrollierte Oberflächen", "body": "Oberflächenbearbeitung gemäß Zeichnungsspezifikation — kritisch für Dichtungsfunktion und Verschleißreduktion." },
-        { "title": "Materialrückverfolgbarkeit", "body": "Materialzertifikate und Chargenrückverfolgbarkeit — die Basis für Hydraulikkomponenten, bei denen ein Fehler einen Systemausfall bedeutet." }
+        {
+          "title": "Enge Geometrie",
+          "body": "Innere zylindrische Oberflächen mit engen Toleranzen und Radien, die die Baugruppen unter Druck dicht halten."
+        },
+        {
+          "title": "Kontrollierte Oberflächen",
+          "body": "Oberflächenbearbeitung gemäß Zeichnungsspezifikation — kritisch für Dichtungsfunktion und Verschleißreduktion."
+        },
+        {
+          "title": "Materialrückverfolgbarkeit",
+          "body": "Materialzertifikate und Chargenrückverfolgbarkeit — die Basis für Hydraulikkomponenten, bei denen ein Fehler einen Systemausfall bedeutet."
+        }
       ],
       "capabilities": [
-        { "title": "Zylindergehäuse", "body": "Gedrehte Gehäuse mit präzisen Innendurchmessern." },
-        { "title": "Kolbenstangen und Stopfen", "body": "Hochbelastete Teile mit engen Toleranzen und guter Oberfläche." },
-        { "title": "Verteiler und Manifolds", "body": "Frästeile mit internen Kanälen und Anschlusspunkten." },
-        { "title": "Ventilsitze und Einsätze", "body": "Strenge Toleranzbereiche für Dichtheit und Ventilfunktion." },
-        { "title": "Gewinde- und Rohranschlüsse", "body": "Standard- und Spezialanschlüsse nach Spezifikation." },
-        { "title": "Rückverfolgbare Dokumentation", "body": "Materialzertifikate und Messprotokolle pro Charge." }
+        {
+          "title": "Zylindergehäuse",
+          "body": "Gedrehte Gehäuse mit präzisen Innendurchmessern."
+        },
+        {
+          "title": "Kolbenstangen und Stopfen",
+          "body": "Hochbelastete Teile mit engen Toleranzen und guter Oberfläche."
+        },
+        {
+          "title": "Verteiler und Manifolds",
+          "body": "Frästeile mit internen Kanälen und Anschlusspunkten."
+        },
+        {
+          "title": "Ventilsitze und Einsätze",
+          "body": "Strenge Toleranzbereiche für Dichtheit und Ventilfunktion."
+        },
+        {
+          "title": "Gewinde- und Rohranschlüsse",
+          "body": "Standard- und Spezialanschlüsse nach Spezifikation."
+        },
+        {
+          "title": "Rückverfolgbare Dokumentation",
+          "body": "Materialzertifikate und Messprotokolle pro Charge."
+        }
       ],
-      "materials": ["Kohlenstoffstähle", "Edelstähle", "Hydraulikstähle (C45, 42CrMo etc.)", "Messing", "Aluminium"],
+      "materials": [
+        "Kohlenstoffstähle",
+        "Edelstähle",
+        "Hydraulikstähle (C45, 42CrMo etc.)",
+        "Messing",
+        "Aluminium"
+      ],
       "specs": [
-        { "label": "Seriengröße", "value": "Ab 500 Stück aufwärts — flexibel für größere Serienlieferungen" },
-        { "label": "Max. Durchmesser", "value": "bis ø 200 mm" },
-        { "label": "Toleranzen", "value": "Enge Toleranzen, Hydraulik-Bereiche pro Zeichnung" },
-        { "label": "Oberflächenbearbeitung", "value": "Ra pro RFQ — kritische Dichtflächen fein bearbeitet" },
-        { "label": "Kontrolle", "value": "Eigene CMM Mitutoyo + rückverfolgbare Dokumentation" },
-        { "label": "Zertifizierungen", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "RFQ-Antwort", "value": "Technisch bewertete Antwort innerhalb von 72 Stunden" }
+        {
+          "label": "Seriengröße",
+          "value": "Ab 500 Stück aufwärts — flexibel für größere Serienlieferungen"
+        },
+        {
+          "label": "Max. Durchmesser",
+          "value": "bis ø 200 mm"
+        },
+        {
+          "label": "Toleranzen",
+          "value": "Enge Toleranzen, Hydraulik-Bereiche pro Zeichnung"
+        },
+        {
+          "label": "Oberflächenbearbeitung",
+          "value": "Ra pro RFQ — kritische Dichtflächen fein bearbeitet"
+        },
+        {
+          "label": "Kontrolle",
+          "value": "Eigene CMM Mitutoyo + rückverfolgbare Dokumentation"
+        },
+        {
+          "label": "Zertifizierungen",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "RFQ-Antwort",
+          "value": "Technisch bewertete Antwort innerhalb von 72 Stunden"
+        }
       ],
       "imageAlt": "Hydraulikzylinder mit Schrauben — Beispiel einer Komponente für eine Hydraulik-Baugruppe",
       "galleryTitle": "Hydraulik-Teile in der Praxis",
@@ -178,7 +457,21 @@
         "Metallflansche und Kupplungen — Komponenten von Hydraulik-Baugruppen",
         "GROB G550 Bearbeitungszentrum in der MOH-Produktion"
       ],
-      "ctaNote": "Entwickeln oder erweitern Sie ein Hydrauliksystem? Senden Sie uns Zeichnungen von Gehäusen, Kolbenstangen oder Verteilern — wir bereiten eine technisch bewertete Antwort vor."
+      "ctaNote": "Entwickeln oder erweitern Sie ein Hydrauliksystem? Senden Sie uns Zeichnungen von Gehäusen, Kolbenstangen oder Verteilern — wir bereiten eine technisch bewertete Antwort vor.",
+      "faq": [
+        {
+          "q": "Welche Hydraulikkomponenten bearbeiten Sie?",
+          "a": "Präzisionsgedrehte Komponenten wie Zylinder, Ventilgehäuse und Buchsen, bei denen Maßgenauigkeit und Materialrückverfolgbarkeit entscheidend sind."
+        },
+        {
+          "q": "Bieten Sie Materialrückverfolgbarkeit?",
+          "a": "Ja. Materialzertifikate und Rückverfolgbarkeit pro Charge — die Grundlage für Hydraulikkomponenten, bei denen ein Fehler einen Systemausfall bedeutet."
+        },
+        {
+          "q": "Welche Seriengrößen?",
+          "a": "Serien ab 500 Stück, mit dokumentierten Messprotokollen pro Charge."
+        }
+      ]
     }
   }
 }

@@ -3,9 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Globe } from "lucide-react";
-
-const LOCALES = ["sl", "en", "de", "it"] as const;
-type Locale = (typeof LOCALES)[number];
+import { LOCALES, localizedPath, pathInfo } from "../i18n";
 
 export function LanguageSwitcher({
   currentLang,
@@ -15,16 +13,16 @@ export function LanguageSwitcher({
   dict: { switcherLabel: string; sl: string; en: string; de: string; it: string };
 }) {
   const pathname = usePathname() || "/";
-
-  // Strip the current locale prefix to get the path within the locale tree
-  const pathWithoutLocale = pathname.replace(/^\/(sl|en|de|it)(?=\/|$)/, "") || "";
+  const info = pathInfo(pathname);
 
   return (
     <div className="flex items-center gap-1" aria-label={dict.switcherLabel}>
       <Globe className="mr-1 hidden h-3.5 w-3.5 text-muted lg:inline" aria-hidden />
       {LOCALES.map((loc) => {
         const active = loc === currentLang;
-        const href = `/${loc}${pathWithoutLocale}`;
+        const href = info
+          ? localizedPath(loc, info.key, info.child)
+          : localizedPath(loc, "home");
         return (
           <Link
             key={loc}

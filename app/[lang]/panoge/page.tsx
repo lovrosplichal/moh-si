@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -14,17 +15,40 @@ import {
   Microscope,
 } from "lucide-react";
 import { Container, CTASection, PageHero } from "../../components/ui";
-import { getDictionary, hasLocale } from "../dictionaries";
+import { getDictionary, getImageDictionary, hasLocale, imgAlt } from "../dictionaries";
+import { localizedPath } from "../../i18n";
+import { alternatesFor, breadcrumbSchema } from "../seo";
+import { Breadcrumbs } from "../../components/Breadcrumbs";
 
-const FEATURED_IMAGE = "/img/galerija/galerija_4.jpg";
+const FEATURED_IMAGE = "/img/galerija/galerija_4.webp";
 
 const OTHER_LAYOUT = [
-  { key: "furniture", icon: DoorOpen, href: "dekorativni", image: "/img/galerija/inox-handle-marble.jpg" },
-  { key: "motorsport", icon: Flag, href: "motorsport", image: "/img/galerija/cnc-lathe-shaft.jpg" },
-  { key: "hydraulics", icon: Droplets, href: "hidravlika", image: "/img/galerija/hydraulic-cylinder.jpg" },
+  { key: "furniture", icon: DoorOpen, href: "dekorativni", image: "/img/galerija/inox-handle-marble.webp" },
+  { key: "motorsport", icon: Flag, href: "motorsport", image: "/img/galerija/cnc-lathe-shaft.webp" },
+  { key: "hydraulics", icon: Droplets, href: "hidravlika", image: "/img/galerija/hydraulic-cylinder.webp" },
 ] as const;
 
 const SHARED_ICONS = [Boxes, Microscope, Award, Globe2, Clock];
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  if (!hasLocale(lang)) return {};
+  const dict = await getDictionary(lang);
+  return {
+    title: dict.panogeIndex.meta.title,
+    description: dict.panogeIndex.meta.description,
+    alternates: alternatesFor(lang, "industries"),
+    openGraph: {
+      title: dict.panogeIndex.meta.title,
+      description: dict.panogeIndex.meta.description,
+      images: [{ url: FEATURED_IMAGE, width: 1600, height: 1067 }],
+    },
+  };
+}
 
 export default async function PanogePage({
   params,
@@ -34,23 +58,41 @@ export default async function PanogePage({
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
+  const imgDict = await getImageDictionary(lang);
   const t = dict.panogeIndex;
+
+  const crumbs = [
+    { name: dict.nav.home, path: "" },
+    { name: dict.nav.industries, path: "/panoge" },
+  ];
+  const breadcrumb = breadcrumbSchema(lang, crumbs);
 
   return (
     <>
-      <PageHero eyebrow={t.hero.eyebrow} title={t.hero.title} intro={t.hero.intro} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+      />
+      <Breadcrumbs lang={lang} items={crumbs} />
+      <PageHero
+        eyebrow={t.hero.eyebrow}
+        title={t.hero.title}
+        intro={t.hero.intro}
+        image="/img/galerija/galerija_2.webp"
+        imageAlt={imgAlt("/img/galerija/galerija_2.webp", imgDict)}
+      />
 
       {/* FEATURED — Glavna panoga */}
       <section>
         <Container className="py-20 sm:py-24">
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
             <Link
-              href={`/${lang}/panoge/avtomobilska`}
+              href={localizedPath(lang, "industries", "avtomobilska")}
               className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-border bg-surface lg:col-span-6"
             >
               <Image
                 src={FEATURED_IMAGE}
-                alt={t.featured.title}
+                alt={imgAlt(FEATURED_IMAGE, imgDict)}
                 fill
                 priority
                 sizes="(min-width: 1024px) 48vw, 100vw"
@@ -88,7 +130,7 @@ export default async function PanogePage({
                 ))}
               </ul>
               <Link
-                href={`/${lang}/panoge/avtomobilska`}
+                href={localizedPath(lang, "industries", "avtomobilska")}
                 className="mt-8 inline-flex items-center gap-2 rounded-md bg-brand px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-brand-hover"
               >
                 {t.featured.cta}
@@ -118,13 +160,13 @@ export default async function PanogePage({
               return (
                 <Link
                   key={item.key}
-                  href={`/${lang}/panoge/${layout.href}`}
+                  href={localizedPath(lang, "industries", layout.href)}
                   className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-background transition-all hover:-translate-y-1 hover:border-brand/40 hover:shadow-lg"
                 >
                   <div className="relative aspect-[4/3] overflow-hidden bg-surface">
                     <Image
                       src={layout.image}
-                      alt={item.title}
+                      alt={imgAlt(layout.image, imgDict)}
                       fill
                       sizes="(min-width: 768px) 30vw, 90vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-105"

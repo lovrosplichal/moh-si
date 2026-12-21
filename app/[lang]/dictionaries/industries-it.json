@@ -11,37 +11,100 @@
     "materialsTitle": "Materiali tipici",
     "materialsIntro": "Materiali che lavoriamo più spesso per questo settore. Leghe specifiche sono determinate per ogni RFQ.",
     "specsEyebrow": "Specifiche",
-    "specsTitle": "Caratteristiche tecniche"
+    "specsTitle": "Caratteristiche tecniche",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Domande frequenti",
+    "faqIntro": "Risposte rapide alle domande che riceviamo più spesso in questo settore."
   },
   "industries": {
     "avtomobilska": {
-      "meta": { "title": "Automotive — lavorazione CNC completa e operazioni di finitura", "description": "Fornitore Tier 2 per partner Tier 1 nel settore automotive. Lavorazione in serie completa da barre tonde e operazioni di finitura CNC su pezzi forgiati e pressofusi." },
+      "meta": {
+        "title": "Automotive — lavorazione CNC completa e operazioni di finitura",
+        "description": "Fornitore Tier 2 per partner Tier 1 nel settore automotive. Lavorazione in serie completa da barre tonde e operazioni di finitura CNC su pezzi forgiati e pressofusi."
+      },
       "eyebrow": "Automotive",
       "title": "Lavorazione CNC completa di pezzi automotive — dalla barra al pezzo finito",
       "intro": "Il nostro segmento centrale. Come fornitore Tier 2 per partner Tier 1 nel settore automotive, produciamo componenti in due flussi produttivi: lavorazione in serie completa da barre tonde — dalla barra al pezzo finito — e operazioni di finitura CNC su pezzi forgiati e pressofusi (foratura, alesatura, lavorazione di superfici). Ripetibilità costante del lotto, tolleranze strette e tracciabilità documentata sono il nostro standard in entrambi i flussi.",
       "reasons": [
-        { "title": "Dalla barra al pezzo finito", "body": "Lavorazione CNC completa in serie da barre tonde — tornitura, fresatura, foratura e trasferimento al sub-mandrino per finire il pezzo in un solo fissaggio." },
-        { "title": "Operazioni di finitura su sbozzati", "body": "Lavorazione di forgiati e pressofusi — foratura e alesatura di fori, lavorazione di superfici e verifica dimensionale delle geometrie funzionali." },
-        { "title": "Tracciabilità e certificazioni", "body": "Sistema di gestione certificato ISO 9001 e 14001. Tracciabilità documentata delle misure per ogni lotto — il fondamento che i partner Tier 1 si aspettano." }
+        {
+          "title": "Dalla barra al pezzo finito",
+          "body": "Lavorazione CNC completa in serie da barre tonde — tornitura, fresatura, foratura e trasferimento al sub-mandrino per finire il pezzo in un solo fissaggio."
+        },
+        {
+          "title": "Operazioni di finitura su sbozzati",
+          "body": "Lavorazione di forgiati e pressofusi — foratura e alesatura di fori, lavorazione di superfici e verifica dimensionale delle geometrie funzionali."
+        },
+        {
+          "title": "Tracciabilità e certificazioni",
+          "body": "Sistema di gestione certificato ISO 9001 e 14001. Tracciabilità documentata delle misure per ogni lotto — il fondamento che i partner Tier 1 si aspettano."
+        }
       ],
       "capabilities": [
-        { "title": "Lavorazione completa da barra", "body": "Tornitura, fresatura, foratura e completamento del pezzo in un solo fissaggio." },
-        { "title": "Asse Y e sub-mandrino", "body": "Fori laterali e dettagli funzionali in un solo ciclo, trasferimento tramite sub-mandrino." },
-        { "title": "Lavorazione di forgiati", "body": "Operazioni di finitura CNC su sbozzati forgiati o pressofusi." },
-        { "title": "Foratura e alesatura", "body": "Geometrie interne precise con tolleranze strette e buon Ra." },
-        { "title": "Verifica delle tolleranze", "body": "Controllo dimensionale GD&T su CMM interna (Mitutoyo)." },
-        { "title": "Documentazione di tracciabilità", "body": "Certificati materiale, rapporti di misura, documentazione di processo." }
+        {
+          "title": "Lavorazione completa da barra",
+          "body": "Tornitura, fresatura, foratura e completamento del pezzo in un solo fissaggio."
+        },
+        {
+          "title": "Asse Y e sub-mandrino",
+          "body": "Fori laterali e dettagli funzionali in un solo ciclo, trasferimento tramite sub-mandrino."
+        },
+        {
+          "title": "Lavorazione di forgiati",
+          "body": "Operazioni di finitura CNC su sbozzati forgiati o pressofusi."
+        },
+        {
+          "title": "Foratura e alesatura",
+          "body": "Geometrie interne precise con tolleranze strette e buon Ra."
+        },
+        {
+          "title": "Verifica delle tolleranze",
+          "body": "Controllo dimensionale GD&T su CMM interna (Mitutoyo)."
+        },
+        {
+          "title": "Documentazione di tracciabilità",
+          "body": "Certificati materiale, rapporti di misura, documentazione di processo."
+        }
       ],
-      "materials": ["Acciai al carbonio", "Acciai inox", "Alluminio e leghe di alluminio", "Acciai al cromo-molibdeno", "Ottone"],
+      "materials": [
+        "Acciai al carbonio",
+        "Acciai inox",
+        "Alluminio e leghe di alluminio",
+        "Acciai al cromo-molibdeno",
+        "Ottone"
+      ],
       "specs": [
-        { "label": "Dimensione serie", "value": "Da 500 pezzi in su — flessibile per consegne in serie più grandi" },
-        { "label": "Diametro max. barra / pezzo", "value": "fino a ø 200 mm" },
-        { "label": "Tecnologie", "value": "Tornitura · asse Y · utensili motorizzati · sub-mandrino · foratura · alesatura" },
-        { "label": "Tolleranze", "value": "IT6–IT9 standard, strette per RFQ" },
-        { "label": "Controllo", "value": "CMM Mitutoyo interno + documentazione tracciabile al 100%" },
-        { "label": "Certificazioni", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "Mercati di consegna", "value": "SI · IT · AT · DE" },
-        { "label": "Risposta RFQ", "value": "Risposta tecnicamente valutata entro 72 ore" }
+        {
+          "label": "Dimensione serie",
+          "value": "Da 500 pezzi in su — flessibile per consegne in serie più grandi"
+        },
+        {
+          "label": "Diametro max. barra / pezzo",
+          "value": "fino a ø 200 mm"
+        },
+        {
+          "label": "Tecnologie",
+          "value": "Tornitura · asse Y · utensili motorizzati · sub-mandrino · foratura · alesatura"
+        },
+        {
+          "label": "Tolleranze",
+          "value": "IT6–IT9 standard, strette per RFQ"
+        },
+        {
+          "label": "Controllo",
+          "value": "CMM Mitutoyo interno + documentazione tracciabile al 100%"
+        },
+        {
+          "label": "Certificazioni",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Mercati di consegna",
+          "value": "Slovenia e UE"
+        },
+        {
+          "label": "Risposta RFQ",
+          "value": "Risposta tecnicamente valutata entro 72 ore"
+        }
       ],
       "imageAlt": "Pezzo metallico lavorato con precisione con fori — esempio di pezzo automotive finito",
       "galleryTitle": "Pezzi automotive in pratica",
@@ -54,35 +117,106 @@
         "Braccio robotico industriale in produzione CNC automatizzata",
         "Pezzi metallici lucidati pronti per la consegna"
       ],
-      "ctaNote": "Avete una RFQ automotive — sia per lavorazione completa da barra che per operazioni di finitura su forgiati? Inviateci un disegno o un modello 3D, prepariamo una risposta tecnicamente valutata con proposte di miglioramento del processo."
+      "ctaNote": "Avete una RFQ automotive — sia per lavorazione completa da barra che per operazioni di finitura su forgiati? Inviateci un disegno o un modello 3D, prepariamo una risposta tecnicamente valutata con proposte di miglioramento del processo.",
+      "faq": [
+        {
+          "q": "Lavorate semilavorati forgiati e pressofusi?",
+          "a": "Sì. La finitura di semilavorati forniti dal cliente (forgiati o pressofusi) — ad esempio foratura di precisione e tornitura di fori e geometrie — è centrale nel nostro lavoro per il settore automotive."
+        },
+        {
+          "q": "Avete esperienza con il PPAP per la filiera Tier 1?",
+          "a": "Sì. Come fornitore Tier 2 abbiamo esperienza con la documentazione PPAP — FAIR, certificati di materiale e protocolli di misura per lotto."
+        },
+        {
+          "q": "Quali dimensioni di serie producete?",
+          "a": "Serie da 500 pezzi in su. Non produciamo singoli prototipi, per mantenere stabili il flusso di serie e i prezzi."
+        }
+      ]
     },
     "dekorativni": {
-      "meta": { "title": "Componenti per arredo — rosette, distanziali, viti in inox", "description": "Pezzi torniti e fresati di precisione per applicazioni di arredo e decorative — rosette, distanziali, inserti, viti. Prevalentemente in acciaio inox, con ripetibilità costante del lotto." },
+      "meta": {
+        "title": "Componenti per arredo — rosette, distanziali, viti in inox",
+        "description": "Pezzi torniti e fresati di precisione per applicazioni di arredo e decorative — rosette, distanziali, inserti, viti. Prevalentemente in acciaio inox, con ripetibilità costante del lotto."
+      },
       "eyebrow": "Componenti per arredo",
       "title": "Pezzi metallici di precisione per applicazioni di arredo e decorative",
       "intro": "Rosette, distanziali, inserti e viti — pezzi metallici funzionali che compongono l'arredo e le ferramenta per porte. Prevalentemente in acciaio inox, con una quota minore di ottone, alluminio e leghe speciali. Ferramenta per arredo dove contano una ripetibilità costante del lotto e una finitura pulita.",
       "reasons": [
-        { "title": "Ripetibilità costante del lotto", "body": "Il millesimo pezzo è visivamente e dimensionalmente identico al primo. Importante perché le deviazioni si notano subito quando i pezzi sono montati in parti visibili dell'arredo." },
-        { "title": "Inox come materiale primario", "body": "Gli acciai inox coprono quasi tutte le nostre serie per arredo — per durabilità, aspetto e idoneità a ulteriori trattamenti superficiali." },
-        { "title": "Pronti per la lucidatura", "body": "Pezzi preparati per ulteriore trattamento superficiale — lucidatura, smerigliatura, galvanica o rivestimenti PVD." }
+        {
+          "title": "Ripetibilità costante del lotto",
+          "body": "Il millesimo pezzo è visivamente e dimensionalmente identico al primo. Importante perché le deviazioni si notano subito quando i pezzi sono montati in parti visibili dell'arredo."
+        },
+        {
+          "title": "Inox come materiale primario",
+          "body": "Gli acciai inox coprono quasi tutte le nostre serie per arredo — per durabilità, aspetto e idoneità a ulteriori trattamenti superficiali."
+        },
+        {
+          "title": "Pronti per la lucidatura",
+          "body": "Pezzi preparati per ulteriore trattamento superficiale — lucidatura, smerigliatura, galvanica o rivestimenti PVD."
+        }
       ],
       "capabilities": [
-        { "title": "Rosette e ferramenta per porte", "body": "Pezzi torniti e fresati per rosette per porte e arredo." },
-        { "title": "Distanziali", "body": "Distanziali di precisione per assiemi di arredo e porte." },
-        { "title": "Viti e elementi di collegamento", "body": "Viti standard e speciali secondo disegno — prevalentemente inox." },
-        { "title": "Inserti e boccole", "body": "Inserti filettati e boccole per ferramenta per arredo." },
-        { "title": "Ferramenta funzionale", "body": "Pezzi funzionali minori che si montano in parti visibili dell'arredo." },
-        { "title": "Documentazione per lotto", "body": "Certificati materiale e tracciabilità per lotto." }
+        {
+          "title": "Rosette e ferramenta per porte",
+          "body": "Pezzi torniti e fresati per rosette per porte e arredo."
+        },
+        {
+          "title": "Distanziali",
+          "body": "Distanziali di precisione per assiemi di arredo e porte."
+        },
+        {
+          "title": "Viti e elementi di collegamento",
+          "body": "Viti standard e speciali secondo disegno — prevalentemente inox."
+        },
+        {
+          "title": "Inserti e boccole",
+          "body": "Inserti filettati e boccole per ferramenta per arredo."
+        },
+        {
+          "title": "Ferramenta funzionale",
+          "body": "Pezzi funzionali minori che si montano in parti visibili dell'arredo."
+        },
+        {
+          "title": "Documentazione per lotto",
+          "body": "Certificati materiale e tracciabilità per lotto."
+        }
       ],
-      "materials": ["Acciai inox", "Ottone", "Alluminio", "Acciai al carbonio", "Leghe speciali per RFQ"],
+      "materials": [
+        "Acciai inox",
+        "Ottone",
+        "Alluminio",
+        "Acciai al carbonio",
+        "Leghe speciali per RFQ"
+      ],
       "specs": [
-        { "label": "Dimensione serie", "value": "Da 500 pezzi in su — flessibile per consegne in serie più grandi" },
-        { "label": "Diametro max.", "value": "fino a ø 200 mm" },
-        { "label": "Tolleranze", "value": "Tolleranze strette, intervalli specifici per disegno" },
-        { "label": "Finitura superficiale", "value": "Ra adatto per ulteriore lucidatura" },
-        { "label": "Controllo", "value": "CMM Mitutoyo interno + documentazione tracciabile" },
-        { "label": "Certificazioni", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "Risposta RFQ", "value": "Risposta tecnicamente valutata entro 72 ore" }
+        {
+          "label": "Dimensione serie",
+          "value": "Da 500 pezzi in su — flessibile per consegne in serie più grandi"
+        },
+        {
+          "label": "Diametro max.",
+          "value": "fino a ø 200 mm"
+        },
+        {
+          "label": "Tolleranze",
+          "value": "Tolleranze strette, intervalli specifici per disegno"
+        },
+        {
+          "label": "Finitura superficiale",
+          "value": "Ra adatto per ulteriore lucidatura"
+        },
+        {
+          "label": "Controllo",
+          "value": "CMM Mitutoyo interno + documentazione tracciabile"
+        },
+        {
+          "label": "Certificazioni",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Risposta RFQ",
+          "value": "Risposta tecnicamente valutata entro 72 ore"
+        }
       ],
       "imageAlt": "Maniglia in inox premium — elemento di arredo complesso in acciaio inox",
       "galleryTitle": "Elementi inox in pratica",
@@ -95,36 +229,110 @@
         "Maniglia lucidata su porta bianca — elemento di arredo finito",
         "Interno del tornio CNC MOH — produzione di pezzi inox"
       ],
-      "ctaNote": "Sviluppate una linea di arredo, ferramenta per porte o sistemi decorativi? Inviateci un disegno — rosette, distanziali, viti e inserti in inox sono il nostro terreno quotidiano."
+      "ctaNote": "Sviluppate una linea di arredo, ferramenta per porte o sistemi decorativi? Inviateci un disegno — rosette, distanziali, viti e inserti in inox sono il nostro terreno quotidiano.",
+      "faq": [
+        {
+          "q": "Quali componenti per arredo e architettura producete?",
+          "a": "Rosette, distanziali, viti e minuteria di precisione in acciaio inox — l'inox è il materiale prevalente; finitura e lucidatura di geometrie selezionate."
+        },
+        {
+          "q": "Lavorate con materiale fornito dal cliente?",
+          "a": "Sì. Lavoriamo su disegno del cliente e possiamo partire da materiale fornito; le leghe specifiche sono definite per RFQ."
+        },
+        {
+          "q": "Qual è l'ordine minimo?",
+          "a": "Serie da 500 pezzi in su."
+        }
+      ]
     },
     "motorsport": {
-      "meta": { "title": "Motorsport — boccole, alberi, scatole in alluminio", "description": "Pezzi torniti e fresati di precisione per applicazioni motorsport e performance — boccole, alberi, scatole in alluminio e distanziali. Lavorazione di materiale fornito dal cliente su richiesta." },
+      "meta": {
+        "title": "Motorsport — boccole, alberi, scatole in alluminio",
+        "description": "Pezzi torniti e fresati di precisione per applicazioni motorsport e performance — boccole, alberi, scatole in alluminio e distanziali. Lavorazione di materiale fornito dal cliente su richiesta."
+      },
       "eyebrow": "Motorsport",
       "title": "Pezzi CNC per applicazioni motorsport e performance",
       "intro": "Pezzi torniti e fresati di precisione — boccole, alberi, scatole in alluminio, distanziali e pezzi funzionali che trovano impiego in applicazioni motorsport e performance. Lavoriamo vari materiali; su richiesta del cliente possiamo lavorare anche materiale fornito da lui. Tolleranze strette, documentazione affidabile e serie flessibili — per progetti di sviluppo e di serie.",
       "reasons": [
-        { "title": "Boccole, alberi, scatole", "body": "Un'ampia gamma di pezzi motorsport — elementi rotanti torniti, boccole, manicotti, scatole in alluminio, distanziali e inserti." },
-        { "title": "Flessibilità sui materiali", "body": "Lavoriamo alluminio, acciai inox e acciai ad alta resistenza, ottone. Su richiesta lavoriamo anche materiali speciali forniti dal cliente." },
-        { "title": "Tolleranze strette e documentazione", "body": "Tolleranze verificate su CMM interna (Mitutoyo) con misurazioni documentate per ogni dimensione critica." }
+        {
+          "title": "Boccole, alberi, scatole",
+          "body": "Un'ampia gamma di pezzi motorsport — elementi rotanti torniti, boccole, manicotti, scatole in alluminio, distanziali e inserti."
+        },
+        {
+          "title": "Flessibilità sui materiali",
+          "body": "Lavoriamo alluminio, acciai inox e acciai ad alta resistenza, ottone. Su richiesta lavoriamo anche materiali speciali forniti dal cliente."
+        },
+        {
+          "title": "Tolleranze strette e documentazione",
+          "body": "Tolleranze verificate su CMM interna (Mitutoyo) con misurazioni documentate per ogni dimensione critica."
+        }
       ],
       "capabilities": [
-        { "title": "Boccole e manicotti", "body": "Pezzi torniti di precisione, adatti a sedi di cuscinetti e assiemi funzionali." },
-        { "title": "Alberi ed elementi rotanti", "body": "Pezzi torniti con geometria stretta e superfici adeguate." },
-        { "title": "Scatole in alluminio", "body": "Scatole più leggere per assiemi elettronici, meccanici e di illuminazione." },
-        { "title": "Distanziali e inserti", "body": "Pezzi di precisione minori con tolleranze strette." },
-        { "title": "Materiale fornito dal cliente", "body": "Su richiesta lavoriamo materiali o forgiati forniti dal cliente." },
-        { "title": "Verifica CMM", "body": "Controllo documentato di dimensioni critiche su CMM Mitutoyo interna." }
+        {
+          "title": "Boccole e manicotti",
+          "body": "Pezzi torniti di precisione, adatti a sedi di cuscinetti e assiemi funzionali."
+        },
+        {
+          "title": "Alberi ed elementi rotanti",
+          "body": "Pezzi torniti con geometria stretta e superfici adeguate."
+        },
+        {
+          "title": "Scatole in alluminio",
+          "body": "Scatole più leggere per assiemi elettronici, meccanici e di illuminazione."
+        },
+        {
+          "title": "Distanziali e inserti",
+          "body": "Pezzi di precisione minori con tolleranze strette."
+        },
+        {
+          "title": "Materiale fornito dal cliente",
+          "body": "Su richiesta lavoriamo materiali o forgiati forniti dal cliente."
+        },
+        {
+          "title": "Verifica CMM",
+          "body": "Controllo documentato di dimensioni critiche su CMM Mitutoyo interna."
+        }
       ],
-      "materials": ["Leghe di alluminio", "Acciai ad alta resistenza", "Acciai inox", "Ottone", "Materiali forniti dal cliente"],
+      "materials": [
+        "Leghe di alluminio",
+        "Acciai ad alta resistenza",
+        "Acciai inox",
+        "Ottone",
+        "Materiali forniti dal cliente"
+      ],
       "specs": [
-        { "label": "Dimensione serie", "value": "Da 500 pezzi in su — flessibile per progetti di sviluppo e di serie" },
-        { "label": "Diametro max.", "value": "fino a ø 200 mm" },
-        { "label": "Pezzi tipici", "value": "Boccole · alberi · scatole in alluminio · distanziali · inserti" },
-        { "label": "Tolleranze", "value": "Tolleranze strette, intervalli specifici per disegno" },
-        { "label": "Materiali", "value": "Gamma standard + materiali forniti dal cliente" },
-        { "label": "Finitura superficiale", "value": "Ra secondo specifica — superfici critiche per RFQ" },
-        { "label": "Controllo", "value": "CMM Mitutoyo interno, misurazioni documentate" },
-        { "label": "Risposta RFQ", "value": "Risposta tecnicamente valutata entro 72 ore" }
+        {
+          "label": "Dimensione serie",
+          "value": "Da 500 pezzi in su — flessibile per progetti di sviluppo e di serie"
+        },
+        {
+          "label": "Diametro max.",
+          "value": "fino a ø 200 mm"
+        },
+        {
+          "label": "Pezzi tipici",
+          "value": "Boccole · alberi · scatole in alluminio · distanziali · inserti"
+        },
+        {
+          "label": "Tolleranze",
+          "value": "Tolleranze strette, intervalli specifici per disegno"
+        },
+        {
+          "label": "Materiali",
+          "value": "Gamma standard + materiali forniti dal cliente"
+        },
+        {
+          "label": "Finitura superficiale",
+          "value": "Ra secondo specifica — superfici critiche per RFQ"
+        },
+        {
+          "label": "Controllo",
+          "value": "CMM Mitutoyo interno, misurazioni documentate"
+        },
+        {
+          "label": "Risposta RFQ",
+          "value": "Risposta tecnicamente valutata entro 72 ore"
+        }
       ],
       "imageAlt": "Tornitura CNC di un albero in mandrino a tre griffe — esempio di produzione di componente motorsport",
       "galleryTitle": "Pezzi motorsport in pratica",
@@ -137,35 +345,106 @@
         "Sbozzati pressofusi in alluminio — esempi di scatole",
         "Lavorazione CNC con refrigerante in MOH — parco macchine per pezzi motorsport"
       ],
-      "ctaNote": "Sviluppate un componente per motorsport o un'applicazione performance? Inviateci un disegno — boccole, alberi, scatole e distanziali sono il nostro terreno quotidiano. Su richiesta lavoriamo anche materiale che fornite voi stessi."
+      "ctaNote": "Sviluppate un componente per motorsport o un'applicazione performance? Inviateci un disegno — boccole, alberi, scatole e distanziali sono il nostro terreno quotidiano. Su richiesta lavoriamo anche materiale che fornite voi stessi.",
+      "faq": [
+        {
+          "q": "Cosa producete per il motorsport?",
+          "a": "Componenti torniti e fresati di precisione come boccole e alberi, spesso da materiale fornito dal cliente, con tolleranze strette."
+        },
+        {
+          "q": "Lavorate materiale fornito dal cliente?",
+          "a": "Sì. Lavoriamo regolarmente materiale fornito dal cliente — finitura e geometrie a tolleranza stretta su disegno."
+        },
+        {
+          "q": "Dimensioni della serie e tempi di risposta?",
+          "a": "Serie da 500 pezzi in su; cerchiamo di rispondere a ogni RFQ entro 72 ore."
+        }
+      ]
     },
     "hidravlika": {
-      "meta": { "title": "Idraulica — pezzi CNC per assiemi idraulici esigenti", "description": "Pezzi torniti e fresati per assiemi idraulici: scatole, steli pistone, manifold, inserti. Flusso di serie stabile, tracciabilità materiale e tolleranze geometriche strette." },
+      "meta": {
+        "title": "Idraulica — pezzi CNC per assiemi idraulici esigenti",
+        "description": "Pezzi torniti e fresati per assiemi idraulici: scatole, steli pistone, manifold, inserti. Flusso di serie stabile, tracciabilità materiale e tolleranze geometriche strette."
+      },
       "eyebrow": "Idraulica",
       "title": "Pezzi CNC per assiemi idraulici esigenti",
       "intro": "Pezzi torniti e fresati per assiemi idraulici — scatole, steli pistone, manifold e inserti. L'idraulica richiede geometria stretta, superfici controllate e tracciabilità materiale affidabile; tutto questo è il nostro standard.",
       "reasons": [
-        { "title": "Geometria stretta", "body": "Superfici cilindriche interne con tolleranze e raggi stretti che mantengono la tenuta degli assiemi sotto pressione." },
-        { "title": "Superfici controllate", "body": "Lavorazione superficiale secondo specifica del disegno — critica per la tenuta delle guarnizioni e la riduzione dell'usura." },
-        { "title": "Tracciabilità materiale", "body": "Certificati materiale e tracciabilità per lotti — la base per componenti idraulici, dove un guasto significa interruzione del sistema." }
+        {
+          "title": "Geometria stretta",
+          "body": "Superfici cilindriche interne con tolleranze e raggi stretti che mantengono la tenuta degli assiemi sotto pressione."
+        },
+        {
+          "title": "Superfici controllate",
+          "body": "Lavorazione superficiale secondo specifica del disegno — critica per la tenuta delle guarnizioni e la riduzione dell'usura."
+        },
+        {
+          "title": "Tracciabilità materiale",
+          "body": "Certificati materiale e tracciabilità per lotti — la base per componenti idraulici, dove un guasto significa interruzione del sistema."
+        }
       ],
       "capabilities": [
-        { "title": "Scatole di cilindri", "body": "Scatole tornite con diametri interni precisi." },
-        { "title": "Steli pistone e tappi", "body": "Pezzi altamente sollecitati con tolleranze strette e buona finitura superficiale." },
-        { "title": "Manifold e distributori", "body": "Pezzi fresati con canali interni e punti di connessione." },
-        { "title": "Sedi valvola e inserti", "body": "Intervalli di tolleranza rigorosi per tenuta e funzionalità delle valvole." },
-        { "title": "Raccordi filettati e tubolari", "body": "Raccordi standard e speciali secondo specifica." },
-        { "title": "Documentazione tracciabile", "body": "Certificati materiale e rapporti di misura per lotto." }
+        {
+          "title": "Scatole di cilindri",
+          "body": "Scatole tornite con diametri interni precisi."
+        },
+        {
+          "title": "Steli pistone e tappi",
+          "body": "Pezzi altamente sollecitati con tolleranze strette e buona finitura superficiale."
+        },
+        {
+          "title": "Manifold e distributori",
+          "body": "Pezzi fresati con canali interni e punti di connessione."
+        },
+        {
+          "title": "Sedi valvola e inserti",
+          "body": "Intervalli di tolleranza rigorosi per tenuta e funzionalità delle valvole."
+        },
+        {
+          "title": "Raccordi filettati e tubolari",
+          "body": "Raccordi standard e speciali secondo specifica."
+        },
+        {
+          "title": "Documentazione tracciabile",
+          "body": "Certificati materiale e rapporti di misura per lotto."
+        }
       ],
-      "materials": ["Acciai al carbonio", "Acciai inox", "Acciai idraulici (C45, 42CrMo ecc.)", "Ottone", "Alluminio"],
+      "materials": [
+        "Acciai al carbonio",
+        "Acciai inox",
+        "Acciai idraulici (C45, 42CrMo ecc.)",
+        "Ottone",
+        "Alluminio"
+      ],
       "specs": [
-        { "label": "Dimensione serie", "value": "Da 500 pezzi in su — flessibile per consegne in serie più grandi" },
-        { "label": "Diametro max.", "value": "fino a ø 200 mm" },
-        { "label": "Tolleranze", "value": "Tolleranze strette, intervalli idraulici per disegno" },
-        { "label": "Finitura superficiale", "value": "Ra per RFQ — superfici di tenuta critiche finemente lavorate" },
-        { "label": "Controllo", "value": "CMM Mitutoyo interno + documentazione tracciabile" },
-        { "label": "Certificazioni", "value": "ISO 9001, ISO 14001 (SIQ, IQNet)" },
-        { "label": "Risposta RFQ", "value": "Risposta tecnicamente valutata entro 72 ore" }
+        {
+          "label": "Dimensione serie",
+          "value": "Da 500 pezzi in su — flessibile per consegne in serie più grandi"
+        },
+        {
+          "label": "Diametro max.",
+          "value": "fino a ø 200 mm"
+        },
+        {
+          "label": "Tolleranze",
+          "value": "Tolleranze strette, intervalli idraulici per disegno"
+        },
+        {
+          "label": "Finitura superficiale",
+          "value": "Ra per RFQ — superfici di tenuta critiche finemente lavorate"
+        },
+        {
+          "label": "Controllo",
+          "value": "CMM Mitutoyo interno + documentazione tracciabile"
+        },
+        {
+          "label": "Certificazioni",
+          "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Risposta RFQ",
+          "value": "Risposta tecnicamente valutata entro 72 ore"
+        }
       ],
       "imageAlt": "Cilindro idraulico con viti — esempio di componente per assieme idraulico",
       "galleryTitle": "Pezzi idraulici in pratica",
@@ -178,7 +457,21 @@
         "Flange e raccordi metallici — componenti di assiemi idraulici",
         "Centro di lavoro GROB G550 nella produzione MOH"
       ],
-      "ctaNote": "Sviluppate o aggiornate un sistema idraulico? Inviateci disegni di scatole, steli pistone o manifold — prepariamo una risposta tecnicamente valutata."
+      "ctaNote": "Sviluppate o aggiornate un sistema idraulico? Inviateci disegni di scatole, steli pistone o manifold — prepariamo una risposta tecnicamente valutata.",
+      "faq": [
+        {
+          "q": "Quali componenti idraulici lavorate?",
+          "a": "Componenti torniti di precisione come cilindri, corpi valvola e boccole, dove precisione dimensionale e tracciabilità del materiale sono critiche."
+        },
+        {
+          "q": "Garantite la tracciabilità del materiale?",
+          "a": "Sì. Certificati di materiale e tracciabilità per lotto — la base per i componenti idraulici dove un difetto significa il fermo del sistema."
+        },
+        {
+          "q": "Quali dimensioni di serie?",
+          "a": "Serie da 500 pezzi in su, con protocolli di misura documentati per lotto."
+        }
+      ]
     }
   }
 }

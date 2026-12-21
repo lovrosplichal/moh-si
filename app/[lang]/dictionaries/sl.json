@@ -32,90 +32,214 @@
     "hours": "Pon–Pet, 8:00–17:00",
     "rights": "Vse pravice pridržane",
     "precisionEu": "Precizno CNC obdelovanje · Slovenija · EU",
-    "facebookAria": "MOH na Facebooku",
-    "instagramAria": "MOH na Instagramu",
-    "linkedinAria": "MOH na LinkedInu"
+    "linkedinAria": "MOH na LinkedInu",
+    "vatLabel": "ID za DDV",
+    "vatValue": "SI21221685"
   },
-  "topbar": { "address": "Kidričeva cesta 101, Škofja Loka", "hours": "Pon–Pet, 8:00–17:00" },
-  "languages": { "switcherLabel": "Jezik", "sl": "Slovensko", "en": "English", "de": "Deutsch", "it": "Italiano" },
+  "topbar": {
+    "address": "Kidričeva cesta 101, Škofja Loka",
+    "hours": "Pon–Pet, 8:00–17:00"
+  },
+  "languages": {
+    "switcherLabel": "Jezik",
+    "sl": "Slovensko",
+    "en": "English",
+    "de": "Deutsch",
+    "it": "Italiano"
+  },
   "home": {
     "hero": {
       "chip": "Precizno CNC struženje · Tier 2 partner · Škofja Loka, EU",
       "title": "Celovita CNC obdelava kovin",
       "subtitle": "Fleksibilnost in zanesljivost — naš današnji standard.",
-      "ctaAbout": "O nas", "ctaServices": "Storitve", "ctaInquiry": "Povpraševanje",
+      "ctaAbout": "O nas",
+      "ctaServices": "Storitve",
+      "ctaInquiry": "Povpraševanje",
       "isoLabel": "Certificirani sistem vodenja"
     },
     "supplyChain": [
-      { "eyebrow": "Naš fokus", "value": "Serije 500+", "body": "Specializirani za serijsko proizvodnjo, ne za posamezne kose." },
-      { "eyebrow": "Prisotnost", "value": "10 let", "body": "Desetletje izkušenj na kompleksnih kosih in zahtevnih serijah." },
-      { "eyebrow": "Pozicija", "value": "Tier 2", "body": "Dobavitelj Tier 1 partnerjem v avtomobilski industriji." },
-      { "eyebrow": "Trgi", "value": "SI · IT · AT · DE", "body": "Dobave po Sloveniji in v sosednje srednjeevropske trge." }
+      {
+        "eyebrow": "Naš fokus",
+        "value": "Serije 500+",
+        "body": "Specializirani za serijsko proizvodnjo, ne za posamezne kose."
+      },
+      {
+        "eyebrow": "Prisotnost",
+        "value": "10 let",
+        "body": "Desetletje izkušenj na kompleksnih kosih in zahtevnih serijah."
+      },
+      {
+        "eyebrow": "Pozicija",
+        "value": "Tier 2",
+        "body": "Dobavitelj Tier 1 partnerjem v avtomobilski industriji."
+      },
+      {
+        "eyebrow": "Trgi",
+        "value": "Slovenija in EU",
+        "body": "Dobave po Sloveniji in širše po EU; izvozno usmerjeni in odprti za stranke iz drugih držav."
+      }
     ],
     "approach": {
-      "eyebrow": "Naš pristop", "title": "Fleksibilnost in zanesljivost.",
+      "eyebrow": "Naš pristop",
+      "title": "Fleksibilnost in zanesljivost.",
       "body": "Odzovemo se hitro in se prilagodimo specifičnim zahtevam projekta. Odlična organizacija dela omogoča gladko integracijo vseh delov proizvodnje.",
       "cta": "Spoznaj nas"
     },
     "services": {
-      "eyebrow": "Storitve", "title": "Tri ključne storitve",
+      "eyebrow": "Storitve",
+      "title": "Tri ključne storitve",
       "items": [
-        { "title": "CNC STRUŽENJE", "body": "Precizno struženje kompleksnih kosov, z Y-osjo, gnanimi orodji in subspindle obdelavo v eni vpetosti." },
-        { "title": "SERIJSKA PROIZVODNJA", "body": "Specializirani za serije od 500 kosov naprej, kjer šteje konsistentna kakovost in stabilna pretočnost." },
-        { "title": "KONTROLA KAKOVOSTI", "body": "Lastna CMM kontrola z Mitutoyo merilno opremo in dokumentirana sledljivost za vsako serijo." }
+        {
+          "title": "CNC STRUŽENJE",
+          "body": "Precizno struženje kompleksnih kosov, z Y-osjo, gnanimi orodji in subspindle obdelavo v eni vpetosti."
+        },
+        {
+          "title": "SERIJSKA PROIZVODNJA",
+          "body": "Specializirani za serije od 500 kosov naprej, kjer šteje konsistentna kakovost in stabilna pretočnost."
+        },
+        {
+          "title": "KONTROLA KAKOVOSTI",
+          "body": "Lastna CMM kontrola z Mitutoyo merilno opremo in dokumentirana sledljivost za vsako serijo."
+        }
       ]
     },
     "why": {
-      "eyebrow": "Zakaj MOH", "title": "Zanesljivost. Hitrost. Preciznost.",
+      "eyebrow": "Zakaj MOH",
+      "title": "Zanesljivost. Hitrost. Preciznost.",
       "items": [
-        { "title": "Hiter odziv", "body": "Tehnično ovrednoten odziv na RFQ v 72 urah." },
-        { "title": "Izkušena ekipa", "body": "Operaterji z desetletjem prakse." },
-        { "title": "Certificirana kakovost", "body": "Mitutoyo CMM kontrola, ISO 9001 in 14001." }
+        {
+          "title": "Hiter odziv",
+          "body": "Tehnično ovrednoten odziv na RFQ v 72 urah."
+        },
+        {
+          "title": "Izkušena ekipa",
+          "body": "Operaterji z desetletjem prakse."
+        },
+        {
+          "title": "Certificirana kakovost",
+          "body": "Mitutoyo CMM kontrola, ISO 9001 in 14001."
+        }
       ]
     },
-    "gallery": { "eyebrow": "Galerija", "title": "Pogled v proizvodnjo", "subtitle": "Od preciznih kosov do delovišča — kjer skupaj nastaja kakovost." },
+    "gallery": {
+      "eyebrow": "Galerija",
+      "title": "Pogled v proizvodnjo",
+      "subtitle": "Od preciznih kosov do delovišča — kjer skupaj nastaja kakovost."
+    },
     "stats": {
-      "eyebrow": "V številkah", "title": "Desetletje, ki ga merimo",
+      "eyebrow": "V številkah",
+      "title": "Desetletje, ki ga merimo",
       "items": [
-        { "value": "800+", "label": "Zaključenih projektov" },
-        { "value": "80+", "label": "Zadovoljnih strank" },
-        { "value": "10+", "label": "Let v panogi" },
-        { "value": "100%", "label": "Sledljive serije" }
+        {
+          "value": "800+",
+          "label": "Zaključenih projektov"
+        },
+        {
+          "value": "80+",
+          "label": "Zadovoljnih strank"
+        },
+        {
+          "value": "10+",
+          "label": "Let v panogi"
+        },
+        {
+          "value": "100%",
+          "label": "Sledljive serije"
+        }
       ]
     },
     "testimonials": {
-      "eyebrow": "Reference", "title": "Kaj pravijo naše stranke", "starsAria": "5 zvezdic",
+      "eyebrow": "Reference",
+      "title": "Kaj pravijo naše stranke",
+      "starsAria": "5 zvezdic",
       "items": [
-        { "quote": "Zanesljivost. Vedno dosegljivi, hitri in realni glede rokov.", "role": "R&D inženir", "context": "Tier 1 dobavitelj, avtomobilska, SI" },
-        { "quote": "Na dobavljenih kosih ni reklamacij. Kakovost, kakršno pričakuje Tier 1 dobavna veriga.", "role": "Vodja proizvodnje", "context": "Hidravlični proizvajalec, AT" },
-        { "quote": "Hitri odzivi na RFQ in dosledne dobave. Tehnično znanje, ki se pozna.", "role": "Vodja nabave", "context": "Industrijski partner, DE" }
+        {
+          "quote": "Zanesljivost. Vedno dosegljivi, hitri in realni glede rokov.",
+          "role": "R&D inženir",
+          "context": "Tier 1 dobavitelj, avtomobilska, SI"
+        },
+        {
+          "quote": "Na dobavljenih kosih ni reklamacij. Kakovost, kakršno pričakuje Tier 1 dobavna veriga.",
+          "role": "Vodja proizvodnje",
+          "context": "Hidravlični proizvajalec, AT"
+        },
+        {
+          "quote": "Hitri odzivi na RFQ in dosledne dobave. Tehnično znanje, ki se pozna.",
+          "role": "Vodja nabave",
+          "context": "Industrijski partner, DE"
+        }
       ]
     },
     "location": {
-      "eyebrow": "Kje smo", "title": "Najdete nas v Škofji Loki.",
+      "eyebrow": "Kje smo",
+      "title": "Najdete nas v Škofji Loki.",
       "body": "Vrata so odprta za partnerje in povpraševanja. Pokličite, pošljite mail ali se oglasite osebno.",
-      "addressLabel": "Naslov", "phoneLabel": "Telefon", "emailLabel": "Email",
-      "hoursLabel": "Delovni čas", "hoursValue": "Pon–Pet, 8:00–17:00",
+      "addressLabel": "Naslov",
+      "phoneLabel": "Telefon",
+      "emailLabel": "Email",
+      "hoursLabel": "Delovni čas",
+      "hoursValue": "Pon–Pet, 8:00–17:00",
       "openInMaps": "Odpri v Google Maps"
     },
-    "ctaBar": { "title": "Pošljite nam povpraševanje.", "subtitle": "Tehnično ovrednoten odziv v 72 urah.", "button": "Povpraševanje" }
+    "ctaBar": {
+      "title": "Pošljite nam povpraševanje.",
+      "subtitle": "Tehnično ovrednoten odziv v 72 urah.",
+      "button": "Povpraševanje"
+    }
   },
   "start": {
-    "hero": { "chip": "MOH · Precizna CNC obdelava · Tier 2 partner", "titlePart1": "Iz katere", "titleHighlight": "panoge", "titlePart2": "ste?", "subtitle": "Izberite vašo industrijo in pokazali vam bomo, kako vam lahko pomagamo — od zmogljivosti do certifikatov, ki so za vas pomembni." },
+    "hero": {
+      "chip": "MOH · Precizna CNC obdelava · Tier 2 partner",
+      "titlePart1": "Iz katere",
+      "titleHighlight": "panoge",
+      "titlePart2": "ste?",
+      "subtitle": "Izberite vašo industrijo in pokazali vam bomo, kako vam lahko pomagamo — od zmogljivosti do certifikatov, ki so za vas pomembni."
+    },
     "cardCta": "Spoznaj zmogljivosti",
     "industries": {
-      "automotive": { "title": "Avtomobilska", "tag": "Glavna panoga", "body": "Kompletna CNC obdelava iz palic in finišne operacije na odkovkih — avtomobilski sklopi." },
-      "furniture": { "title": "Pohištveni elementi", "tag": "Inox", "body": "Rozete, distančniki, vijaki in komponente vratnih kljuk — pretežno iz nerjavnih jekel." },
-      "motorsport": { "title": "Motorsport", "tag": "Performance", "body": "Puše, gredi, aluminijasta ohišja in distančniki za motorsport in performance aplikacije." },
-      "hydraulics": { "title": "Hidravlika", "tag": "Sklopi", "body": "Inox spojke, hidravlični bati in gland matice za hidravlične sklope." }
+      "automotive": {
+        "title": "Avtomobilska",
+        "tag": "Glavna panoga",
+        "body": "Kompletna CNC obdelava iz palic in finišne operacije na odkovkih — avtomobilski sklopi."
+      },
+      "furniture": {
+        "title": "Pohištveni elementi",
+        "tag": "Inox",
+        "body": "Rozete, distančniki, vijaki in komponente vratnih kljuk — pretežno iz nerjavnih jekel."
+      },
+      "motorsport": {
+        "title": "Motorsport",
+        "tag": "Performance",
+        "body": "Puše, gredi, aluminijasta ohišja in distančniki za motorsport in performance aplikacije."
+      },
+      "hydraulics": {
+        "title": "Hidravlika",
+        "tag": "Sklopi",
+        "body": "Inox spojke, hidravlični bati in gland matice za hidravlične sklope."
+      }
     },
-    "trustPoints": { "tier2": "Tier 2 partner", "iso": "ISO 9001 + 14001", "markets": "SI · IT · AT · DE", "location": "Škofja Loka, EU" },
+    "trustPoints": {
+      "tier2": "Tier 2 partner",
+      "iso": "ISO 9001 + 14001",
+      "markets": "Slovenija in EU",
+      "location": "Škofja Loka, EU"
+    },
     "fallback": "Ali nadaljujte na splošno predstavitev"
   },
   "panogeIndex": {
-    "hero": { "eyebrow": "Panoge", "title": "Kjer šteje vsak mikrometer", "intro": "Pokrivamo avtomobilsko industrijo (kot Tier 2 partner), pohištvene elemente, motorsport in hidravlične sklope — kjer napaka ni dovoljena." },
+    "meta": {
+      "title": "Panoge — avtomobilska, motošport, hidravlika, pohištvo",
+      "description": "Precizna CNC obdelava za avtomobilsko industrijo, motošport, hidravliko in pohištveno opremo. Tier 2 dobavitelj, serije od 500 kosov, ISO 9001/14001."
+    },
+    "hero": {
+      "eyebrow": "Panoge",
+      "title": "Kjer šteje vsak mikrometer",
+      "intro": "Pokrivamo avtomobilsko industrijo (kot Tier 2 partner), pohištvene elemente, motorsport in hidravlične sklope — kjer napaka ni dovoljena."
+    },
     "featured": {
-      "eyebrow": "Naš osrednji segment", "title": "Avtomobilska industrija", "tag": "Glavna panoga",
+      "eyebrow": "Naš osrednji segment",
+      "title": "Avtomobilska industrija",
+      "tag": "Glavna panoga",
       "intro": "Naš osrednji segment. Kot Tier 2 dobavitelj Tier 1 partnerjem izdelujemo kose v dveh proizvodnih tokovih — kompletna serijska obdelava iz okroglih palic in finišne CNC operacije na odkovkih ter tlačno litih kosih.",
       "bullets": [
         "Od palice do gotovega kosa — struženje, Y-os, gnana orodja, subspindle",
@@ -125,104 +249,336 @@
       "cta": "Spoznaj zmogljivosti"
     },
     "others": {
-      "eyebrow": "Druge panoge", "title": "Kje še najdete naše kose", "cta": "Spoznaj zmogljivosti",
+      "eyebrow": "Druge panoge",
+      "title": "Kje še najdete naše kose",
+      "cta": "Spoznaj zmogljivosti",
       "items": [
-        { "key": "furniture", "title": "Pohištveni elementi", "tag": "Inox", "body": "Rozete, distančniki, vijaki, inserti in komponente vratnih kljuk — pretežno iz nerjavnih jekel. Konsistentne serije, čista končna obdelava." },
-        { "key": "motorsport", "title": "Motorsport", "tag": "Performance", "body": "Precizni struženi kosi — puše, gredi, aluminijasta ohišja, distančniki in funkcionalni kosi za motorsport in performance aplikacije. Po dogovoru obdelamo tudi material, ki nam ga dobavi stranka." },
-        { "key": "hydraulics", "title": "Hidravlika", "tag": "Sklopi", "body": "Struženi in rezkani kosi za hidravlične sklope — inox spojke, ohišja cilindrov, batnice in glend matice. Tesna geometrija, kontrolirane površine in zanesljiva materialna sledljivost po seriji." }
+        {
+          "key": "furniture",
+          "title": "Pohištveni elementi",
+          "tag": "Inox",
+          "body": "Rozete, distančniki, vijaki, inserti in komponente vratnih kljuk — pretežno iz nerjavnih jekel. Konsistentne serije, čista končna obdelava."
+        },
+        {
+          "key": "motorsport",
+          "title": "Motorsport",
+          "tag": "Performance",
+          "body": "Precizni struženi kosi — puše, gredi, aluminijasta ohišja, distančniki in funkcionalni kosi za motorsport in performance aplikacije. Po dogovoru obdelamo tudi material, ki nam ga dobavi stranka."
+        },
+        {
+          "key": "hydraulics",
+          "title": "Hidravlika",
+          "tag": "Sklopi",
+          "body": "Struženi in rezkani kosi za hidravlične sklope — inox spojke, ohišja cilindrov, batnice in glend matice. Tesna geometrija, kontrolirane površine in zanesljiva materialna sledljivost po seriji."
+        }
       ]
     },
     "shared": {
-      "eyebrow": "Skupne zmogljivosti", "title": "Kar drži za vse panoge",
+      "eyebrow": "Skupne zmogljivosti",
+      "title": "Kar drži za vse panoge",
       "intro": "Ne glede na sektor — naš proces, certifikati in odzivni časi so isti.",
-      "items": ["Od 500 kosov navzgor", "Lastna CMM Mitutoyo", "ISO 9001 + 14001", "SI · IT · AT · DE", "Odziv na RFQ v 72 h"]
+      "items": [
+        "Od 500 kosov navzgor",
+        "Lastna CMM Mitutoyo",
+        "ISO 9001 + 14001",
+        "Slovenija in EU",
+        "Odziv na RFQ v 72 h"
+      ]
     }
   },
   "storitve": {
-    "meta": { "title": "Storitve — CNC struženje in serijska proizvodnja", "description": "Precizno CNC struženje do fi 200 mm, millturn z Y-osjo, subspindle obdelava in serijska proizvodnja kompleksnih kosov. Specializirani za serije od 500 kosov." },
-    "hero": { "eyebrow": "Storitve", "title": "CNC struženje in serijska proizvodnja", "intro": "Specializirani smo za precizno CNC struženje kompleksnih kosov in serijsko proizvodnjo od 500 kosov naprej. Posameznih kosov in prototipov ne izdelujemo — to ni naš fokus." },
+    "meta": {
+      "title": "Storitve — CNC struženje in serijska proizvodnja",
+      "description": "Precizno CNC struženje do fi 200 mm, millturn z Y-osjo, subspindle obdelava in serijska proizvodnja kompleksnih kosov. Specializirani za serije od 500 kosov."
+    },
+    "hero": {
+      "eyebrow": "Storitve",
+      "title": "CNC struženje in serijska proizvodnja",
+      "intro": "Specializirani smo za precizno CNC struženje kompleksnih kosov in serijsko proizvodnjo od 500 kosov naprej. Posameznih kosov in prototipov ne izdelujemo — to ni naš fokus."
+    },
     "capabilities": [
-      { "title": "CNC struženje", "body": "Precizni struženi kosi do premera 200 mm. Stabilna kakovost površin in ozke tolerance za zahtevne aplikacije.", "points": ["Notranje in zunanje navoje", "Konični in radijski sedi", "Visoka ponovljivost"] },
-      { "title": "Millturn z Y-osjo in gnanimi orodji", "body": "Kombinirana obdelava na stružnici z Y-osjo in gnanimi orodji. Subspindle obdelava omogoča dokončanje kosov v eni vpetosti.", "points": ["Obdelava iz palice ali surovca", "Subspindle prevzem", "Stranske izvrtine in funkcionalni detajli"] },
-      { "title": "Serijska proizvodnja kompleksnih geometrij", "body": "Naš fokus — specializirani smo za serije od 500 kosov naprej, kjer kompleksnost geometrije zahteva premišljen procesni pristop in stabilno pretočnost.", "points": ["Stabilna pretočnost serij", "Konsistentna kakovost od prvega do zadnjega kosa", "Sledljiva dokumentacija"] },
-      { "title": "Kovinski inserti", "body": "Inserti za ležajna mesta, navojne puše in funkcionalne sklope, ki morajo brez napake delovati v končni aplikaciji.", "points": ["Ležajne in navojne puše", "Strogi tolerančni razponi", "Sledljiva dokumentacija"] },
-      { "title": "Procesna in kakovostna podpora", "body": "Tehnično ovrednotenje vsakega RFQ, izbira tehnologije in dokumentirana kontrola — od zagona serije do dobave.", "points": ["DFM povratne informacije", "Lastna CMM kontrola z Mitutoyo opremo", "Dokumentacija sledljivosti"] }
+      {
+        "title": "CNC struženje",
+        "body": "Precizni struženi kosi do premera 200 mm. Stabilna kakovost površin in ozke tolerance za zahtevne aplikacije.",
+        "points": [
+          "Notranje in zunanje navoje",
+          "Konični in radijski sedi",
+          "Visoka ponovljivost"
+        ]
+      },
+      {
+        "title": "Millturn z Y-osjo in gnanimi orodji",
+        "body": "Kombinirana obdelava na stružnici z Y-osjo in gnanimi orodji. Subspindle obdelava omogoča dokončanje kosov v eni vpetosti.",
+        "points": [
+          "Obdelava iz palice ali surovca",
+          "Subspindle prevzem",
+          "Stranske izvrtine in funkcionalni detajli"
+        ]
+      },
+      {
+        "title": "Serijska proizvodnja kompleksnih geometrij",
+        "body": "Naš fokus — specializirani smo za serije od 500 kosov naprej, kjer kompleksnost geometrije zahteva premišljen procesni pristop in stabilno pretočnost.",
+        "points": [
+          "Stabilna pretočnost serij",
+          "Konsistentna kakovost od prvega do zadnjega kosa",
+          "Sledljiva dokumentacija"
+        ]
+      },
+      {
+        "title": "Kovinski inserti",
+        "body": "Inserti za ležajna mesta, navojne puše in funkcionalne sklope, ki morajo brez napake delovati v končni aplikaciji.",
+        "points": [
+          "Ležajne in navojne puše",
+          "Strogi tolerančni razponi",
+          "Sledljiva dokumentacija"
+        ]
+      },
+      {
+        "title": "Procesna in kakovostna podpora",
+        "body": "Tehnično ovrednotenje vsakega RFQ, izbira tehnologije in dokumentirana kontrola — od zagona serije do dobave.",
+        "points": [
+          "DFM povratne informacije",
+          "Lastna CMM kontrola z Mitutoyo opremo",
+          "Dokumentacija sledljivosti"
+        ]
+      },
+      {
+        "title": "PPAP dokumentacija in embalaža",
+        "body": "Izkušnje s PPAP dokumentacijo za Tier 1 dobavno verigo. Kosi pakirani po specifikaciji kupca — standardna ali namenska embalaža za varno dobavo.",
+        "points": [
+          "Izkušnje s PPAP procesi (Tier 1)",
+          "FAIR, materialni certifikati, meritveni protokoli",
+          "Ustrezna embalaža po specifikaciji"
+        ]
+      }
     ],
     "machinePark": {
-      "eyebrow": "Zmogljivosti", "title": "Fleksibilen, sodoben strojni park",
+      "eyebrow": "Zmogljivosti",
+      "title": "Fleksibilen, sodoben strojni park",
       "intro": "Naš pristop temelji na pravi izbiri tehnologije za vsak kos — od stružnice z Y-osjo do subspindle obdelave v eni vpetosti — vse podprto s certificiranimi procesi in lastno CMM kontrolo.",
       "specs": [
-        { "label": "Maks. premer struženja", "value": "do ø 200 mm" },
-        { "label": "Serije", "value": "od 500 kosov" },
-        { "label": "Materiali", "value": "Jekla, nerjavna jekla, aluminij, medenina, plastomeri" },
-        { "label": "Kontrola", "value": "Lastna CMM + sledljiva dokumentacija" }
+        {
+          "label": "Maks. premer struženja",
+          "value": "do ø 200 mm"
+        },
+        {
+          "label": "Serije",
+          "value": "od 500 kosov"
+        },
+        {
+          "label": "Materiali",
+          "value": "Jekla, nerjavna jekla, aluminij, medenina, plastomeri"
+        },
+        {
+          "label": "Kontrola",
+          "value": "Lastna CMM + sledljiva dokumentacija"
+        }
       ]
     },
     "specs": {
-      "eyebrow": "Tehnične specifikacije", "title": "Specifikacije v kratkem",
+      "eyebrow": "Tehnične specifikacije",
+      "title": "Specifikacije v kratkem",
       "intro": "Tehnične karakteristike, ki vam pomagajo hitro oceniti, ali smo pravi partner za vaš RFQ.",
       "rows": [
-        { "label": "Maks. premer struženja", "value": "do ø 200 mm" },
-        { "label": "Tehnologije", "value": "Y-os · gnana orodja · subspindle (obdelava v eni vpetosti)" },
-        { "label": "Materiali", "value": "Jekla · nerjavna jekla · aluminij · medenina · plastomeri" },
-        { "label": "Velikost serij", "value": "Od 500 kosov navzgor — fleksibilnost za večje serijske dobave" },
-        { "label": "Tolerance", "value": "ozke tolerance, specifični razponi po RFQ" },
-        { "label": "Površinska obdelava", "value": "Ra po specifikaciji risbe" },
-        { "label": "Kontrola kakovosti", "value": "Lastna CMM (Mitutoyo) · 100 % sledljiva dokumentacija" },
-        { "label": "Certifikati sistema", "value": "ISO 9001 · ISO 14001 (SIQ, IQNet)" },
-        { "label": "Trgi dobav", "value": "SI · IT · AT · DE" },
-        { "label": "Odziv na RFQ", "value": "Tehnično ovrednoten odziv v 72 urah" }
+        {
+          "label": "Maks. premer struženja",
+          "value": "do ø 200 mm"
+        },
+        {
+          "label": "Tehnologije",
+          "value": "Y-os · gnana orodja · subspindle (obdelava v eni vpetosti)"
+        },
+        {
+          "label": "Materiali",
+          "value": "Jekla · nerjavna jekla · aluminij · medenina · plastomeri"
+        },
+        {
+          "label": "Velikost serij",
+          "value": "Od 500 kosov navzgor — fleksibilnost za večje serijske dobave"
+        },
+        {
+          "label": "Tolerance",
+          "value": "ozke tolerance, specifični razponi po RFQ"
+        },
+        {
+          "label": "Površinska obdelava",
+          "value": "Ra po specifikaciji risbe"
+        },
+        {
+          "label": "Kontrola kakovosti",
+          "value": "Lastna CMM (Mitutoyo) · 100 % sledljiva dokumentacija"
+        },
+        {
+          "label": "Certifikati sistema",
+          "value": "ISO 9001 · ISO 14001 (SIQ, IQNet)"
+        },
+        {
+          "label": "Trgi dobav",
+          "value": "Slovenija in EU"
+        },
+        {
+          "label": "Odziv na RFQ",
+          "value": "Tehnično ovrednoten odziv v 72 urah"
+        }
       ],
       "footnote": "Specifični parametri (maks. dolžina kosa, tolerančni razponi, Ra površinske obdelave) se določajo po vsakem RFQ. Pošljite nam risbo ali 3D model in pripravimo tehnično ovrednoten odziv."
+    },
+    "faq": {
+      "eyebrow": "Pogosta vprašanja",
+      "title": "Kaj nas najpogosteje vprašate",
+      "intro": "Hitri odgovori na najpogostejša vprašanja iz povpraševanj.",
+      "items": [
+        {
+          "q": "Kakšna je najmanjša velikost serije, ki jo izdelujete?",
+          "a": "Specializirani smo za serije od 500 kosov navzgor. Posameznih kosov in prototipov ne izdelujemo — to ni naš fokus, da ohranimo stabilno serijsko pretočnost in konkurenčne cene."
+        },
+        {
+          "q": "Imate izkušnje s PPAP dokumentacijo?",
+          "a": "Da. Kot Tier 2 dobavitelj Tier 1 partnerjem rutinsko pripravljamo PPAP elemente — FAIR, materialne certifikate, meritvene protokole, procesno dokumentacijo. Vodimo ISO 9001 in 14001 certificiran sistem vodenja."
+        },
+        {
+          "q": "Katere materiale obdelujete?",
+          "a": "Karbonska in nerjavna jekla, aluminij in aluminijaste zlitine, hrome-molibdenska jekla, medenina. Po dogovoru obdelamo tudi posebne materiale ali odkovke, ki nam jih dobavi naročnik."
+        },
+        {
+          "q": "Kako hiter je vaš odziv na RFQ?",
+          "a": "Trudimo se odgovoriti na vsako RFQ s tehnično ovrednotenim odzivom v 72 urah. Če potrebujete hitrejši odgovor, nam to označite v povpraševanju."
+        },
+        {
+          "q": "Kakšen je največji premer kosa, ki ga lahko izdelate?",
+          "a": "Maksimalni premer struženja je ø 200 mm. Specifični parametri (dolžina, tolerance, Ra) se določijo po vsakem RFQ — pošljite nam risbo ali 3D model in pripravimo odziv."
+        }
+      ]
     }
   },
   "onas": {
-    "meta": { "title": "O nas — Desetletje preciznega CNC obdelovanja", "description": "MOH je slovenski partner za precizno CNC obdelovanje. Tier 2 dobavitelj Tier 1 partnerjem v avtomobilski industriji. Stranke v Sloveniji, Italiji, Avstriji in Nemčiji." },
-    "hero": { "eyebrow": "O nas", "title": "Desetletje preciznega CNC obdelovanja", "intro": "MOH je slovensko CNC obdelovalno podjetje. Že 10 let smo prisotni v panogi kot zanesljiv partner Tier 1 dobaviteljem v avtomobilski industriji in zahtevnim strankam v Sloveniji, Italiji, Avstriji in Nemčiji." },
+    "meta": {
+      "title": "O nas — Desetletje preciznega CNC obdelovanja",
+      "description": "MOH je slovenski partner za precizno CNC obdelovanje. Tier 2 dobavitelj Tier 1 partnerjem v avtomobilski industriji. Stranke v Sloveniji in širše po EU."
+    },
+    "hero": {
+      "eyebrow": "O nas",
+      "title": "Desetletje preciznega CNC obdelovanja",
+      "intro": "MOH je slovensko CNC obdelovalno podjetje. Že 10 let smo prisotni v panogi kot zanesljiv partner Tier 1 dobaviteljem v avtomobilski industriji in zahtevnim strankam v Sloveniji in širše po EU."
+    },
     "story": {
-      "eyebrow": "Naša zgodba", "title": "Specializirani za kompleksne kose",
+      "eyebrow": "Beseda direktorja",
+      "title": "Verjamem v premišljen proces.",
       "paragraphs": [
-        "MOH je nastal okoli preprostega prepričanja: kompleksen kos zahteva premišljen proces. Že desetletje dobavljamo kose, kjer šteje vsaka mikrometrska toleranca, vsak detajl in vsak dobavni rok.",
-        "Kot Tier 2 partner v Tier 1 dobavni verigi avtomobilske industrije razumemo, kaj pomeni odgovornost v dobavni verigi. Vsak kos, ki zapusti našo proizvodnjo, je prepuščen procesu, ki je certificiran, dokumentiran in dosledno preverljiv.",
-        "Naša pot ni v tem, da bi bili največji. Naša pot je v tem, da smo zanesljivi. Stranke se na nas obrnejo takrat, kadar njihov projekt zahteva izkušenega partnerja, ki rešuje, ne zgolj izdeluje."
+        "Pred desetimi leti sem začel MOH okoli preprostega prepričanja: kompleksen kos zahteva premišljen proces. Tako razmišljam še danes — in tako razmišlja celotna ekipa, ki vsak dan dela v našem obratu v Škofji Loki.",
+        "Smo Tier 2 partner v Tier 1 dobavni verigi avtomobilske industrije. Vem, kaj pomeni odgovornost v dobavni verigi. Vsak kos, ki zapusti našo proizvodnjo, je rezultat certificiranega, dokumentiranega in dosledno preverljivega procesa. Ne zato, ker mora biti, ampak zato, ker je to edini način, kako lahko vaše zaupanje vrnemo s kakovostjo.",
+        "Naša pot ni v tem, da bi bili največji. Naša pot je v tem, da smo zanesljivi. Stranke se na nas obrnejo takrat, ko njihov projekt zahteva partnerja, ki rešuje, ne zgolj izdeluje."
       ],
-      "directorName": "Matevž Boh", "directorRole": "Direktor"
+      "directorName": "Matevž Boh",
+      "directorRole": "Direktor"
     },
     "team": {
-      "eyebrow": "Naša ekipa", "title": "Ljudje, ki delajo razliko",
+      "eyebrow": "Naša ekipa",
+      "title": "Ljudje, ki delajo razliko",
       "intro": "Za vsakim natančnim kosom stojijo izkušeni ljudje. Naša ekipa združuje operaterje, programerje in kontrolorje z desetletjem prakse — vsak posameznik prispeva k temu, da je tisočti kos enak prvemu."
     },
     "pillars": {
-      "eyebrow": "Na kaj stavimo", "title": "Tri stebri sodelovanja",
+      "eyebrow": "Na kaj stavimo",
+      "title": "Tri stebri sodelovanja",
       "intro": "Naša obljuba ni v marketinških frazah, temveč v tem, kar šteje v industriji: zanesljivost, ekspertiza in odprta komunikacija.",
       "items": [
-        { "title": "Dolgoročna partnerstva", "body": "Naši odnosi s strankami trajajo več let. Razumemo, da je v industrijski dobavni verigi zaupanje pomembnejše od najnižje cene." },
-        { "title": "Tehnična ekspertiza", "body": "Desetletje izkušenj s kompleksnimi geometrijami nam omogoča, da že pri RFQ predlagamo procesne izboljšave in zmanjšamo tveganja." },
-        { "title": "Mednarodne dobave", "body": "Naši kosi nastajajo v Sloveniji in potujejo k strankam v Italijo, Avstrijo in Nemčijo — z dokumentacijo in roki, ki ustrezajo zahtevam Tier 1 panoge." }
+        {
+          "title": "Dolgoročna partnerstva",
+          "body": "Naši odnosi s strankami trajajo več let. Razumemo, da je v industrijski dobavni verigi zaupanje pomembnejše od najnižje cene."
+        },
+        {
+          "title": "Tehnična ekspertiza",
+          "body": "Desetletje izkušenj s kompleksnimi geometrijami nam omogoča, da že pri RFQ predlagamo procesne izboljšave in zmanjšamo tveganja."
+        },
+        {
+          "title": "Mednarodne dobave",
+          "body": "Naši kosi nastajajo v Sloveniji in potujejo k strankam po EU — z dokumentacijo in roki, ki ustrezajo zahtevam Tier 1 panoge."
+        }
+      ]
+    },
+    "expertise": {
+      "eyebrow": "Ekspertiza",
+      "title": "Področja, ki jih obvladamo",
+      "items": [
+        "CNC struženje",
+        "Serijska proizvodnja kovinskih kosov",
+        "Millturn z Y-osjo in gnanimi orodji",
+        "Subspindle obdelava v eni vpetosti",
+        "Finišne operacije na odkovkih in tlačno litih kosih",
+        "PPAP dokumentacija",
+        "Tier 2 avtomobilska dobava",
+        "Hidravlične komponente",
+        "Inox pohištveno okovje",
+        "CMM dimenzionalna kontrola",
+        "ISO 9001 / ISO 14001 vodenje kakovosti"
       ]
     },
     "facts": {
-      "presenceLabel": "Prisotnost v panogi", "presenceValue": "10 let", "presenceBody": "Desetletje dela na kompleksnih kosih in serijah za zahtevne stranke.",
-      "positionLabel": "Pozicija v dobavni verigi", "positionValue": "Tier 2", "positionBody": "Dobavitelj za Tier 1 partnerje v avtomobilski industriji.",
-      "marketsLabel": "Trgi", "marketsBody": "Dobave po Sloveniji in v sosednje srednjeevropske trge.",
-      "countries": ["Slovenija", "Italija", "Avstrija", "Nemčija"]
+      "presenceLabel": "Prisotnost v panogi",
+      "presenceValue": "10 let",
+      "presenceBody": "Desetletje dela na kompleksnih kosih in serijah za zahtevne stranke.",
+      "positionLabel": "Pozicija v dobavni verigi",
+      "positionValue": "Tier 2",
+      "positionBody": "Dobavitelj za Tier 1 partnerje v avtomobilski industriji.",
+      "marketsLabel": "Trgi",
+      "marketsBody": "Dobave po Sloveniji in širše po EU; izvozno usmerjeni in odprti za stranke iz drugih držav.",
+      "countries": [
+        "Slovenija",
+        "EU"
+      ]
     }
   },
   "kakovost": {
-    "meta": { "title": "Kakovost — ISO 9001 in ISO 14001", "description": "Kakovost brez kompromisov. Certifikati ISO 9001 in ISO 14001, lastna CMM kontrola, dokumentirana sledljivost in zrel kontrolni proces." },
-    "hero": { "eyebrow": "Kakovost", "title": "Kakovost brez kompromisov", "intro": "Naše stranke se zanašajo na to, da bo vsak dobavljen kos ustrezal specifikaciji. Certificirani sistem vodenja, lastna CMM kontrola in dokumentirana sledljivost so temelj, ne dodatek." },
+    "faq": {
+      "eyebrow": "Pogosta vprašanja",
+      "title": "Pogosta vprašanja o kakovosti",
+      "intro": "Hitri odgovori na vprašanja o certifikatih, meritvah in sledljivosti.",
+      "items": [
+        {
+          "q": "Ali ste certificirani?",
+          "a": "Da — ISO 9001 in ISO 14001, izdana s strani SIQ (Q-2272 / E-645). Oba sistema vodenja se presojata letno."
+        },
+        {
+          "q": "Kakšne meritve in dokumentacijo zagotavljate?",
+          "a": "Dimenzijska kontrola na merilni napravi Mitutoyo CMM, z meritvenimi protokoli, materialnimi certifikati in dokumentacijo na nivoju PPAP po seriji na zahtevo."
+        },
+        {
+          "q": "Kako zagotavljate sledljivost skozi serijo?",
+          "a": "Dokumentirana meritvena sledljivost po seriji, s kontrolo prvega kosa in medprocesno kontrolo na vsaki seriji — temelj, ki ga Tier 1 partnerji pričakujejo."
+        }
+      ]
+    },
+    "meta": {
+      "title": "Kakovost — ISO 9001 in ISO 14001",
+      "description": "Kakovost brez kompromisov. Certifikati ISO 9001 in ISO 14001, lastna CMM kontrola, dokumentirana sledljivost in zrel kontrolni proces."
+    },
+    "hero": {
+      "eyebrow": "Kakovost",
+      "title": "Kakovost brez kompromisov",
+      "intro": "Naše stranke se zanašajo na to, da bo vsak dobavljen kos ustrezal specifikaciji. Certificirani sistem vodenja, lastna CMM kontrola in dokumentirana sledljivost so temelj, ne dodatek."
+    },
     "certificates": {
-      "eyebrow": "Certifikati", "title": "ISO 9001 in ISO 14001",
+      "eyebrow": "Certifikati",
+      "title": "ISO 9001 in ISO 14001",
       "intro": "Naši procesi so usklajeni z mednarodnimi standardi za vodenje kakovosti in ravnanje z okoljem. Certificirani smo pri Slovenskem institutu za kakovost in meroslovje (SIQ) ter vključeni v mednarodno mrežo IQNet.",
       "items": [
-        { "label": "ISO 9001", "name": "Sistem vodenja kakovosti", "body": "Certificirani procesi za zagotavljanje stabilne kakovosti, sledljivosti in nenehnega izboljševanja." },
-        { "label": "ISO 14001", "name": "Sistem ravnanja z okoljem", "body": "Odgovornost do okolja je vgrajena v naše procese — od izbire materialov do gospodarjenja z odpadki." }
+        {
+          "label": "ISO 9001",
+          "name": "Sistem vodenja kakovosti",
+          "body": "Certificirani procesi za zagotavljanje stabilne kakovosti, sledljivosti in nenehnega izboljševanja."
+        },
+        {
+          "label": "ISO 14001",
+          "name": "Sistem ravnanja z okoljem",
+          "body": "Odgovornost do okolja je vgrajena v naše procese — od izbire materialov do gospodarjenja z odpadki."
+        }
       ],
       "badgeTitle": "Certifikacijska znaka",
       "issuer": "Izdano s strani SIQ Ljubljana · IQNet member"
     },
     "cmm": {
-      "eyebrow": "Meritvena soba", "title": "Lastna CMM kontrola",
+      "eyebrow": "Meritvena soba",
+      "title": "Lastna CMM kontrola",
       "intro": "Koordinatne meritvene naprave nam omogočajo objektivno dimenzionalno verifikacijo zahtevnih kosov. Vsak meritveni protokol je arhiviran in vezan na konkretno serijo.",
       "points": [
         "Dimenzionalni protokoli prve, tekoče in končne kontrole",
@@ -232,26 +588,60 @@
       ]
     },
     "process": {
-      "eyebrow": "Filozofija kakovosti", "title": "Štirje koraki — vsakič enako",
+      "eyebrow": "Filozofija kakovosti",
+      "title": "Štirje koraki — vsakič enako",
       "intro": "Kakovost ni naključje. Vsak kos je rezultat strukturiranega procesa, ki ga sledimo dosledno, ne glede na velikost serije.",
       "items": [
-        { "step": "01", "title": "Tehnično ovrednotenje", "body": "Vsak RFQ pregledamo z DFM logiko. Prepoznamo tvegane geometrije in predlagamo izboljšave še pred zagonom serije." },
-        { "step": "02", "title": "Lastna CMM kontrola", "body": "Dimenzionalne kontrole opravimo v lastni meritveni sobi. CMM zagotavlja objektivno verifikacijo tolerančnih razponov." },
-        { "step": "03", "title": "Dokumentacija sledljivosti", "body": "Vsako serijo spremlja sledljiva dokumentacija — od materiala in toplotne obdelave do končnega meritvenega protokola." },
-        { "step": "04", "title": "Stabilnost serije", "body": "Procesna kontrola zagotavlja, da je tisočti kos enak prvemu. Nenehno spremljamo ključne parametre proizvodnje." }
+        {
+          "step": "01",
+          "title": "Tehnično ovrednotenje",
+          "body": "Vsak RFQ pregledamo z DFM logiko. Prepoznamo tvegane geometrije in predlagamo izboljšave še pred zagonom serije."
+        },
+        {
+          "step": "02",
+          "title": "Lastna CMM kontrola",
+          "body": "Dimenzionalne kontrole opravimo v lastni meritveni sobi. CMM zagotavlja objektivno verifikacijo tolerančnih razponov."
+        },
+        {
+          "step": "03",
+          "title": "Dokumentacija sledljivosti",
+          "body": "Vsako serijo spremlja sledljiva dokumentacija — od materiala in toplotne obdelave do končnega meritvenega protokola."
+        },
+        {
+          "step": "04",
+          "title": "Stabilnost serije",
+          "body": "Procesna kontrola zagotavlja, da je tisočti kos enak prvemu. Nenehno spremljamo ključne parametre proizvodnje."
+        }
       ]
     }
   },
   "kontakt": {
-    "meta": { "title": "Kontakt — RFQ in povpraševanja", "description": "Pošljite nam povpraševanje (RFQ). Email info@moh.si. Hiter tehnično ovrednoten odziv na vsako povpraševanje." },
-    "hero": { "eyebrow": "Kontakt", "title": "Pošljite nam povpraševanje (RFQ)", "intro": "Smo le en email oddaljeni. Pošljite nam dokumentacijo ali kratek opis kosa, in v kratkem času vam pripravimo tehnično ovrednoten odziv." },
+    "meta": {
+      "title": "Kontakt — RFQ in povpraševanja",
+      "description": "Pošljite nam povpraševanje (RFQ). Email info@moh.si. Hiter tehnično ovrednoten odziv na vsako povpraševanje."
+    },
+    "hero": {
+      "eyebrow": "Kontakt",
+      "title": "Pošljite nam povpraševanje (RFQ)",
+      "intro": "Smo le en email oddaljeni. Pošljite nam dokumentacijo ali kratek opis kosa, in v kratkem času vam pripravimo tehnično ovrednoten odziv."
+    },
     "contact": {
-      "title": "Kontakt", "intro": "Za RFQ in tehnična vprašanja smo dosegljivi prek vseh spodnjih kanalov.",
-      "emailLabel": "Email", "phoneLabel": "Telefon",
-      "whatsappLabel": "WhatsApp", "whatsappHint": "Za hitra vprašanja in pošiljanje fotografij kosov.",
-      "locationLabel": "Lokacija", "addressLine1": "Kidričeva cesta 101", "addressLine2": "4220 Škofja Loka, Slovenija",
-      "hoursLabel": "Delovni čas", "hoursValue": "Pon–Pet, 8:00–17:00",
-      "companyLabel": "Podjetje", "companyValue": "MOH", "companyMeta": "Tier 2 partner · ISO 9001 · ISO 14001"
+      "title": "Kontakt",
+      "intro": "Za RFQ in tehnična vprašanja smo dosegljivi prek vseh spodnjih kanalov.",
+      "emailLabel": "Email",
+      "phoneLabel": "Telefon",
+      "whatsappLabel": "WhatsApp",
+      "whatsappHint": "Za hitra vprašanja in pošiljanje fotografij kosov.",
+      "locationLabel": "Lokacija",
+      "addressLine1": "Kidričeva cesta 101",
+      "addressLine2": "4220 Škofja Loka, Slovenija",
+      "hoursLabel": "Delovni čas",
+      "hoursValue": "Pon–Pet, 8:00–17:00",
+      "companyLabel": "Podjetje",
+      "companyValue": "MOH",
+      "companyMeta": "Tier 2 partner · ISO 9001 · ISO 14001",
+      "vatLabel": "ID za DDV",
+      "vatValue": "SI21221685"
     }
   },
   "rfqForm": {
@@ -259,12 +649,18 @@
     "intro": "Pošljite, kar imate trenutno na voljo — risbe, 3D modele, opis ali fotografije. Hitrejši kot pošljete dokumentacijo, hitrejši je naš odziv.",
     "ariaLabel": "Obrazec za RFQ",
     "fields": {
-      "name": "Ime in priimek", "namePh": "Janez Novak",
-      "company": "Podjetje", "companyPh": "Vaše podjetje d.o.o.",
-      "email": "Email", "emailPh": "vi@podjetje.si",
-      "phone": "Telefon", "phonePh": "+386 ...",
-      "quantity": "Predvidena letna količina", "quantityPh": "npr. 5.000 kosov / leto",
-      "material": "Material", "materialPh": "npr. nerjavno jeklo 1.4305",
+      "name": "Ime in priimek",
+      "namePh": "Janez Novak",
+      "company": "Podjetje",
+      "companyPh": "Vaše podjetje d.o.o.",
+      "email": "Email",
+      "emailPh": "vi@podjetje.si",
+      "phone": "Telefon",
+      "phonePh": "+386 ...",
+      "quantity": "Predvidena letna količina",
+      "quantityPh": "npr. 5.000 kosov / leto",
+      "material": "Material",
+      "materialPh": "npr. nerjavno jeklo 1.4305",
       "message": "Opis kosa / projekta",
       "messagePh": "Kratek opis kosa, kritične tolerance, predvideni rok dobave, vrsta operacij (struženje, vrtanje, honanje, površinska obdelava)..."
     },
@@ -286,6 +682,179 @@
     "errors": {
       "generic": "Pošiljanje ni uspelo. Poskusite kasneje.",
       "network": "Povezave ni bilo mogoče vzpostaviti. Poskusite kasneje ali pišite na info@moh.si."
+    }
+  },
+  "legal": {
+    "privacyLink": "Zasebnost",
+    "imprintLink": "Impresum",
+    "termsLink": "Pogoji poslovanja",
+    "terms": {
+      "meta": {
+        "title": "Pogoji poslovanja",
+        "description": "Splošni pogoji uporabe spletne strani www.moh.si — pravice in obveznosti uporabnikov, dostopnost, omejitev odgovornosti in reševanje sporov."
+      },
+      "hero": {
+        "eyebrow": "Pravno",
+        "title": "Splošni pogoji poslovanja",
+        "intro": "Splošni pogoji uporabe spletne strani www.moh.si. Z uporabo spletne strani uporabnik soglaša s spodaj navedenimi pogoji."
+      },
+      "updatedLabel": "Zadnja posodobitev",
+      "updatedDate": "14. 5. 2026",
+      "sections": [
+        {
+          "title": "Splošne določbe",
+          "body": "Splošni pogoji uporabe (v nadaljevanju: pogoji uporabe) strani www.moh.si (v nadaljevanju: spletne strani) se nanašajo na pogoje uporabe vsebin na spletnih straneh. Predstavljajo pravno veljaven in zavezujoč sporazum med MOH d.o.o., Ulica Jerneja Petriča 7, 1291 Škofljica (v nadaljevanju: ponudnik), in vsako osebo, ki obišče spletno stran in/ali na kakršen koli način uporablja spletno stran (v nadaljevanju: uporabnik). Ponudnik si pridržuje pravico do spremembe in/ali izbrisa katerega koli dela spletnih strani brez vnaprejšnjega obvestila. Ponudnik z namenom zagotavljanja čim boljše izkušnje skrbi za stalno posodabljanje spletne strani. Uporabnik je seznanjen in se strinja, da se oblika in narava spletne strani občasno spreminjata brez predhodnega obvestila."
+        },
+        {
+          "title": "Dostopnost spletne strani",
+          "body": "Spletne strani so v splošnem dostopne 24 ur na dan. Ponudnik si pridržuje pravico do krajših prekinitev dostopa zaradi tehničnih razlogov ter daljših prekinitev v primerih, povezanih z vzdrževalnimi deli in/ali zamenjavo opreme. Ponudnik ne jamči dostopa v primerih izpadov v omrežjih ponudnikov internetne povezave ali kakršnih koli izpadov, napak in/ali drugih tehničnih motenj, ki so posledica nedelovanja tretjih strank (izpad internetne povezave, izpad električnega napajanja …), ter v primerih višje sile."
+        },
+        {
+          "title": "Omejitve dostopa",
+          "body": "Ponudnik si pridržuje pravico, da ob sumu zlorab, navedenih v poglavju o kršenju pogojev uporabe, omeji ali prekine dostop do vsebin spletnih strani za posamezni IP naslov uporabnika."
+        },
+        {
+          "title": "Starostne omejitve in odgovornost",
+          "body": "Pri uporabi spletnih strani ni starostnih omejitev. Uporaba spletnih strani je namenjena uporabnikovi lastni uporabi. Prijava drugih oseb ali izpolnjevanje obrazcev za druge osebe ni dovoljeno, za kar uporabnik jamči s polno odškodninsko odgovornostjo in nase prevzema pasivno legitimacijo v primeru spora."
+        },
+        {
+          "title": "Varovanje osebnih podatkov in piškotki",
+          "body": "Sestavni del teh splošnih pogojev poslovanja sta tudi politika varovanja osebnih podatkov in politika spletnih piškotkov, ki sta dosegljivi v dokumentu Politika zasebnosti."
+        },
+        {
+          "title": "Zavrnitev odgovornosti",
+          "body": "Uporabnik se zaveda, da spletne tehnologije za prenos in dostop do vsebin niso v vsakem trenutku popolnoma zanesljive. Ob morebitnih izpadih sistemov tretjih strani (ponudniki internetne povezave, električne energije …) ponudnik ne prevzema odgovornosti. Ponudnik ni odgovoren za nepravilno delovanje storitev, ki je posledica nepravilne uporabe ali neznanja uporabnika. Za uporabo storitev uporabnik potrebuje ustrezno programsko in strojno opremo (računalnik, spletni brskalnik, dostop do interneta). Vse informacije, gradiva in vsebine na spletnih straneh so informativne narave; ponudnik si po najboljših močeh prizadeva za njihovo ažurnost, popolnost in pravilnost, vendar zanje ne prevzema odgovornosti. Brez predhodnega dovoljenja ponudnika ni dovoljeno kopiranje, tiskanje ali shranjevanje objavljenih slik; prav tako je izrecno prepovedana uporaba grafičnih elementov in znamk."
+        },
+        {
+          "title": "Obveznosti uporabnika",
+          "body": "Uporabnik se zaveže, da vsebin, objavljenih na spletnih straneh, ne bo uporabljal v komercialne, nelegalne ali druge namene, razen tistih, ki so določeni v teh pogojih uporabe; da ne bo distribuiral avtorsko zaščitenih vsebin; da ne bo poskušal pridobiti, zbirati in/ali shranjevati osebnih podatkov drugih uporabnikov; da ne bo na noben način kopiral, shranjeval ali posredoval celotnih ali delov vsebin spletnih strani; ter da ne bo uporabljal računalniških kod, zlonamernih programov ali česar koli, kar bi lahko motilo, onesposobilo ali škodovalo spletnim stranem in/ali ponudniku ter njegovi programski in strojni opremi."
+        },
+        {
+          "title": "Reklamacije",
+          "body": "V primeru težav ali vprašanj nam lahko pošljete sporočilo na info@moh.si."
+        },
+        {
+          "title": "Kršenje pogojev uporabe",
+          "body": "Ponudnik si pridržuje pravico, da uporabnikom, ki kršijo pogoje uporabe ali splošne pogoje poslovanja, onemogoči dostop do spletnih strani. Če uporabnik s svojim ravnanjem povzroči ponudniku kakršno koli škodo, zanjo v celoti moralno, materialno in kazensko odgovarja. Morebitne kršitve lahko sporočite na e-poštni naslov info@moh.si."
+        },
+        {
+          "title": "Spremembe in dopolnitve pogojev",
+          "body": "Ponudnik lahko ob spremembah predpisov, ki urejajo poslovanje spletnih strani, varstvo podatkov in druga povezana področja, ter ob spremembah lastne poslovne politike spreminja in/ali dopolnjuje te pogoje uporabe, o čemer uporabnike obvesti na primeren način (zlasti prek spletne strani www.moh.si ali po elektronski pošti). Spremembe in/ali dopolnitve začnejo veljati z iztekom osemdnevnega roka od objave; če je sprememba nujna zaradi uskladitve s predpisi, lahko izjemoma stopi v veljavo v krajšem času. Uporabnik, ki se s spremembami ne strinja, mora v osmih dneh od objave obvestila prenehati uporabljati spletno stran, sicer se šteje, da spremembe sprejema."
+        },
+        {
+          "title": "Pritožbe in spori",
+          "body": "Ponudnik ne priznava nobenega izvajalca izvensodnega reševanja potrošniških sporov kot pristojnega za reševanje potrošniškega spora. Skladno z zakonskimi normativi ponudnik objavlja povezavo do platforme za spletno reševanje potrošniških sporov: https://webgate.ec.europa.eu/odr/. Ureditev izhaja iz Zakona o izvensodnem reševanju potrošniških sporov (Uradni list RS, št. 81/15) ter Uredbe (EU) št. 524/2013 Evropskega parlamenta in Sveta o spletnem reševanju potrošniških sporov."
+        }
+      ]
+    },
+    "privacy": {
+      "meta": {
+        "title": "Politika zasebnosti",
+        "description": "Politika zasebnosti MOH d.o.o. — kako obdelujemo osebne podatke, zbrane prek spletne strani in obrazca RFQ."
+      },
+      "hero": {
+        "eyebrow": "Zasebnost",
+        "title": "Politika zasebnosti",
+        "intro": "V MOH d.o.o. spoštujemo vašo zasebnost. Spodaj je opisano, kateri podatki se zbirajo prek spletne strani, kako jih obdelujemo in kakšne pravice imate."
+      },
+      "updatedLabel": "Zadnja posodobitev",
+      "updatedDate": "14. 5. 2026",
+      "sections": [
+        {
+          "title": "Upravljavec podatkov",
+          "body": "Upravljavec osebnih podatkov, zbranih prek te spletne strani, je podjetje MOH d.o.o., Kidričeva cesta 101, 4220 Škofja Loka, Slovenija. ID za DDV: SI21221685. Email: info@moh.si."
+        },
+        {
+          "title": "Kateri podatki se zbirajo",
+          "body": "Prek obrazca za povpraševanje (RFQ) zbiramo: ime in priimek, ime podjetja, e-poštni naslov, telefonsko številko, predvideno letno količino, vrsto materiala, opis projekta in priložene datoteke (risbe, 3D modeli, fotografije). Vsi podatki so prostovoljno posredovani z namenom pridobitve tehnično ovrednotenega odziva."
+        },
+        {
+          "title": "Namen obdelave",
+          "body": "Vaše podatke obdelujemo izključno za namen odziva na vaše povpraševanje, priprave tehnične ponudbe in nadaljnje komunikacije v zvezi s projektom."
+        },
+        {
+          "title": "Pravna podlaga",
+          "body": "Obdelava temelji na (a) ukrepih pred sklenitvijo pogodbe na zahtevo posameznika (točka (b) 1. odstavka 6. člena GDPR) in (b) zakonitem interesu upravljavca za odgovor na poslovno povpraševanje (točka (f) 1. odstavka 6. člena GDPR)."
+        },
+        {
+          "title": "Obdelovalci osebnih podatkov",
+          "body": "Pri dostavi obrazca uporabljamo storitev Resend (Resend, Inc., ZDA) kot pogodbenega obdelovalca za pošiljanje e-pošte. Gostovanje spletne strani zagotavlja Vercel Inc. (ZDA). Oba ponudnika imata sklenjene Standardne pogodbene klauzule (SCC) za prenos podatkov v skladu z GDPR."
+        },
+        {
+          "title": "Obdobje hrambe",
+          "body": "Podatke iz povpraševanj hranimo do zaključka komunikacije in nadaljnja 3 leta za potrebe morebitnih reklamacij ali zakonsko predpisanih obveznosti. Po preteku tega obdobja podatke izbrišemo."
+        },
+        {
+          "title": "Vaše pravice",
+          "body": "Imate pravico do dostopa do svojih podatkov, popravka, izbrisa, omejitve obdelave, prenosljivosti in ugovora obdelavi. Za uveljavljanje pravic nas kontaktirajte na info@moh.si. Pritožbo lahko vložite tudi pri Informacijskem pooblaščencu Republike Slovenije (www.ip-rs.si)."
+        },
+        {
+          "title": "Piškotki",
+          "body": "Spletna stran ne uporablja piškotkov za sledenje ali oglaševanje. Tehnično nujne piškotke uporabljamo zgolj za shranjevanje izbire jezika in teme prikaza (svetla/temna)."
+        },
+        {
+          "title": "Spremembe politike",
+          "body": "Pridržujemo si pravico do sprememb te politike zasebnosti. Najnovejša različica je vedno objavljena na tej strani z datumom zadnje posodobitve."
+        }
+      ]
+    },
+    "imprint": {
+      "meta": {
+        "title": "Impresum",
+        "description": "Impresum MOH d.o.o. — splošni podatki o podjetju, kontaktni podatki, identifikacijski podatki, izjave o odgovornosti."
+      },
+      "hero": {
+        "eyebrow": "Impresum",
+        "title": "Impresum",
+        "intro": "Splošni podatki o podjetju MOH d.o.o. v skladu z veljavno zakonodajo."
+      },
+      "companyTitle": "Splošni podatki",
+      "items": [
+        {
+          "label": "Naziv podjetja",
+          "value": "MOH d.o.o."
+        },
+        {
+          "label": "Sedež",
+          "value": "Kidričeva cesta 101, 4220 Škofja Loka, Slovenija"
+        },
+        {
+          "label": "Direktor",
+          "value": "Matevž Boh"
+        },
+        {
+          "label": "ID za DDV",
+          "value": "SI21221685"
+        },
+        {
+          "label": "Matična številka",
+          "value": "7008848000"
+        },
+        {
+          "label": "Vpis v sodni register",
+          "value": "Okrožno sodišče v Kranju, datum vpisa: 4. 2. 2016"
+        },
+        {
+          "label": "Email",
+          "value": "info@moh.si"
+        },
+        {
+          "label": "Telefon",
+          "value": "+386 41 639 099"
+        }
+      ],
+      "liability": {
+        "title": "Odgovornost za vsebino",
+        "body": "Vsebine na tej spletni strani so pripravljene z največjo skrbnostjo. Kljub temu MOH d.o.o. ne prevzema odgovornosti za točnost, popolnost ali aktualnost vseh objavljenih informacij. Tehnične specifikacije, tolerance, dobavni pogoji in cene se določajo po vsakem RFQ in so del konkretne ponudbe ali pogodbe."
+      },
+      "externalLinks": {
+        "title": "Odgovornost za zunanje povezave",
+        "body": "Spletna stran lahko vsebuje povezave do zunanjih spletnih mest, ki niso pod našo kontrolo. Za vsebino zunanjih strani ne odgovarjamo. Odgovornost za vsebino, oblikovanje in zakonitost zunanjih strani nosijo izključno njihovi upravljavci."
+      },
+      "copyright": {
+        "title": "Avtorske pravice",
+        "body": "Vsebine, fotografije, oblikovanje in struktura te spletne strani so avtorsko zaščiteni. Reprodukcija, distribucija ali objava brez predhodnega pisnega dovoljenja podjetja MOH d.o.o. ni dovoljena."
+      }
     }
   }
 }

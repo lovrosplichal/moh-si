@@ -1,33 +1,62 @@
 import type { MetadataRoute } from "next";
+import { LOCALES, localizedPath, type Locale, type RouteKey } from "./i18n";
 
 const BASE_URL = "https://moh.si";
-const LOCALES = ["sl", "en", "de", "it"] as const;
-const ROUTES = [
-  { path: "", priority: 1, freq: "monthly" as const },
-  { path: "/storitve", priority: 0.9, freq: "monthly" as const },
-  { path: "/panoge", priority: 0.8, freq: "monthly" as const },
-  { path: "/panoge/avtomobilska", priority: 0.7, freq: "monthly" as const },
-  { path: "/panoge/dekorativni", priority: 0.7, freq: "monthly" as const },
-  { path: "/panoge/motorsport", priority: 0.7, freq: "monthly" as const },
-  { path: "/panoge/hidravlika", priority: 0.7, freq: "monthly" as const },
-  { path: "/kakovost", priority: 0.8, freq: "monthly" as const },
-  { path: "/o-nas", priority: 0.7, freq: "monthly" as const },
-  { path: "/start", priority: 0.6, freq: "monthly" as const },
-  { path: "/kontakt", priority: 0.9, freq: "yearly" as const },
+// Stable "content last updated" date — bump when site content changes
+// materially. Avoids reporting "modified now" on every crawl, which
+// search engines distrust.
+const LAST_MODIFIED = "2026-05-15";
+const G = (n: string) => `${BASE_URL}/img/galerija/${n}.webp`;
+
+type Entry = {
+  key: RouteKey;
+  child?: string;
+  priority: number;
+  freq: "monthly" | "yearly";
+  images: string[];
+};
+
+const ROUTES: Entry[] = [
+  {
+    key: "home",
+    priority: 1,
+    freq: "monthly",
+    images: ["galerija_2", "galerija_3", "galerija_4", "galerija_7", "galerija_6", "galerija_8"].map(G),
+  },
+  { key: "services", priority: 0.9, freq: "monthly", images: [G("cnc-cutting"), G("cnc-lathe-shaft")] },
+  { key: "industries", priority: 0.8, freq: "monthly", images: [G("galerija_4")] },
+  { key: "industries", child: "avtomobilska", priority: 0.7, freq: "monthly", images: [G("galerija_4")] },
+  { key: "industries", child: "dekorativni", priority: 0.7, freq: "monthly", images: [G("inox-handle-marble")] },
+  { key: "industries", child: "motorsport", priority: 0.7, freq: "monthly", images: [G("cnc-lathe-shaft")] },
+  { key: "industries", child: "hidravlika", priority: 0.7, freq: "monthly", images: [G("hydraulic-cylinder")] },
+  { key: "quality", priority: 0.8, freq: "monthly", images: [G("cmm-measurement")] },
+  {
+    key: "about",
+    priority: 0.7,
+    freq: "monthly",
+    images: [`${BASE_URL}/img/team/ekipa.webp`, `${BASE_URL}/img/team/direktor.webp`],
+  },
+  { key: "contact", priority: 0.9, freq: "yearly", images: [G("galerija_2")] },
+  { key: "privacy", priority: 0.3, freq: "yearly", images: [] },
+  { key: "terms", priority: 0.3, freq: "yearly", images: [] },
+  { key: "imprint", priority: 0.3, freq: "yearly", images: [] },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   return ROUTES.flatMap((r) =>
-    LOCALES.map((loc) => ({
-      url: `${BASE_URL}/${loc}${r.path}`,
-      lastModified: now,
+    LOCALES.map((loc: Locale) => ({
+      url: `${BASE_URL}${localizedPath(loc, r.key, r.child)}`,
+      lastModified: LAST_MODIFIED,
       changeFrequency: r.freq,
       priority: r.priority,
+      images: r.images,
       alternates: {
-        languages: Object.fromEntries(
-          LOCALES.map((l) => [l, `${BASE_URL}/${l}${r.path}`])
-        ),
+        languages: {
+          ...Object.fromEntries(
+            LOCALES.map((l) => [l, `${BASE_URL}${localizedPath(l, r.key, r.child)}`])
+          ),
+          "x-default": `${BASE_URL}${localizedPath("sl", r.key, r.child)}`,
+        },
       },
     }))
   );

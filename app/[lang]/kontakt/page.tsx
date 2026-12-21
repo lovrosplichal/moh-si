@@ -4,6 +4,8 @@ import { Building2, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-rea
 import { Container, PageHero } from "../../components/ui";
 import { RFQForm } from "./RFQForm";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { alternatesFor, breadcrumbSchema } from "../seo";
+import { Breadcrumbs } from "../../components/Breadcrumbs";
 
 export async function generateMetadata({
   params,
@@ -13,7 +15,16 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.kontakt.meta.title, description: dict.kontakt.meta.description };
+  return {
+    title: dict.kontakt.meta.title,
+    description: dict.kontakt.meta.description,
+    alternates: alternatesFor(lang, "contact"),
+    openGraph: {
+      title: dict.kontakt.meta.title,
+      description: dict.kontakt.meta.description,
+      images: [{ url: "/img/galerija/galerija_2.webp", width: 1600, height: 1067 }],
+    },
+  };
 }
 
 export default async function KontaktPage({
@@ -26,8 +37,19 @@ export default async function KontaktPage({
   const dict = await getDictionary(lang);
   const t = dict.kontakt;
 
+  const crumbs = [
+    { name: dict.nav.home, path: "" },
+    { name: dict.nav.contact, path: "/kontakt" },
+  ];
+  const breadcrumb = breadcrumbSchema(lang, crumbs);
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+      />
+      <Breadcrumbs lang={lang} items={crumbs} />
       <PageHero eyebrow={t.hero.eyebrow} title={t.hero.title} intro={t.hero.intro} />
 
       <section>
@@ -129,6 +151,7 @@ export default async function KontaktPage({
                     </p>
                     <p className="mt-1 text-base font-medium">{t.contact.companyValue}</p>
                     <p className="mt-1 text-sm text-muted">{t.contact.companyMeta}</p>
+                    <p className="mt-1 font-mono text-xs text-muted">{t.contact.vatLabel}: <span className="font-semibold text-foreground">{t.contact.vatValue}</span></p>
                   </div>
                 </li>
               </ul>
@@ -139,6 +162,19 @@ export default async function KontaktPage({
             </div>
           </div>
         </Container>
+      </section>
+
+      {/* MAP */}
+      <section className="border-t border-border bg-surface">
+        <div className="relative aspect-[16/9] w-full overflow-hidden sm:aspect-[21/9]">
+          <iframe
+            src="https://maps.google.com/maps?q=Kidri%C4%8Deva%20cesta%20101%2C%20%C5%A0kofja%20Loka%2C%20Slovenia&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            title="MOH — Kidričeva cesta 101, Škofja Loka"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            className="absolute inset-0 h-full w-full border-0"
+          />
+        </div>
       </section>
     </>
   );

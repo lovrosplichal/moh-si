@@ -3,7 +3,9 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Globe2, Handshake, Sparkles } from "lucide-react";
 import { Container, CTASection, PageHero, SectionHeading } from "../../components/ui";
-import { getDictionary, hasLocale } from "../dictionaries";
+import { getDictionary, getImageDictionary, hasLocale, imgAlt } from "../dictionaries";
+import { alternatesFor, breadcrumbSchema } from "../seo";
+import { Breadcrumbs } from "../../components/Breadcrumbs";
 
 const PILLAR_ICONS = [Handshake, Sparkles, Globe2];
 
@@ -15,7 +17,16 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.onas.meta.title, description: dict.onas.meta.description };
+  return {
+    title: dict.onas.meta.title,
+    description: dict.onas.meta.description,
+    alternates: alternatesFor(lang, "about"),
+    openGraph: {
+      title: dict.onas.meta.title,
+      description: dict.onas.meta.description,
+      images: [{ url: "/img/team/ekipa.webp", width: 1600, height: 1067 }],
+    },
+  };
 }
 
 export default async function ONasPage({
@@ -26,10 +37,38 @@ export default async function ONasPage({
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
+  const imgDict = await getImageDictionary(lang);
   const t = dict.onas;
+
+  const personSchema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: t.story.directorName,
+    jobTitle: t.story.directorRole,
+    image: "https://moh.si/img/team/direktor.webp",
+    worksFor: {
+      "@type": "Organization",
+      name: "MOH",
+      url: "https://moh.si",
+    },
+  };
+  const crumbs = [
+    { name: dict.nav.home, path: "" },
+    { name: dict.nav.about, path: "/o-nas" },
+  ];
+  const breadcrumb = breadcrumbSchema(lang, crumbs);
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+      />
+      <Breadcrumbs lang={lang} items={crumbs} />
       <PageHero eyebrow={t.hero.eyebrow} title={t.hero.title} intro={t.hero.intro} />
 
       {/* STORY */}
@@ -48,7 +87,7 @@ export default async function ONasPage({
               <div className="max-w-xs">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-xl border border-border bg-surface">
                   <Image
-                    src="/img/team/direktor.jpg"
+                    src="/img/team/direktor.webp"
                     alt={`${t.story.directorName} — ${t.story.directorRole} MOH`}
                     fill
                     sizes="(min-width: 1024px) 320px, 80vw"
@@ -78,8 +117,8 @@ export default async function ONasPage({
           />
           <div className="relative mx-auto mt-12 aspect-[3/2] max-w-2xl overflow-hidden rounded-2xl border border-border bg-background">
             <Image
-              src="/img/team/ekipa.jpg"
-              alt={t.team.title}
+              src="/img/team/ekipa.webp"
+              alt={imgAlt("/img/team/ekipa.webp", imgDict)}
               fill
               sizes="(min-width: 768px) 672px, 90vw"
               className="object-cover"
@@ -115,8 +154,29 @@ export default async function ONasPage({
         </Container>
       </section>
 
+      {/* EXPERTISE */}
+      <section className="border-t border-border bg-surface">
+        <Container className="py-16 sm:py-20">
+          <SectionHeading
+            eyebrow={t.expertise.eyebrow}
+            title={t.expertise.title}
+            center
+          />
+          <ul className="mx-auto mt-10 flex max-w-4xl flex-wrap justify-center gap-2.5">
+            {t.expertise.items.map((item) => (
+              <li
+                key={item}
+                className="rounded-full border border-border bg-background px-4 py-2 text-sm font-medium"
+              >
+                {item}
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
       {/* FACTS */}
-      <section>
+      <section className="border-t border-border">
         <Container className="py-20 sm:py-24">
           <div className="grid gap-8 rounded-2xl border border-border bg-background p-8 sm:p-12 lg:grid-cols-3">
             <div>
