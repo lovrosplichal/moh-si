@@ -42,7 +42,7 @@
   "work": {
     "label": "Was wir machen",
     "title": "Drehteile in wiederkehrenden Serien.",
-    "body": "Wir sind keine Werkstatt für Einzelteile. Unsere Fertigung ist auf Teile ausgelegt, die Kunden jeden Monat oder jede Woche bestellen — gleiches Programm, gleiche Werkzeuge, gleiche Prüfung, damit das zehntausendste Teil dem ersten entspricht.",
+    "body": "Ein Teil beginnt bei uns mit Prototypen oder Mustern, danach fertigen wir es in Serie. Unsere Fertigung ist auf Teile ausgelegt, die Kunden jeden Monat oder jede Woche bestellen — gleiches Programm, gleiche Werkzeuge, gleiche Prüfung, damit das zehntausendste Teil dem ersten entspricht.",
     "rows": [
       {
         "k": "Typische Teile",
@@ -72,7 +72,7 @@
   },
   "machines": {
     "label": "Maschinenpark",
-    "title": "Dreizehn Maschinen, überwiegend Doosan.",
+    "title": "Dreizehn CNC-Maschinen.",
     "body": "Mehrere Doppelspindel- und Y-Achs-Drehmaschinen fertigen dieselben Teilefamilien — ein Teil kann also auf mehreren Maschinen gleichzeitig laufen.",
     "cols": {
       "code": "Kennung",

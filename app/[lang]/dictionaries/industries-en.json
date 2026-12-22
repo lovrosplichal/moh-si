@@ -58,7 +58,7 @@
         },
         {
           "title": "Tolerance verification",
-          "body": "GD&T dimensional control on in-house CMM equipment (Mitutoyo)."
+          "body": "GD&T dimensional control on in-house CMM equipment."
         },
         {
           "title": "Traceability documentation",
@@ -91,7 +91,7 @@
         },
         {
           "label": "Inspection",
-          "value": "In-house CMM Mitutoyo + 100% traceable documentation"
+          "value": "In-house 3D CMM + 100% traceable documentation"
         },
         {
           "label": "Certifications",
@@ -129,7 +129,7 @@
         },
         {
           "q": "What series sizes do you run?",
-          "a": "Series from 500 pieces upward. We do not produce one-off prototypes, to keep serial throughput and pricing stable."
+          "a": "Series from 500 pieces upward. We make prototypes and samples before the series, but no one-off parts without a series, to keep serial throughput and pricing stable."
         }
       ]
     },
@@ -207,7 +207,7 @@
         },
         {
           "label": "Inspection",
-          "value": "In-house CMM Mitutoyo + traceable documentation"
+          "value": "In-house 3D CMM + traceable documentation"
         },
         {
           "label": "Certifications",
@@ -264,7 +264,7 @@
         },
         {
           "title": "Tight tolerances and documentation",
-          "body": "Tolerances verified on in-house CMM equipment (Mitutoyo) with documented measurements for every critical dimension."
+          "body": "Tolerances verified on in-house CMM equipment with documented measurements for every critical dimension."
         }
       ],
       "capabilities": [
@@ -290,7 +290,7 @@
         },
         {
           "title": "CMM verification",
-          "body": "Documented control of critical dimensions on in-house Mitutoyo CMM."
+          "body": "Documented control of critical dimensions on our in-house 3D CMM."
         }
       ],
       "materials": [
@@ -327,7 +327,7 @@
         },
         {
           "label": "Inspection",
-          "value": "In-house CMM Mitutoyo, documented measurements"
+          "value": "In-house 3D CMM, documented measurements"
         },
         {
           "label": "RFQ response",
@@ -435,7 +435,7 @@
         },
         {
           "label": "Inspection",
-          "value": "In-house CMM Mitutoyo + traceable documentation"
+          "value": "In-house 3D CMM + traceable documentation"
         },
         {
           "label": "Certifications",

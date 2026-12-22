@@ -58,7 +58,7 @@
         },
         {
           "title": "Toleranzprüfung",
-          "body": "GD&T-Maßkontrolle auf hauseigener CMM-Ausrüstung (Mitutoyo)."
+          "body": "GD&T-Maßkontrolle auf hauseigener CMM-Ausrüstung."
         },
         {
           "title": "Rückverfolgbarkeits-Dokumentation",
@@ -91,7 +91,7 @@
         },
         {
           "label": "Kontrolle",
-          "value": "Eigene CMM Mitutoyo + 100 % rückverfolgbare Dokumentation"
+          "value": "Eigene 3D-KMG + 100 % rückverfolgbare Dokumentation"
         },
         {
           "label": "Zertifizierungen",
@@ -129,7 +129,7 @@
         },
         {
           "q": "Welche Seriengrößen fertigen Sie?",
-          "a": "Serien ab 500 Stück. Einzelne Prototypen fertigen wir nicht, um Serienfluss und Preise stabil zu halten."
+          "a": "Serien ab 500 Stück. Prototypen und Muster fertigen wir vor der Serie, Einzelteile ohne Serie nicht, um Serienfluss und Preise stabil zu halten."
         }
       ]
     },
@@ -207,7 +207,7 @@
         },
         {
           "label": "Kontrolle",
-          "value": "Eigene CMM Mitutoyo + rückverfolgbare Dokumentation"
+          "value": "Eigene 3D-KMG + rückverfolgbare Dokumentation"
         },
         {
           "label": "Zertifizierungen",
@@ -264,7 +264,7 @@
         },
         {
           "title": "Enge Toleranzen und Dokumentation",
-          "body": "Toleranzen auf hauseigener CMM-Ausrüstung (Mitutoyo) verifiziert, mit dokumentierten Messungen für jede kritische Dimension."
+          "body": "Toleranzen auf hauseigener CMM-Ausrüstung verifiziert, mit dokumentierten Messungen für jede kritische Dimension."
         }
       ],
       "capabilities": [
@@ -290,7 +290,7 @@
         },
         {
           "title": "CMM-Verifikation",
-          "body": "Dokumentierte Kontrolle kritischer Maße auf hauseigener Mitutoyo-CMM."
+          "body": "Dokumentierte Kontrolle kritischer Maße auf hauseigener 3D-KMG."
         }
       ],
       "materials": [
@@ -327,7 +327,7 @@
         },
         {
           "label": "Kontrolle",
-          "value": "Eigene CMM Mitutoyo, dokumentierte Messungen"
+          "value": "Eigene 3D-KMG, dokumentierte Messungen"
         },
         {
           "label": "RFQ-Antwort",
@@ -435,7 +435,7 @@
         },
         {
           "label": "Kontrolle",
-          "value": "Eigene CMM Mitutoyo + rückverfolgbare Dokumentation"
+          "value": "Eigene 3D-KMG + rückverfolgbare Dokumentation"
         },
         {
           "label": "Zertifizierungen",

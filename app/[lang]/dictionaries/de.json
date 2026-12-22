@@ -100,7 +100,7 @@
         },
         {
           "title": "QUALITÄTSKONTROLLE",
-          "body": "Eigene CMM-Kontrolle mit Mitutoyo-Messtechnik und dokumentierter Rückverfolgbarkeit für jede Charge."
+          "body": "Eigene CMM-Kontrolle auf einer DEA-3D-Koordinatenmessmaschine und dokumentierter Rückverfolgbarkeit für jede Charge."
         }
       ]
     },
@@ -118,7 +118,7 @@
         },
         {
           "title": "Zertifizierte Qualität",
-          "body": "Mitutoyo-CMM-Kontrolle, ISO 9001 und 14001."
+          "body": "3D-KMG-Kontrolle, ISO 9001 und 14001."
         }
       ]
     },
@@ -280,7 +280,7 @@
       "intro": "Unabhängig von der Branche — unser Prozess, unsere Zertifizierungen und Reaktionszeiten bleiben gleich.",
       "items": [
         "Serien ab 500 Stück",
-        "Eigenes Mitutoyo-CMM",
+        "Eigene 3D-KMG (DEA)",
         "ISO 9001 + 14001",
         "Slowenien & EU",
         "RFQ-Antwort innerhalb von 48 h"
@@ -295,7 +295,7 @@
     "hero": {
       "eyebrow": "Leistungen",
       "title": "CNC-Drehen und Serienfertigung",
-      "intro": "Wir sind spezialisiert auf Präzisions-CNC-Drehen komplexer Bauteile und Serienfertigung ab 500 Stück. Einzelstücke und Prototypen sind nicht unser Fokus."
+      "intro": "Wir sind spezialisiert auf Präzisions-CNC-Drehen komplexer Bauteile und Serienfertigung ab 500 Stück. Prototypen und Muster fertigen wir vor der Serie, Einzelstücke ohne Serie jedoch nicht."
     },
     "capabilities": [
       {
@@ -339,7 +339,7 @@
         "body": "Technische Bewertung jeder Anfrage, Technologiewahl und dokumentierte Kontrolle — vom Serienstart bis zur Auslieferung.",
         "points": [
           "DFM-Feedback",
-          "Eigene CMM-Kontrolle mit Mitutoyo-Equipment",
+          "Eigene CMM-Kontrolle auf einer DEA-3D-KMG",
           "Rückverfolgbarkeitsdokumentation"
         ]
       },
@@ -407,7 +407,7 @@
         },
         {
           "label": "Qualitätskontrolle",
-          "value": "Eigene CMM (Mitutoyo) · 100 % rückverfolgbare Dokumentation"
+          "value": "Eigene CMM · 100 % rückverfolgbare Dokumentation"
         },
         {
           "label": "System-Zertifizierungen",
@@ -431,7 +431,7 @@
       "items": [
         {
           "q": "Wie groß ist die Mindestseriengröße?",
-          "a": "Wir sind auf Serien ab 500 Stück spezialisiert. Einzelstücke und Prototypen fertigen wir nicht — das ist nicht unser Fokus, damit wir einen stabilen Chargen-Durchsatz und wettbewerbsfähige Preise halten können."
+          "a": "Wir sind auf Serien ab 500 Stück spezialisiert. Vor der Serie fertigen wir auch Prototypen und Muster zur Freigabe. Einzelstücke ohne Serie fertigen wir nicht, damit wir einen stabilen Chargen-Durchsatz und wettbewerbsfähige Preise halten können."
         },
         {
           "q": "Haben Sie Erfahrung mit PPAP-Dokumentation?",
@@ -541,7 +541,7 @@
         },
         {
           "q": "Welche Messungen und Dokumentation bieten Sie?",
-          "a": "Dimensionsprüfung auf einer Mitutoyo-KMG, mit Messprotokollen, Materialzertifikaten und Dokumentation auf PPAP-Niveau pro Charge auf Anfrage."
+          "a": "Dimensionsprüfung auf einer DEA-3D-KMG, mit Messprotokollen, Materialzertifikaten und Dokumentation auf PPAP-Niveau pro Charge auf Anfrage."
         },
         {
           "q": "Wie gewährleisten Sie die Rückverfolgbarkeit über eine Serie?",

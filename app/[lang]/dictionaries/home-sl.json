@@ -42,7 +42,7 @@
   "work": {
     "label": "Kaj delamo",
     "title": "Struženi kosi v serijah, ki se ponavljajo.",
-    "body": "Nismo delavnica za posamezne kose. Naša proizvodnja je postavljena za kose, ki jih stranka naroča vsak mesec ali vsak teden — z istim programom, istimi orodji in isto kontrolo, da je deseti tisoči kos enak prvemu.",
+    "body": "Kos začnemo s prototipom ali vzorcem, potem pa ga izdelujemo v serijah. Proizvodnja je postavljena za kose, ki jih stranka naroča vsak mesec ali vsak teden — z istim programom, istimi orodji in isto kontrolo, da je deseti tisoči kos enak prvemu.",
     "rows": [
       {
         "k": "Tipični kosi",
@@ -72,7 +72,7 @@
   },
   "machines": {
     "label": "Strojni park",
-    "title": "Trinajst strojev, večinoma Doosan.",
+    "title": "Trinajst CNC strojev.",
     "body": "Več dvovretenskih stružnic in stružnic z Y-osjo dela iste družine kosov, zato lahko isti kos teče na več strojih hkrati.",
     "cols": {
       "code": "Oznaka",

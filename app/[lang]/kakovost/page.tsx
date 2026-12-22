@@ -103,8 +103,8 @@ export default async function KakovostPage({
               </ul>
             </div>
             <PhotoFrame
-              src="/img/galerija/galerija_15.webp"
-              alt={imgAlt("/img/galerija/galerija_15.webp", imgDict)}
+              src="/img/stroji/dea-scirocco-cmm.webp"
+              alt={imgAlt("/img/stroji/dea-scirocco-cmm.webp", imgDict)}
             />
           </div>
         </Container>

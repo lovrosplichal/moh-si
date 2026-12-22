@@ -136,7 +136,7 @@ const jsonLd = {
     "ISO 9001 / ISO 14001 quality management",
   ],
   keywords:
-    "CNC struženje, CNC turning, serijska proizvodnja, Tier 2 dobavitelj, PPAP, Mitutoyo CMM, ISO 9001, ISO 14001, avtomobilska industrija, hidravlika, nerjavna jekla, Škofja Loka, Slovenija",
+    "CNC struženje, CNC turning, serijska proizvodnja, Tier 2 dobavitelj, PPAP, 3D CMM, ISO 9001, ISO 14001, avtomobilska industrija, hidravlika, nerjavna jekla, Škofja Loka, Slovenija",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Kidričeva cesta 101",

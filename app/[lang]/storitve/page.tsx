@@ -24,7 +24,7 @@ export async function generateMetadata({
     openGraph: {
       title: dict.storitve.meta.title,
       description: dict.storitve.meta.description,
-      images: [{ url: "/img/hala/hala-2.webp", width: 2400, height: 1800 }],
+      images: [{ url: "/img/hala/lynx-robot-c.webp", width: 2560, height: 1440 }],
     },
   };
 }
@@ -84,8 +84,8 @@ export default async function StoritvePage({
       <PageHero
         title={t.hero.title}
         intro={t.hero.intro}
-        image="/img/hala/hala-2.webp"
-        imageAlt={imgAlt("/img/hala/hala-2.webp", imgDict)}
+        image="/img/hala/lynx-robot-c.webp"
+        imageAlt={imgAlt("/img/hala/lynx-robot-c.webp", imgDict)}
       />
 
       <section>

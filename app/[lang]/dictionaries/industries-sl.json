@@ -58,7 +58,7 @@
         },
         {
           "title": "Tolerančna verifikacija",
-          "body": "GD&T kontrola dimenzij na lastni CMM opremi (Mitutoyo)."
+          "body": "GD&T kontrola dimenzij na lastni CMM opremi."
         },
         {
           "title": "Dokumentacija sledljivosti",
@@ -91,7 +91,7 @@
         },
         {
           "label": "Kontrola",
-          "value": "Lastna CMM Mitutoyo + 100 % sledljiva dokumentacija"
+          "value": "Lastna 3D CMM + 100 % sledljiva dokumentacija"
         },
         {
           "label": "Certifikati",
@@ -129,7 +129,7 @@
         },
         {
           "q": "Kakšne velikosti serij izdelujete?",
-          "a": "Serije od 500 kosov navzgor. Posameznih prototipov ne izdelujemo, da ohranjamo stabilno serijsko pretočnost in konkurenčne cene."
+          "a": "Serije od 500 kosov navzgor. Prototipe in vzorce izdelamo pred serijo; posameznih kosov brez serije ne delamo, da ohranjamo stabilno serijsko pretočnost in konkurenčne cene."
         }
       ]
     },
@@ -207,7 +207,7 @@
         },
         {
           "label": "Kontrola",
-          "value": "Lastna CMM Mitutoyo + sledljiva dokumentacija"
+          "value": "Lastna 3D CMM + sledljiva dokumentacija"
         },
         {
           "label": "Certifikati",
@@ -264,7 +264,7 @@
         },
         {
           "title": "Ozke tolerance in dokumentacija",
-          "body": "Tolerance verificirane na lastni CMM opremi (Mitutoyo) z dokumentiranimi meritvami za vsako kritično dimenzijo."
+          "body": "Tolerance verificirane na lastni CMM opremi z dokumentiranimi meritvami za vsako kritično dimenzijo."
         }
       ],
       "capabilities": [
@@ -290,7 +290,7 @@
         },
         {
           "title": "CMM verifikacija",
-          "body": "Dokumentirana kontrola kritičnih dimenzij na lastni Mitutoyo CMM opremi."
+          "body": "Dokumentirana kontrola kritičnih dimenzij na lastnem 3D merilnem stroju."
         }
       ],
       "materials": [
@@ -327,7 +327,7 @@
         },
         {
           "label": "Kontrola",
-          "value": "Lastna CMM Mitutoyo, dokumentirane meritve"
+          "value": "Lastna 3D CMM, dokumentirane meritve"
         },
         {
           "label": "Odziv na RFQ",
@@ -435,7 +435,7 @@
         },
         {
           "label": "Kontrola",
-          "value": "Lastna CMM Mitutoyo + sledljiva dokumentacija"
+          "value": "Lastna 3D CMM + sledljiva dokumentacija"
         },
         {
           "label": "Certifikati",

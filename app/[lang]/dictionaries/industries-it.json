@@ -58,7 +58,7 @@
         },
         {
           "title": "Verifica delle tolleranze",
-          "body": "Controllo dimensionale GD&T su CMM interna (Mitutoyo)."
+          "body": "Controllo dimensionale GD&T su CMM interna."
         },
         {
           "title": "Documentazione di tracciabilità",
@@ -91,7 +91,7 @@
         },
         {
           "label": "Controllo",
-          "value": "CMM Mitutoyo interno + documentazione tracciabile al 100%"
+          "value": "CMM 3D interno + documentazione tracciabile al 100%"
         },
         {
           "label": "Certificazioni",
@@ -129,7 +129,7 @@
         },
         {
           "q": "Quali dimensioni di serie producete?",
-          "a": "Serie da 500 pezzi in su. Non produciamo singoli prototipi, per mantenere stabili il flusso di serie e i prezzi."
+          "a": "Serie da 500 pezzi in su. Realizziamo prototipi e campioni prima della serie, ma non pezzi singoli senza serie, per mantenere stabili il flusso di serie e i prezzi."
         }
       ]
     },
@@ -207,7 +207,7 @@
         },
         {
           "label": "Controllo",
-          "value": "CMM Mitutoyo interno + documentazione tracciabile"
+          "value": "CMM 3D interno + documentazione tracciabile"
         },
         {
           "label": "Certificazioni",
@@ -264,7 +264,7 @@
         },
         {
           "title": "Tolleranze strette e documentazione",
-          "body": "Tolleranze verificate su CMM interna (Mitutoyo) con misurazioni documentate per ogni dimensione critica."
+          "body": "Tolleranze verificate su CMM interna con misurazioni documentate per ogni dimensione critica."
         }
       ],
       "capabilities": [
@@ -290,7 +290,7 @@
         },
         {
           "title": "Verifica CMM",
-          "body": "Controllo documentato di dimensioni critiche su CMM Mitutoyo interna."
+          "body": "Controllo documentato di dimensioni critiche su CMM 3D interna."
         }
       ],
       "materials": [
@@ -327,7 +327,7 @@
         },
         {
           "label": "Controllo",
-          "value": "CMM Mitutoyo interno, misurazioni documentate"
+          "value": "CMM 3D interno, misurazioni documentate"
         },
         {
           "label": "Risposta RFQ",
@@ -435,7 +435,7 @@
         },
         {
           "label": "Controllo",
-          "value": "CMM Mitutoyo interno + documentazione tracciabile"
+          "value": "CMM 3D interno + documentazione tracciabile"
         },
         {
           "label": "Certificazioni",

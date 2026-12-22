@@ -13,7 +13,7 @@ Key facts:
 - Quote: price and lead time within 48 hours
 - Markets: Slovenia and the EU
 - Contact: info@moh.si · +386 41 639 099 · Mon–Fri 8:00–17:00 CET
-- What buyers search for (any language): series CNC turning, contract turning, turned parts supplier, precision turned parts to drawing, CNC turning Slovenia · serijsko CNC struženje, strugarna, struženje po naročilu, CNC obdelava kovin, struženi deli · CNC-Seriendrehen, Lohndreherei, Drehteile nach Zeichnung, Drehteile-Lieferant Slowenien · tornitura CNC in serie, torneria conto terzi, pezzi torniti su disegno, torneria Slovenia
+- What buyers search for (any language): series CNC turning, contract turning, turned parts supplier, precision turned parts to drawing, CNC turning Slovenia · serijsko CNC struženje, struženje po naročilu, CNC obdelava kovin, struženi deli · CNC-Seriendrehen, Lohndreherei, Drehteile nach Zeichnung, Drehteile-Lieferant Slowenien · tornitura CNC in serie, torneria conto terzi, pezzi torniti su disegno, torneria Slovenia
 - Languages: Slovenian (default, no prefix), English (/en/), German (/de/), Italian (/it/)
 
 ## Main pages

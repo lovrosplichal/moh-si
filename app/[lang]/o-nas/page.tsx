@@ -13,10 +13,10 @@ const T = {
   sl: {
     meta: {
       title: "O nas",
-      description: "MOH je strugarna iz Škofje Loke. Od leta 2016 izdelujemo CNC stružene kose v serijah za stranke v Sloveniji in po EU. 14 ljudi, 13 CNC strojev, ISO 9001 in 14001.",
+      description: "MOH d.o.o. iz Škofje Loke od leta 2016 izdeluje CNC stružene kose v serijah za stranke v Sloveniji in po EU. 14 ljudi, 13 CNC strojev, ISO 9001 in 14001.",
     },
     title: "O nas",
-    intro: "Smo MOH, strugarna iz Škofje Loke. Od leta 2016 izdelujemo stružene kose v serijah za stranke v Sloveniji in po Evropi.",
+    intro: "Smo MOH iz Škofje Loke. Od leta 2016 izdelujemo stružene kose v serijah za stranke v Sloveniji in po Evropi.",
     wordTitle: "Beseda direktorja",
     word: [
       "Vsak dan se trudimo za isto stvar: da kos pride tak, kot je na risbi, in takrat, ko smo se dogovorili. Ni vedno lahko, a če se kje zatakne, vam to povemo sami in pravočasno.",
@@ -31,9 +31,9 @@ const T = {
     ],
     howTitle: "Kako delamo",
     how: [
-      ["Serije, ki se ponavljajo", "Najbolje se znajdemo pri kosih, ki jih stranka naroča vsak mesec. Program, orodja in kontrola so pripravljeni enkrat, potem pa vsaka dobava teče enako."],
-      ["Odkrito o tem, kaj zmoremo", "Posameznih kosov in prototipov ne delamo. Če kos ni za nas, vam to povemo takoj, namesto da bi čakali na ponudbo."],
-      ["Kontrola v lastni hiši", "Kose merimo v lastni merilnici in jih dobavimo z merilnim protokolom. Sistem vodenja je certificiran po ISO 9001 in ISO 14001."],
+      ["Ista kakovost pri vsaki dobavi", "Najbolje se znajdemo pri kosih, ki jih stranka naroča vsak mesec. Program, orodja in kontrolo pripravimo enkrat, zato je vsaka naslednja dobava enaka prvi."],
+      ["Od vzorca do serije", "Preden steče serija, izdelamo prototipe in vzorce, da kos preverite in potrdite. Ko je potrjen, ga dobavljamo v serijah. Če kos ni za nas, vam to povemo takoj."],
+      ["Merilni protokol ob vsaki dobavi", "Kose merimo v lastni merilnici, tudi na 3D koordinatnem merilnem stroju DEA, in jih dobavimo z merilnim protokolom. Sistem vodenja je certificiran po ISO 9001 in ISO 14001."],
     ],
     hallTitle: "Naša hala",
   },
@@ -58,9 +58,9 @@ const T = {
     ],
     howTitle: "How we work",
     how: [
-      ["Repeat series", "We are at our best with parts the customer orders every month. Program, tools and inspection are set up once, and every delivery after that runs the same way."],
-      ["Honest about what we can do", "We do not make single pieces or prototypes. If a part is not for us, we tell you straight away instead of making you wait for a quote."],
-      ["Inspection in-house", "Parts are measured in our own inspection room and delivered with a measurement report. Our management system is certified to ISO 9001 and ISO 14001."],
+      ["The same quality every delivery", "We are at our best with parts the customer orders every month. Program, tools and inspection are set up once, so every delivery matches the first."],
+      ["From samples to series", "Before the series starts, we make prototypes and samples for you to check and approve. Once approved, we deliver the part in series. If a part is not for us, we tell you straight away."],
+      ["A measurement report with every delivery", "Parts are measured in our own inspection room, including on a DEA 3D coordinate measuring machine, and delivered with a measurement report. Our management system is certified to ISO 9001 and ISO 14001."],
     ],
     hallTitle: "Our hall",
   },
@@ -85,9 +85,9 @@ const T = {
     ],
     howTitle: "Wie wir arbeiten",
     how: [
-      ["Wiederkehrende Serien", "Am besten sind wir bei Teilen, die der Kunde jeden Monat bestellt. Programm, Werkzeuge und Prüfung werden einmal eingerichtet, danach läuft jede Lieferung gleich."],
-      ["Offen darüber, was wir können", "Einzelteile und Prototypen fertigen wir nicht. Wenn ein Teil nicht zu uns passt, sagen wir es sofort, statt Sie auf ein Angebot warten zu lassen."],
-      ["Prüfung im eigenen Haus", "Die Teile werden in unserem eigenen Messraum geprüft und mit Messprotokoll geliefert. Unser Managementsystem ist nach ISO 9001 und ISO 14001 zertifiziert."],
+      ["Gleiche Qualität bei jeder Lieferung", "Am besten sind wir bei Teilen, die der Kunde jeden Monat bestellt. Programm, Werkzeuge und Prüfung werden einmal eingerichtet, sodass jede Lieferung der ersten entspricht."],
+      ["Vom Muster zur Serie", "Bevor die Serie startet, fertigen wir Prototypen und Muster, die Sie prüfen und freigeben. Nach der Freigabe liefern wir das Teil in Serie. Passt ein Teil nicht zu uns, sagen wir es sofort."],
+      ["Messprotokoll zu jeder Lieferung", "Die Teile werden in unserem eigenen Messraum geprüft, auch auf einer DEA-3D-Koordinatenmessmaschine, und mit Messprotokoll geliefert. Unser Managementsystem ist nach ISO 9001 und ISO 14001 zertifiziert."],
     ],
     hallTitle: "Unsere Halle",
   },
@@ -112,15 +112,15 @@ const T = {
     ],
     howTitle: "Come lavoriamo",
     how: [
-      ["Serie ripetitive", "Diamo il meglio con pezzi che il cliente ordina ogni mese. Programma, utensili e controllo si preparano una volta, poi ogni consegna procede allo stesso modo."],
-      ["Chiari su ciò che sappiamo fare", "Non realizziamo pezzi singoli né prototipi. Se un pezzo non fa per noi, ve lo diciamo subito invece di farvi aspettare un'offerta."],
-      ["Controllo interno", "I pezzi vengono misurati nella nostra sala metrologica e consegnati con il rapporto di misura. Il nostro sistema di gestione è certificato ISO 9001 e ISO 14001."],
+      ["Stessa qualità a ogni consegna", "Diamo il meglio con pezzi che il cliente ordina ogni mese. Programma, utensili e controllo si preparano una volta, così ogni consegna è uguale alla prima."],
+      ["Dal campione alla serie", "Prima di avviare la serie realizziamo prototipi e campioni da verificare e approvare. Dopo l'approvazione forniamo il pezzo in serie. Se un pezzo non fa per noi, ve lo diciamo subito."],
+      ["Rapporto di misura a ogni consegna", "I pezzi vengono misurati nella nostra sala metrologica, anche su una macchina di misura 3D DEA, e consegnati con il rapporto di misura. Il nostro sistema di gestione è certificato ISO 9001 e ISO 14001."],
     ],
     hallTitle: "Il nostro capannone",
   },
 } as const;
 
-const HALL = ["/img/hala/hala-2.webp", "/img/galerija/galerija_15.webp", "/img/hala/operater.webp"];
+const HALL = ["/img/hala/hala-zgoraj-v3.webp", "/img/galerija/galerija_15.webp", "/img/hala/operater.webp"];
 
 export async function generateMetadata({
   params,
@@ -137,7 +137,7 @@ export async function generateMetadata({
     openGraph: {
       title: m.title,
       description: m.description,
-      images: [{ url: "/img/hala/hala-zgoraj-2.webp", width: 2400, height: 1800 }],
+      images: [{ url: "/img/hala/hala-zgoraj-3.webp", width: 2400, height: 1330 }],
     },
   };
 }
@@ -180,8 +180,8 @@ export default async function ONasPage({
       <PageHero
         title={t.title}
         intro={t.intro}
-        image="/img/hala/hala-zgoraj-2.webp"
-        imageAlt={imgAlt("/img/hala/hala-zgoraj-2.webp", imgDict)}
+        image="/img/hala/hala-zgoraj-3.webp"
+        imageAlt={imgAlt("/img/hala/hala-zgoraj-3.webp", imgDict)}
         position="object-[center_55%]"
       />
 

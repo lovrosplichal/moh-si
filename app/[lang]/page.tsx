@@ -24,15 +24,15 @@ import {
 
 // Four machines photographed in our own hall — the full list is on /strojni-park/.
 const MACHINE_TEASER = [
-  { src: "/img/stroji/puma-tt1300syy.webp", name: "Doosan Puma TT1300SYY" },
-  { src: "/img/stroji/lynx-2600sy.webp", name: "Doosan Lynx 2600SY" },
+  { src: "/img/stroji/puma-tt1300syy-c.webp", name: "Doosan Puma TT1300SYY" },
+  { src: "/img/stroji/lynx-2600sy-c.webp", name: "Doosan Lynx 2600SY" },
   { src: "/img/stroji/puma-dnt2600.webp", name: "Doosan Puma DNT 2600" },
-  { src: "/img/stroji/puma-tt1500sy.webp", name: "Doosan Puma TT1500SY" },
+  { src: "/img/stroji/puma-tt1500sy-c.webp", name: "Doosan Puma TT1500SY" },
 ];
 
 // Only photos taken in our own shop.
 const GALLERY = [
-  { src: "/img/galerija/galerija_2.webp", className: "col-span-2 row-span-2" },
+  { src: "/img/hala/hala-zgoraj-3.webp", className: "col-span-2 row-span-2" },
   { src: "/img/galerija/galerija_9.webp", className: "" },
   { src: "/img/galerija/galerija_12.webp", className: "" },
   { src: "/img/galerija/galerija_16.webp", className: "" },
@@ -206,8 +206,8 @@ export default async function HomePage({
       {/* Full-bleed shop photo */}
       <section className="relative h-[42vh] min-h-[260px] overflow-hidden bg-slate-900 sm:h-[72vh] sm:min-h-[420px]">
         <Image
-          src="/img/hala/hala-zgoraj-v2.webp"
-          alt={imgAlt("/img/hala/hala-zgoraj-v2.webp", imgDict)}
+          src="/img/hala/hala-zgoraj-v3.webp"
+          alt={imgAlt("/img/hala/hala-zgoraj-v3.webp", imgDict)}
           fill
           quality={85}
           sizes="100vw"
@@ -373,10 +373,10 @@ export default async function HomePage({
 }
 
 const WHO: Record<string, { sub: string; cta: string }> = {
-  sl: { sub: "Strugarna iz Škofje Loke, ki dela serije.", cta: "Spoznaj nas" },
-  en: { sub: "A turning shop in Škofja Loka that makes series.", cta: "About us" },
-  de: { sub: "Eine Dreherei in Škofja Loka, die Serien fertigt.", cta: "Über uns" },
-  it: { sub: "Un'officina di tornitura a Škofja Loka che produce in serie.", cta: "Chi siamo" },
+  sl: { sub: "Serijsko CNC struženje iz Škofje Loke.", cta: "Spoznaj nas" },
+  en: { sub: "Series CNC turning from Škofja Loka.", cta: "About us" },
+  de: { sub: "CNC-Seriendrehen aus Škofja Loka.", cta: "Über uns" },
+  it: { sub: "Tornitura CNC in serie da Škofja Loka.", cta: "Chi siamo" },
 };
 
 const WHY: Record<string, { ghost: string; title: string; intro: string; items: [string, string][] }> = {
@@ -384,51 +384,51 @@ const WHY: Record<string, { ghost: string; title: string; intro: string; items: 
     ghost: "ZAKAJ MOH", title: "Zakaj MOH",
     intro: "Ne obljubljamo vsega. Obljubimo tisto, kar zmoremo, in to držimo.",
     items: [
-      ["Serije, ki se ponavljajo", "Program, orodja in kontrola so pripravljeni enkrat, potem vsaka dobava teče enako."],
-      ["Odkrito o tem, kaj zmoremo", "Posameznih kosov in prototipov ne delamo. Če kos ni za nas, vam to povemo takoj."],
-      ["Kontrola v lastni hiši", "Kose merimo v lastni merilnici in jih dobavimo z merilnim protokolom."],
+      ["Ista kakovost pri vsaki dobavi", "Program, orodja in kontrolo pripravimo enkrat, zato je vsaka naslednja dobava enaka prvi."],
+      ["Od vzorca do serije", "Pred serijo izdelamo prototipe in vzorce, da kos potrdite. Potem ga dobavljamo v serijah."],
+      ["Merilni protokol ob vsaki dobavi", "Kose merimo na 3D merilnem stroju DEA in jih dobavimo z merilnim protokolom."],
     ],
   },
   en: {
     ghost: "WHY MOH", title: "Why MOH",
     intro: "We don't promise everything. We promise what we can do, and we keep to it.",
     items: [
-      ["Repeat series", "Programme, tooling and inspection are set up once; after that every delivery runs the same way."],
-      ["Honest about what we do", "We don't make single parts or prototypes. If a part isn't for us, we tell you straight away."],
-      ["Inspection in-house", "We measure parts in our own measuring room and deliver them with an inspection report."],
+      ["The same quality every delivery", "Programme, tooling and inspection are set up once, so every delivery matches the first."],
+      ["From samples to series", "Before the series we make prototypes and samples for your approval, then deliver the part in series."],
+      ["A measurement report with every delivery", "We measure parts on a DEA 3D CMM and deliver them with a measurement report."],
     ],
   },
   de: {
     ghost: "WARUM MOH", title: "Warum MOH",
     intro: "Wir versprechen nicht alles. Wir versprechen, was wir können – und halten es.",
     items: [
-      ["Wiederkehrende Serien", "Programm, Werkzeuge und Prüfung werden einmal eingerichtet, danach läuft jede Lieferung gleich."],
-      ["Offen darüber, was wir können", "Einzelteile und Prototypen fertigen wir nicht. Passt ein Teil nicht zu uns, sagen wir es sofort."],
-      ["Prüfung im eigenen Haus", "Wir messen die Teile in unserem eigenen Messraum und liefern sie mit Messprotokoll."],
+      ["Gleiche Qualität bei jeder Lieferung", "Programm, Werkzeuge und Prüfung werden einmal eingerichtet, sodass jede Lieferung der ersten entspricht."],
+      ["Vom Muster zur Serie", "Vor der Serie fertigen wir Prototypen und Muster zur Freigabe, danach liefern wir das Teil in Serie."],
+      ["Messprotokoll zu jeder Lieferung", "Wir messen die Teile auf einer DEA-3D-Koordinatenmessmaschine und liefern sie mit Messprotokoll."],
     ],
   },
   it: {
     ghost: "PERCHÉ MOH", title: "Perché MOH",
     intro: "Non promettiamo tutto. Promettiamo ciò che sappiamo fare, e lo manteniamo.",
     items: [
-      ["Serie ripetitive", "Programma, utensili e controllo si preparano una volta; poi ogni consegna procede allo stesso modo."],
-      ["Chiari su ciò che facciamo", "Non realizziamo pezzi singoli né prototipi. Se un pezzo non fa per noi, ve lo diciamo subito."],
-      ["Controllo interno", "Misuriamo i pezzi nella nostra sala metrologica e li consegniamo con il rapporto di misura."],
+      ["Stessa qualità a ogni consegna", "Programma, utensili e controllo si preparano una volta, così ogni consegna è uguale alla prima."],
+      ["Dal campione alla serie", "Prima della serie realizziamo prototipi e campioni da approvare, poi forniamo il pezzo in serie."],
+      ["Rapporto di misura a ogni consegna", "Misuriamo i pezzi su una macchina di misura 3D DEA e li consegniamo con il rapporto di misura."],
     ],
   },
 };
 
 // Written so that the words buyers actually search for appear naturally:
-// strugarna, struženje po naročilu, CNC obdelava kovin / contract turning /
+// struženje po naročilu, CNC obdelava kovin / contract turning /
 // Lohndreherei, Drehteile nach Zeichnung / torneria conto terzi.
 const HOME_FAQ: Record<string, { title: string; items: { q: string; a: string }[] }> = {
   sl: {
     title: "Pogosta vprašanja",
     items: [
-      { q: "Kaj izdeluje MOH?", a: "MOH je strugarna iz Škofje Loke. Izdelujemo CNC stružene kose po risbi kupca — puše, gredi, zatiče, osi, distančnike, priključke in matice — v serijah od 500 do 300.000 kosov na leto. Smo dobavitelj za serijsko struženje po naročilu za stranke v Sloveniji in po EU." },
+      { q: "Kaj izdeluje MOH?", a: "MOH d.o.o. iz Škofje Loke je specializiran za serijsko CNC struženje. Izdelujemo CNC stružene kose po risbi kupca — puše, gredi, zatiče, osi, distančnike, priključke in matice — v serijah od 500 do 300.000 kosov na leto. Smo dobavitelj za serijsko struženje po naročilu za stranke v Sloveniji in po EU." },
       { q: "Iz katerih materialov stružite?", a: "Jeklo, nerjavno jeklo (inox), medenina, aluminij in titan. S palice obdelamo kose do Ø82 mm, v vpenjalni glavi do Ø220 mm. Dvovretenske stružnice z Y-osjo in gnanimi orodji kos dokončajo v eni vpetosti." },
       { q: "Kako hitro dobim ponudbo za CNC struženje?", a: "Pošljite risbo (PDF ali STEP) in pričakovano letno količino na info@moh.si ali prek obrazca na strani Kontakt. Ceno in rok dobite v 48 urah." },
-      { q: "Ali izdelujete posamezne kose ali prototipe?", a: "Ne. Specializirani smo za serijsko CNC obdelavo kovin — kose, ki se ponavljajo. Če kos ni za nas, vam to povemo takoj." },
+      { q: "Ali izdelate tudi prototipe in vzorce?", a: "Da. Pred serijo izdelamo prototipe in vzorce, da kos preverite in potrdite, potem ga dobavljamo v serijah. Posameznih kosov brez serije ne delamo." },
       { q: "Ali ste certificirani?", a: "Da, po ISO 9001 in ISO 14001 (SIQ). Kose merimo v lastni merilnici in jih dobavimo z merilnim protokolom in certifikatom materiala." },
     ],
   },
@@ -438,7 +438,7 @@ const HOME_FAQ: Record<string, { title: string; items: { q: string; a: string }[
       { q: "What does MOH make?", a: "MOH is a CNC turning company in Škofja Loka, Slovenia. We make precision turned parts to the customer's drawing — bushings, shafts, pins, axles, spacers, fittings and nuts — in series from 500 to 300,000 parts a year. We work as a contract turning supplier for customers in Slovenia and across the EU." },
       { q: "Which materials do you turn?", a: "Steel, stainless steel, brass, aluminium and titanium. Bar-fed up to Ø82 mm, chuck work up to Ø220 mm. Twin-spindle lathes with Y-axis and live tooling finish the part in a single setup." },
       { q: "How fast do I get a quote for turned parts?", a: "Send the drawing (PDF or STEP) and the expected annual quantity to info@moh.si or through the contact form. You get price and lead time within 48 hours." },
-      { q: "Do you make single parts or prototypes?", a: "No. We specialise in series CNC turning — parts that are ordered again and again. If a part isn't for us, we tell you straight away." },
+      { q: "Do you make prototypes and samples?", a: "Yes. Before the series we make prototypes and samples for you to check and approve, then we deliver the part in series. We don't make one-off parts without a series behind them." },
       { q: "Are you certified?", a: "Yes, ISO 9001 and ISO 14001 (SIQ). Parts are measured in our own measuring room and delivered with an inspection report and material certificate." },
     ],
   },
@@ -448,7 +448,7 @@ const HOME_FAQ: Record<string, { title: string; items: { q: string; a: string }[
       { q: "Was fertigt MOH?", a: "MOH ist eine Lohndreherei in Škofja Loka, Slowenien. Wir fertigen CNC-Drehteile nach Zeichnung — Buchsen, Wellen, Stifte, Achsen, Distanzstücke, Anschlussteile und Muttern — in Serien von 500 bis 300.000 Teilen pro Jahr, als Drehteile-Lieferant für Kunden in Slowenien und der EU." },
       { q: "Welche Werkstoffe drehen Sie?", a: "Stahl, Edelstahl, Messing, Aluminium und Titan. Von der Stange bis Ø82 mm, im Futter bis Ø220 mm. Doppelspindel-Drehmaschinen mit Y-Achse und angetriebenen Werkzeugen bearbeiten das Teil in einer Aufspannung fertig." },
       { q: "Wie schnell bekomme ich ein Angebot für Drehteile?", a: "Senden Sie die Zeichnung (PDF oder STEP) und die erwartete Jahresmenge an info@moh.si oder über das Kontaktformular. Preis und Liefertermin erhalten Sie innerhalb von 48 Stunden." },
-      { q: "Fertigen Sie Einzelteile oder Prototypen?", a: "Nein. Wir sind auf CNC-Seriendrehen spezialisiert — Teile, die regelmäßig nachbestellt werden. Passt ein Teil nicht zu uns, sagen wir es sofort." },
+      { q: "Fertigen Sie Prototypen und Muster?", a: "Ja. Vor der Serie fertigen wir Prototypen und Muster zur Prüfung und Freigabe, danach liefern wir das Teil in Serie. Einzelteile ohne Folgeserie fertigen wir nicht." },
       { q: "Sind Sie zertifiziert?", a: "Ja, nach ISO 9001 und ISO 14001 (SIQ). Die Teile werden in unserem eigenen Messraum geprüft und mit Messprotokoll und Materialzeugnis geliefert." },
     ],
   },
@@ -458,7 +458,7 @@ const HOME_FAQ: Record<string, { title: string; items: { q: string; a: string }[
       { q: "Cosa produce MOH?", a: "MOH è una torneria conto terzi a Škofja Loka, in Slovenia. Produciamo pezzi torniti CNC su disegno del cliente — boccole, alberi, perni, assi, distanziali, raccordi e dadi — in serie da 500 a 300.000 pezzi all'anno, per clienti in Slovenia e in tutta l'UE." },
       { q: "Quali materiali tornite?", a: "Acciaio, acciaio inox, ottone, alluminio e titanio. Da barra fino a Ø82 mm, in autocentrante fino a Ø220 mm. Torni bimandrino con asse Y e utensili motorizzati finiscono il pezzo in un solo piazzamento." },
       { q: "In quanto tempo ricevo un'offerta per pezzi torniti?", a: "Inviate il disegno (PDF o STEP) e la quantità annua prevista a info@moh.si o tramite il modulo di contatto. Prezzo e tempi di consegna entro 48 ore." },
-      { q: "Realizzate pezzi singoli o prototipi?", a: "No. Siamo specializzati nella tornitura CNC in serie — pezzi che si riordinano regolarmente. Se un pezzo non fa per noi, ve lo diciamo subito." },
+      { q: "Realizzate prototipi e campioni?", a: "Sì. Prima della serie realizziamo prototipi e campioni da verificare e approvare, poi forniamo il pezzo in serie. Non realizziamo pezzi singoli senza una serie." },
       { q: "Siete certificati?", a: "Sì, ISO 9001 e ISO 14001 (SIQ). I pezzi vengono misurati nella nostra sala metrologica e consegnati con rapporto di misura e certificato del materiale." },
     ],
   },

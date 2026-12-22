@@ -100,7 +100,7 @@
         },
         {
           "title": "CONTROLLO QUALITÀ",
-          "body": "Controllo CMM interno con strumentazione Mitutoyo e tracciabilità documentata per ogni lotto."
+          "body": "Controllo CMM interno su macchina di misura 3D DEA e tracciabilità documentata per ogni lotto."
         }
       ]
     },
@@ -118,7 +118,7 @@
         },
         {
           "title": "Qualità certificata",
-          "body": "Controllo CMM Mitutoyo, ISO 9001 e 14001."
+          "body": "Controllo CMM 3D, ISO 9001 e 14001."
         }
       ]
     },
@@ -280,7 +280,7 @@
       "intro": "Indipendentemente dal settore — il nostro processo, le certificazioni e i tempi di risposta restano gli stessi.",
       "items": [
         "Serie da 500 pezzi in su",
-        "CMM Mitutoyo interno",
+        "CMM 3D interno",
         "ISO 9001 + 14001",
         "Slovenia e UE",
         "Risposta RFQ entro 48 h"
@@ -295,7 +295,7 @@
     "hero": {
       "eyebrow": "Servizi",
       "title": "Tornitura CNC e produzione in serie",
-      "intro": "Siamo specializzati nella tornitura CNC di precisione di pezzi complessi e nella produzione in serie da 500 pezzi in su. Pezzi singoli e prototipi non rientrano nel nostro focus."
+      "intro": "Siamo specializzati nella tornitura CNC di precisione di pezzi complessi e nella produzione in serie da 500 pezzi in su. Prototipi e campioni li realizziamo prima della serie, pezzi singoli senza serie no."
     },
     "capabilities": [
       {
@@ -339,7 +339,7 @@
         "body": "Valutazione tecnica di ogni RFQ, scelta della tecnologia e controllo documentato — dal lancio della serie alla consegna.",
         "points": [
           "Feedback DFM",
-          "Controllo CMM interno con strumentazione Mitutoyo",
+          "Controllo CMM interno su macchina di misura 3D DEA",
           "Documentazione di tracciabilità"
         ]
       },
@@ -407,7 +407,7 @@
         },
         {
           "label": "Controllo qualità",
-          "value": "CMM interno (Mitutoyo) · documentazione tracciabile al 100%"
+          "value": "CMM interno · documentazione tracciabile al 100%"
         },
         {
           "label": "Certificazioni di sistema",
@@ -431,7 +431,7 @@
       "items": [
         {
           "q": "Qual è la dimensione minima della serie?",
-          "a": "Siamo specializzati in serie da 500 pezzi in su. Pezzi singoli e prototipi non rientrano nel nostro focus, per mantenere flusso stabile e prezzi competitivi."
+          "a": "Siamo specializzati in serie da 500 pezzi in su. Prima della serie realizziamo anche prototipi e campioni da approvare. Pezzi singoli senza serie non li facciamo, per mantenere flusso stabile e prezzi competitivi."
         },
         {
           "q": "Gestite la documentazione PPAP?",
@@ -541,7 +541,7 @@
         },
         {
           "q": "Quali misurazioni e documentazione fornite?",
-          "a": "Controllo dimensionale su CMM Mitutoyo, con protocolli di misura, certificati di materiale e documentazione a livello PPAP per lotto su richiesta."
+          "a": "Controllo dimensionale su CMM 3D, con protocolli di misura, certificati di materiale e documentazione a livello PPAP per lotto su richiesta."
         },
         {
           "q": "Come garantite la tracciabilità lungo una serie?",

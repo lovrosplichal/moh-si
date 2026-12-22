@@ -36,17 +36,17 @@ const MACHINES: {
 // Photos taken in our own hall.
 const HALL = [
   "/img/stroji/vrsta-strojev.webp",
-  "/img/stroji/puma-tt1300syy.webp",
-  "/img/stroji/lynx-2600sy.webp",
+  "/img/stroji/puma-tt1300syy-c.webp",
+  "/img/stroji/lynx-2600sy-c.webp",
   "/img/stroji/puma-dnt2600.webp",
   "/img/stroji/brother-speedio.webp",
   "/img/stroji/notranjost-struznice.webp",
   "/img/stroji/spinner-tc300.webp",
-  "/img/stroji/puma-tt1500sy.webp",
+  "/img/stroji/puma-tt1500sy-c.webp",
 ];
 
 const MEASURING = [
-  { name: "Mitutoyo 3D CMM", src: "/img/stroji/katalog/mitutoyo-cmm.webp", key: "cmm" },
+  { name: "DEA Scirocco", src: "/img/stroji/dea-scirocco-cmm.webp", key: "cmm" },
   { name: "Mitutoyo SJ-210", src: "/img/stroji/katalog/mitutoyo-sj210.webp", key: "rough" },
   { name: "Mitutoyo PJ-3000", src: "/img/stroji/katalog/mitutoyo-pj3000.webp", key: "proj" },
 ] as const;
@@ -57,7 +57,7 @@ const T = {
     makerNote: "Slike strojev so slike proizvajalcev.",
     hallTitle: "Iz naše hale",
     title: "Strojni park",
-    intro: "Trinajst CNC strojev v naši hali v Škofji Loki. Večinoma so to Doosanove stružnice, ki delajo iste družine kosov, zato lahko en kos teče na več strojih hkrati.",
+    intro: "Trinajst CNC strojev v naši hali v Škofji Loki. Več strojev dela iste družine kosov, zato lahko en kos teče na več strojih hkrati.",
     meta: "Strojni park MOH: 13 CNC strojev, dvovretenske stružnice Doosan z Y-osjo, Ø82 mm s palice, Ø220 mm v vpenjalni glavi.",
     leadTitle: "Stroji, na katerih nastajajo vaši kosi",
     lead: [
@@ -81,7 +81,7 @@ const T = {
     makerNote: "Machine pictures are the manufacturers' images.",
     hallTitle: "From our hall",
     title: "Machine park",
-    intro: "Thirteen CNC machines in our hall in Škofja Loka. Most of them are Doosan lathes that run the same families of parts, so one part can run on several machines at once.",
+    intro: "Thirteen CNC machines in our hall in Škofja Loka. Several machines run the same families of parts, so one part can run on several machines at once.",
     meta: "MOH machine park: 13 CNC machines, Doosan twin-spindle lathes with Y-axis, Ø82 mm bar-fed, Ø220 mm chuck work.",
     leadTitle: "The machines your parts are made on",
     lead: [
@@ -105,7 +105,7 @@ const T = {
     makerNote: "Die Maschinenbilder sind Herstellerbilder.",
     hallTitle: "Aus unserer Halle",
     title: "Maschinenpark",
-    intro: "Dreizehn CNC-Maschinen in unserer Halle in Škofja Loka. Die meisten sind Doosan-Drehmaschinen für dieselben Teilefamilien – ein Teil kann also auf mehreren Maschinen gleichzeitig laufen.",
+    intro: "Dreizehn CNC-Maschinen in unserer Halle in Škofja Loka. Mehrere Maschinen bearbeiten dieselben Teilefamilien – ein Teil kann also auf mehreren Maschinen gleichzeitig laufen.",
     meta: "Maschinenpark MOH: 13 CNC-Maschinen, Doosan-Doppelspindel-Drehmaschinen mit Y-Achse, Ø82 mm von der Stange, Ø220 mm im Futter.",
     leadTitle: "Die Maschinen, auf denen Ihre Teile entstehen",
     lead: [
@@ -129,7 +129,7 @@ const T = {
     makerNote: "Le immagini delle macchine sono dei produttori.",
     hallTitle: "Dal nostro capannone",
     title: "Parco macchine",
-    intro: "Tredici macchine CNC nel nostro capannone a Škofja Loka. Sono per lo più torni Doosan che lavorano le stesse famiglie di pezzi, così un pezzo può girare su più macchine contemporaneamente.",
+    intro: "Tredici macchine CNC nel nostro capannone a Škofja Loka. Più macchine lavorano le stesse famiglie di pezzi, così un pezzo può girare su più macchine contemporaneamente.",
     meta: "Parco macchine MOH: 13 macchine CNC, torni bimandrino Doosan con asse Y, Ø82 mm da barra, Ø220 mm in autocentrante.",
     leadTitle: "Le macchine su cui nascono i vostri pezzi",
     lead: [
@@ -165,7 +165,7 @@ export async function generateMetadata({
     openGraph: {
       title: t.title,
       description: t.meta,
-      images: [{ url: "/img/hala/hala-zgoraj-v2.webp", width: 2400, height: 1800 }],
+      images: [{ url: "/img/hala/hala-zgoraj-v3.webp", width: 2400, height: 1150 }],
     },
   };
 }
@@ -194,7 +194,7 @@ export default async function StrojniParkPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema(lang, crumbs)) }}
       />
       <Breadcrumbs lang={lang} items={crumbs} />
-      <PageHero title={t.title} intro={t.intro} image="/img/hala/hala-zgoraj-v2.webp" />
+      <PageHero title={t.title} intro={t.intro} image="/img/hala/hala-zgoraj-v3.webp" />
 
       <section>
         <Container className="py-20 sm:py-24">

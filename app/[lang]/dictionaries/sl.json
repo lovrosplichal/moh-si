@@ -100,7 +100,7 @@
         },
         {
           "title": "KONTROLA KAKOVOSTI",
-          "body": "Lastna CMM kontrola z Mitutoyo merilno opremo in dokumentirana sledljivost za vsako serijo."
+          "body": "Lastna CMM kontrola na 3D merilnem stroju DEA in dokumentirana sledljivost za vsako serijo."
         }
       ]
     },
@@ -118,7 +118,7 @@
         },
         {
           "title": "Certificirana kakovost",
-          "body": "Mitutoyo CMM kontrola, ISO 9001 in 14001."
+          "body": "3D CMM kontrola, ISO 9001 in 14001."
         }
       ]
     },
@@ -280,7 +280,7 @@
       "intro": "Ne glede na sektor — naš proces, certifikati in odzivni časi so isti.",
       "items": [
         "Od 500 kosov navzgor",
-        "Lastna CMM Mitutoyo",
+        "Lastna 3D CMM",
         "ISO 9001 + 14001",
         "Slovenija in EU",
         "Odziv na RFQ v 48 h"
@@ -295,7 +295,7 @@
     "hero": {
       "eyebrow": "Storitve",
       "title": "CNC struženje in serijska proizvodnja",
-      "intro": "Specializirani smo za precizno CNC struženje kompleksnih kosov in serijsko proizvodnjo od 500 kosov naprej. Posameznih kosov in prototipov ne izdelujemo — to ni naš fokus."
+      "intro": "Specializirani smo za precizno CNC struženje kompleksnih kosov in serijsko proizvodnjo od 500 kosov naprej. Prototipe in vzorce izdelamo pred serijo, posameznih kosov brez serije pa ne."
     },
     "capabilities": [
       {
@@ -339,7 +339,7 @@
         "body": "Tehnično ovrednotenje vsakega RFQ, izbira tehnologije in dokumentirana kontrola — od zagona serije do dobave.",
         "points": [
           "DFM povratne informacije",
-          "Lastna CMM kontrola z Mitutoyo opremo",
+          "Lastna CMM kontrola na 3D merilnem stroju DEA",
           "Dokumentacija sledljivosti"
         ]
       },
@@ -407,7 +407,7 @@
         },
         {
           "label": "Kontrola kakovosti",
-          "value": "Lastna CMM (Mitutoyo) · 100 % sledljiva dokumentacija"
+          "value": "Lastna CMM · 100 % sledljiva dokumentacija"
         },
         {
           "label": "Certifikati sistema",
@@ -431,7 +431,7 @@
       "items": [
         {
           "q": "Kakšna je najmanjša velikost serije, ki jo izdelujete?",
-          "a": "Specializirani smo za serije od 500 kosov navzgor. Posameznih kosov in prototipov ne izdelujemo — to ni naš fokus, da ohranimo stabilno serijsko pretočnost in konkurenčne cene."
+          "a": "Specializirani smo za serije od 500 kosov navzgor. Pred serijo izdelamo tudi prototipe in vzorce za potrditev. Posameznih kosov brez serije ne delamo, da ohranimo stabilno serijsko pretočnost in konkurenčne cene."
         },
         {
           "q": "Imate izkušnje s PPAP dokumentacijo?",
@@ -541,7 +541,7 @@
         },
         {
           "q": "Kakšne meritve in dokumentacijo zagotavljate?",
-          "a": "Dimenzijska kontrola na merilni napravi Mitutoyo CMM, z meritvenimi protokoli, materialnimi certifikati in dokumentacijo na nivoju PPAP po seriji na zahtevo."
+          "a": "Dimenzijska kontrola na 3D koordinatnem merilnem stroju DEA, z meritvenimi protokoli, materialnimi certifikati in dokumentacijo na nivoju PPAP po seriji na zahtevo."
         },
         {
           "q": "Kako zagotavljate sledljivost skozi serijo?",

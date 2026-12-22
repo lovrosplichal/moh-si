@@ -42,7 +42,7 @@
   "work": {
     "label": "What we do",
     "title": "Turned parts in recurring series.",
-    "body": "We are not a one-off job shop. Our production is set up for parts that customers order every month or every week — same program, same tooling, same inspection, so the ten-thousandth part matches the first.",
+    "body": "We start a part with prototypes or samples, then make it in series. Our production is set up for parts that customers order every month or every week — same program, same tooling, same inspection, so the ten-thousandth part matches the first.",
     "rows": [
       {
         "k": "Typical parts",
@@ -72,7 +72,7 @@
   },
   "machines": {
     "label": "Machine park",
-    "title": "Thirteen machines, mostly Doosan.",
+    "title": "Thirteen CNC machines.",
     "body": "Several twin-spindle and Y-axis lathes run the same part families, so one part can run on more than one machine at a time.",
     "cols": {
       "code": "Code",
