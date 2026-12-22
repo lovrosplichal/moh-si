@@ -39,7 +39,6 @@
   "galerija_16": "Kontrola mere obdelanega kosa z digitalnim merilom",
   "operater": "Operater ob CNC stroju s kolaborativnim robotom",
   "spinner-tc300": "Stružnica Spinner TC300 z robotom za nalaganje kosov",
-  "vrsta-strojev": "Vrsta Doosanovih CNC stružnic v hali MOH v Škofji Loki",
   "dea-scirocco-cmm": "3D koordinatni merilni stroj DEA Scirocco v merilnici MOH",
   "hala-zgoraj-v3": "Pogled od zgoraj na proizvodno halo MOH v Škofji Loki s CNC stružnicami ob osrednjem prehodu",
   "hala-zgoraj-3": "Proizvodna hala MOH od zgoraj: CNC stružnice z avtomatizacijo in pralni stroj",
@@ -49,5 +48,6 @@
   "lynx-2600sy-c": "Doosan Lynx 2600SY v proizvodnji MOH",
   "puma-tt1300syy": "Doosan Puma TT1300SYY v proizvodnji MOH",
   "puma-tt1500sy": "Doosan Puma TT1500SY v proizvodnji MOH",
-  "lynx-2600sy": "Doosan Lynx 2600SY v proizvodnji MOH"
+  "lynx-2600sy": "Doosan Lynx 2600SY v proizvodnji MOH",
+  "vrsta-strojev-c": "Vrsta Doosanovih CNC stružnic v hali MOH v Škofji Loki"
 }

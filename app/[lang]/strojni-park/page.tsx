@@ -35,7 +35,7 @@ const MACHINES: {
 
 // Photos taken in our own hall.
 const HALL = [
-  "/img/stroji/vrsta-strojev.webp",
+  "/img/stroji/vrsta-strojev-c.webp",
   "/img/stroji/puma-tt1300syy-c.webp",
   "/img/stroji/lynx-2600sy-c.webp",
   "/img/stroji/puma-dnt2600.webp",
@@ -217,8 +217,8 @@ export default async function StrojniParkPage({
             </div>
             <div className="mx-auto w-full max-w-md">
               <PhotoFrame
-                src="/img/stroji/vrsta-strojev.webp"
-                alt={imgAlt("/img/stroji/vrsta-strojev.webp", imgDict)}
+                src="/img/stroji/vrsta-strojev-c.webp"
+                alt={imgAlt("/img/stroji/vrsta-strojev-c.webp", imgDict)}
                 aspect="aspect-[4/5]"
                 sizes="(min-width: 1024px) 28rem, 100vw"
               />

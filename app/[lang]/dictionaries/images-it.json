@@ -39,7 +39,6 @@
   "galerija_16": "Controllo di una quota di un pezzo lavorato con un calibro digitale",
   "operater": "Operatore a una macchina CNC con robot collaborativo",
   "spinner-tc300": "Tornio Spinner TC300 con robot per il carico dei pezzi",
-  "vrsta-strojev": "Fila di torni CNC Doosan nel capannone MOH a Škofja Loka",
   "dea-scirocco-cmm": "Macchina di misura a coordinate 3D DEA Scirocco nella sala metrologica MOH",
   "hala-zgoraj-v3": "Vista dall’alto del capannone produttivo MOH a Škofja Loka con torni CNC lungo il corridoio centrale",
   "hala-zgoraj-3": "Capannone MOH dall’alto: torni CNC automatizzati e lavatrice per pezzi",
@@ -49,5 +48,6 @@
   "lynx-2600sy-c": "Doosan Lynx 2600SY in MOH",
   "puma-tt1300syy": "Doosan Puma TT1300SYY in MOH",
   "puma-tt1500sy": "Doosan Puma TT1500SY in MOH",
-  "lynx-2600sy": "Doosan Lynx 2600SY in MOH"
+  "lynx-2600sy": "Doosan Lynx 2600SY in MOH",
+  "vrsta-strojev-c": "Fila di torni CNC Doosan nel capannone MOH a Škofja Loka"
 }

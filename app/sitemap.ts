@@ -31,7 +31,7 @@ const ROUTES: Entry[] = [
     key: "machines",
     priority: 0.8,
     freq: "monthly",
-    images: ["vrsta-strojev", "puma-tt1300syy", "lynx-2600sy", "spinner-tc300", "brother-speedio"].map(
+    images: ["vrsta-strojev-c", "puma-tt1300syy-c", "lynx-2600sy-c", "spinner-tc300", "brother-speedio"].map(
       (n) => `${BASE_URL}/img/stroji/${n}.webp`
     ),
   },
