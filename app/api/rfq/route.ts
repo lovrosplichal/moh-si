@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import nodemailer from "nodemailer";
 import { Resend } from "resend";
 
 const MAX_FILE_SIZE = 10 * 1024 * 1024; // 10 MB per file
@@ -25,8 +26,11 @@ function row(label: string, value: string) {
 }
 
 export async function POST(request: Request) {
+  // Preferred: our own mail server (SMTP_URL, same account as supplier.moh.si).
+  // Resend stays as a fallback for older setups.
+  const smtpUrl = process.env.SMTP_URL;
   const apiKey = process.env.RESEND_API_KEY;
-  if (!apiKey) {
+  if (!smtpUrl && !apiKey) {
     return NextResponse.json(
       { error: "Email service ni nastavljen. Pošljite povpraševanje neposredno na info@moh.si." },
       { status: 503 }
@@ -134,9 +138,32 @@ export async function POST(request: Request) {
     .filter(Boolean)
     .join("\n");
 
+  const to = process.env.RFQ_TO || process.env.RESEND_TO || "info@moh.si";
+
+  if (smtpUrl) {
+    try {
+      const transport = nodemailer.createTransport(smtpUrl);
+      await transport.sendMail({
+        from: process.env.RFQ_FROM || "moh.si povpraševanje <suppliers@moh.si>",
+        to,
+        replyTo: email,
+        subject,
+        html,
+        text,
+        attachments,
+      });
+      return NextResponse.json({ ok: true });
+    } catch (err) {
+      console.error("RFQ SMTP send failed:", err);
+      return NextResponse.json(
+        { error: "Pošiljanje ni uspelo. Poskusite kasneje ali pišite na info@moh.si." },
+        { status: 502 }
+      );
+    }
+  }
+
   const resend = new Resend(apiKey);
   const from = process.env.RESEND_FROM || "RFQ <onboarding@resend.dev>";
-  const to = process.env.RESEND_TO || "info@moh.si";
 
   try {
     const result = await resend.emails.send({
