@@ -131,7 +131,7 @@ export function Header({ lang, dict }: { lang: string; dict: HeaderDict }) {
             <Link
               href={localizedPath(lang, "contact")}
               onClick={() => setOpen(false)}
-              className="mt-2 bg-foreground px-3 py-2 text-center text-sm font-medium text-background"
+              className="mt-2 bg-brand px-3 py-3 text-center text-sm font-semibold text-white"
             >
               {dict.cta.sendRfq}
             </Link>

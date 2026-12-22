@@ -206,10 +206,10 @@ export default async function StrojniParkPage({
                   {p}
                 </p>
               ))}
-              <dl className="mt-10 grid grid-cols-3 gap-4">
+              <dl className="mt-10 grid grid-cols-3 gap-3 sm:gap-4">
                 {t.facts.map(([v, l]) => (
-                  <div key={l} className="border-l-4 border-brand pl-4">
-                    <dd className="text-2xl font-bold sm:text-3xl">{v}</dd>
+                  <div key={l} className="border-l-4 border-brand pl-3 sm:pl-4">
+                    <dd className="whitespace-nowrap text-xl font-bold sm:text-3xl">{v}</dd>
                     <dt className="mt-1 text-sm text-muted">{l}</dt>
                   </div>
                 ))}
@@ -230,7 +230,7 @@ export default async function StrojniParkPage({
       <section className="bg-surface">
         <Container className="py-20 sm:py-24">
           <Title center>{t.listTitle}</Title>
-          <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-14 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
             {MACHINES.map((m) => (
               <li key={m.code} className="flex flex-col bg-background">
                 <div className="relative aspect-[4/3] overflow-hidden bg-white">
@@ -238,16 +238,16 @@ export default async function StrojniParkPage({
                     src={m.src}
                     alt={`${m.name} — ${h.machines.types[m.type]}, ${t.altSuffix}`}
                     fill
-                    sizes="(min-width: 1024px) 22rem, (min-width: 640px) 50vw, 100vw"
+                    sizes="(min-width: 1024px) 22rem, 50vw"
                     className="object-contain"
                   />
                 </div>
-                <div className="flex flex-1 flex-col border-t-4 border-brand p-5">
-                  <h3 className="text-lg font-bold">
-                    {m.count && m.count > 1 && <span className="mr-2 inline-block bg-brand px-2 py-0.5 text-sm text-white">{m.count} ×</span>}
+                <div className="flex flex-1 flex-col border-t-4 border-brand p-3 sm:p-5">
+                  <h3 className="text-sm font-bold sm:text-lg">
+                    {m.count && m.count > 1 && <span className="mr-2 inline-block bg-brand px-1.5 py-0.5 text-xs text-white sm:px-2 sm:text-sm">{m.count} ×</span>}
                     {m.name}
                   </h3>
-                  <p className="mt-1 text-sm text-muted">{h.machines.types[m.type]}</p>
+                  <p className="mt-1 text-xs text-muted sm:text-sm">{h.machines.types[m.type]}</p>
                 </div>
               </li>
             ))}
