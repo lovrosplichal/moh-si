@@ -18,8 +18,8 @@ const T = {
     intro: "Smo MOH, strugarna iz Škofje Loke. Od leta 2016 izdelujemo stružene kose v serijah za stranke v Sloveniji in po Evropi.",
     wordTitle: "Beseda direktorja",
     word: [
-      "MOH sem začel z mislijo, da mora biti dober kos predvsem ponovljiv. Prvi kos je lahko narediti, težje je narediti deset tisoč enakih. Na tem gradimo še danes.",
-      "Nismo največji in to tudi ni naš cilj. Želimo biti dobavitelj, ki ga stranka pokliče, ker ve, da bo kos prišel pravi in pravočasno.",
+      "Vsak dan se trudimo za isto stvar: da kos pride tak, kot je na risbi, in takrat, ko smo se dogovorili. Ni vedno lahko, a če se kje zatakne, vam to povemo sami in pravočasno.",
+      "Hvala strankam za zaupanje in sodelavcem, ki to vsak dan delajo v hali.",
     ],
     role: "direktor",
     facts: [
@@ -45,8 +45,8 @@ const T = {
     intro: "We are MOH, a turning shop in Škofja Loka, Slovenia. Since 2016 we have been making turned parts in series for customers in Slovenia and across Europe.",
     wordTitle: "A word from the director",
     word: [
-      "I started MOH with the idea that a good part must above all be repeatable. Making the first part is easy; making ten thousand identical ones is harder. That is still what we build on today.",
-      "We are not the biggest and that is not our goal. We want to be the supplier a customer calls because they know the part will arrive right and on time.",
+      "Every day we work towards the same thing: that the part arrives exactly as drawn, and when we agreed. It isn't always easy, but if something goes wrong, we tell you ourselves, and in good time.",
+      "Thank you to our customers for their trust, and to my colleagues who make it happen in the shop every day.",
     ],
     role: "managing director",
     facts: [
@@ -72,8 +72,8 @@ const T = {
     intro: "Wir sind MOH, eine Dreherei in Škofja Loka, Slowenien. Seit 2016 fertigen wir Drehteile in Serie für Kunden in Slowenien und ganz Europa.",
     wordTitle: "Ein Wort vom Geschäftsführer",
     word: [
-      "Ich habe MOH mit dem Gedanken gegründet, dass ein gutes Teil vor allem wiederholbar sein muss. Das erste Teil ist leicht, zehntausend gleiche sind schwerer. Darauf bauen wir bis heute.",
-      "Wir sind nicht die Größten und wollen es auch nicht sein. Wir wollen der Lieferant sein, den ein Kunde anruft, weil er weiß, dass das Teil richtig und pünktlich kommt.",
+      "Wir arbeiten jeden Tag am selben Ziel: dass das Teil so kommt, wie es auf der Zeichnung steht, und dann, wann wir es vereinbart haben. Das ist nicht immer einfach, aber wenn es irgendwo hakt, sagen wir es Ihnen selbst und rechtzeitig.",
+      "Danke an unsere Kunden für ihr Vertrauen und an meine Kolleginnen und Kollegen, die das jeden Tag in der Halle möglich machen.",
     ],
     role: "Geschäftsführer",
     facts: [
@@ -99,8 +99,8 @@ const T = {
     intro: "Siamo MOH, un'officina di tornitura a Škofja Loka, in Slovenia. Dal 2016 produciamo pezzi torniti in serie per clienti in Slovenia e in tutta Europa.",
     wordTitle: "Una parola dal direttore",
     word: [
-      "Ho fondato MOH con l'idea che un buon pezzo debba essere prima di tutto ripetibile. Fare il primo pezzo è facile, farne diecimila uguali è più difficile. Su questo costruiamo ancora oggi.",
-      "Non siamo i più grandi e non è il nostro obiettivo. Vogliamo essere il fornitore che il cliente chiama perché sa che il pezzo arriverà giusto e puntuale.",
+      "Ogni giorno lavoriamo per la stessa cosa: che il pezzo arrivi come da disegno e quando concordato. Non è sempre facile, ma se qualcosa non va, ve lo diciamo noi e per tempo.",
+      "Grazie ai clienti per la fiducia e ai colleghi che ogni giorno lo rendono possibile in officina.",
     ],
     role: "direttore",
     facts: [
