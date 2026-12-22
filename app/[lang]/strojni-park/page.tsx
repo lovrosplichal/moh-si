@@ -15,12 +15,12 @@ const MACHINES: {
   name: string;
   type: "twin" | "twinY" | "live" | "y" | "turning" | "vertical" | "milling";
   src: string;
+  count?: number;
 }[] = [
   { code: "M-OB-01", name: "Doosan Puma TT1300SYY", type: "twinY", src: K("puma-tt1300syy") },
   { code: "M-OB-04", name: "Doosan Puma TT2100SYYB", type: "twinY", src: K("puma-tt2100syyb") },
   { code: "M-OB-02", name: "Doosan Puma TT1500SY", type: "twin", src: K("puma-tt1500sy") },
-  { code: "M-OB-05", name: "Doosan Lynx 2600SY", type: "y", src: K("lynx-2600sy") },
-  { code: "M-OB-17", name: "Doosan Lynx 2600SY", type: "y", src: K("lynx-2600sy") },
+  { code: "M-OB-05+17", name: "Doosan Lynx 2600SY", type: "y", src: K("lynx-2600sy"), count: 2 },
   { code: "M-OB-18", name: "Doosan Lynx 2100SY", type: "y", src: K("lynx-2100sy") },
   { code: "M-OB-03", name: "Doosan Lynx 220M", type: "live", src: K("lynx-220m") },
   { code: "M-OB-20", name: "Doosan Puma DNT 2600L", type: "turning", src: K("puma-dnt2600l") },
@@ -238,7 +238,10 @@ export default async function StrojniParkPage({
                   />
                 </div>
                 <div className="flex flex-1 flex-col border-t-4 border-brand p-5">
-                  <h3 className="text-lg font-bold">{m.name}</h3>
+                  <h3 className="text-lg font-bold">
+                    {m.count && m.count > 1 && <span className="mr-2 inline-block bg-brand px-2 py-0.5 text-sm text-white">{m.count} ×</span>}
+                    {m.name}
+                  </h3>
                   <p className="mt-1 text-sm text-muted">{h.machines.types[m.type]}</p>
                 </div>
               </li>
