@@ -6,6 +6,7 @@ import { RFQForm } from "./RFQForm";
 import { getDictionary, hasLocale } from "../dictionaries";
 import { alternatesFor, breadcrumbSchema } from "../seo";
 import { Breadcrumbs } from "../../components/Breadcrumbs";
+import { localizedPath } from "../../i18n";
 
 export async function generateMetadata({
   params,
@@ -26,6 +27,10 @@ export async function generateMetadata({
     },
   };
 }
+
+const MAP_LABEL: Record<string, string> = { sl: "Pot do nas (Google Maps)", en: "Directions (Google Maps)", de: "Anfahrt (Google Maps)", it: "Come raggiungerci (Google Maps)" };
+
+const PRIVACY_LABEL: Record<string, string> = { sl: "Politika zasebnosti", en: "Privacy policy", de: "Datenschutzerklärung", it: "Informativa privacy" };
 
 export default async function KontaktPage({
   params,
@@ -126,6 +131,14 @@ export default async function KontaktPage({
                       {t.contact.addressLine1}<br />
                       {t.contact.addressLine2}
                     </address>
+                    <a
+                      href="https://www.google.com/maps/search/?api=1&query=MOH+d.o.o.%2C+Kidri%C4%8Deva+cesta+101%2C+4220+%C5%A0kofja+Loka"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1 inline-block text-sm font-semibold text-brand hover:text-brand-hover"
+                    >
+                      {MAP_LABEL[lang] ?? MAP_LABEL.sl} →
+                    </a>
                   </div>
                 </li>
 
@@ -158,7 +171,7 @@ export default async function KontaktPage({
             </div>
 
             <div className="lg:col-span-7">
-              <RFQForm dict={dict.rfqForm} />
+              <RFQForm dict={dict.rfqForm} privacyHref={localizedPath(lang, "privacy")} privacyLabel={PRIVACY_LABEL[lang] ?? PRIVACY_LABEL.sl} />
             </div>
           </div>
         </Container>

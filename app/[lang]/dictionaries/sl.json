@@ -368,7 +368,7 @@
         },
         {
           "label": "Materiali",
-          "value": "Jekla, nerjavna jekla, aluminij, medenina, plastomeri"
+          "value": "Jekla, nerjavna jekla, aluminij, medenina, titan"
         },
         {
           "label": "Kontrola",
@@ -391,7 +391,7 @@
         },
         {
           "label": "Materiali",
-          "value": "Jekla · nerjavna jekla · aluminij · medenina · plastomeri"
+          "value": "Jekla · nerjavna jekla · aluminij · medenina · titan"
         },
         {
           "label": "Velikost serij",

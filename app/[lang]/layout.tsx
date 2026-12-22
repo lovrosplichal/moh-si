@@ -171,6 +171,7 @@ const jsonLd = {
   sameAs: [
     "https://www.linkedin.com/company/moh-d-o-o/",
     "https://www.instagram.com/mohcnc/",
+    "https://www.facebook.com/MOH-CNC-100594281855803",
     "https://www.facebook.com/profile.php?id=100082137743296",
   ],
 };

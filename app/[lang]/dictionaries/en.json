@@ -368,7 +368,7 @@
         },
         {
           "label": "Materials",
-          "value": "Steels, stainless steels, aluminium, brass, plastomers"
+          "value": "Steels, stainless steels, aluminium, brass, titanium"
         },
         {
           "label": "Inspection",
@@ -391,7 +391,7 @@
         },
         {
           "label": "Materials",
-          "value": "Steels · stainless steels · aluminium · brass · plastomers"
+          "value": "Steels · stainless steels · aluminium · brass · titanium"
         },
         {
           "label": "Batch size",

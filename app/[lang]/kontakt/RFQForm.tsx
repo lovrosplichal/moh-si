@@ -41,7 +41,15 @@ function formatSize(bytes: number) {
   return `${(bytes / 1024 / 1024).toFixed(1)} MB`;
 }
 
-export function RFQForm({ dict }: { dict: RFQDict }) {
+export function RFQForm({
+  dict,
+  privacyHref,
+  privacyLabel,
+}: {
+  dict: RFQDict;
+  privacyHref: string;
+  privacyLabel: string;
+}) {
   const formRef = useRef<HTMLFormElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [files, setFiles] = useState<File[]>([]);
@@ -221,7 +229,10 @@ export function RFQForm({ dict }: { dict: RFQDict }) {
         )}
 
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs text-muted">{dict.consent}</p>
+          <p className="text-xs text-muted">
+            {dict.consent}{" "}
+            <a href={privacyHref} className="underline hover:text-brand">{privacyLabel}</a>
+          </p>
           <button
             type="submit"
             disabled={submitting}
