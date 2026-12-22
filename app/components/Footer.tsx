@@ -67,12 +67,6 @@ export function Footer({ lang, dict }: { lang: string; dict: FooterDict }) {
             >
               <LinkedInIcon className="h-4 w-4" />
             </a>
-            <a href="https://www.instagram.com/mohcnc/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="inline-flex h-9 w-9 items-center justify-center border border-border bg-background text-muted transition-colors hover:text-brand">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-4 w-4" aria-hidden><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" /></svg>
-            </a>
-            <a href="https://www.facebook.com/MOH-CNC-100594281855803" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="inline-flex h-9 w-9 items-center justify-center border border-border bg-background text-muted transition-colors hover:text-brand">
-              <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4" aria-hidden><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5H16.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z" /></svg>
-            </a>
           </div>
         </div>
 
