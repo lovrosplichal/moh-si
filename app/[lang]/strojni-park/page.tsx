@@ -35,14 +35,14 @@ const MACHINES: {
 
 // Photos taken in our own hall.
 const HALL = [
-  "/img/stroji/vrsta-strojev-c.webp",
-  "/img/stroji/puma-tt1300syy-c.webp",
-  "/img/stroji/lynx-2600sy-c.webp",
+  "/img/stroji/vrsta-strojev-m.webp",
+  "/img/stroji/puma-tt1300syy-m.webp",
+  "/img/stroji/lynx-2600sy-m.webp",
   "/img/stroji/puma-dnt2600.webp",
   "/img/stroji/brother-speedio.webp",
   "/img/stroji/notranjost-struznice.webp",
   "/img/stroji/spinner-tc300.webp",
-  "/img/stroji/puma-tt1500sy-c.webp",
+  "/img/stroji/puma-tt1500sy-m.webp",
 ];
 
 const MEASURING = [
@@ -165,7 +165,7 @@ export async function generateMetadata({
     openGraph: {
       title: t.title,
       description: t.meta,
-      images: [{ url: "/img/hala/hala-zgoraj-v3.webp", width: 2400, height: 1150 }],
+      images: [{ url: "/img/hala/hala-zgoraj-v4.webp", width: 2400, height: 1150 }],
     },
   };
 }
@@ -194,7 +194,7 @@ export default async function StrojniParkPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema(lang, crumbs)) }}
       />
       <Breadcrumbs lang={lang} items={crumbs} />
-      <PageHero title={t.title} intro={t.intro} image="/img/hala/hala-zgoraj-v3.webp" />
+      <PageHero title={t.title} intro={t.intro} image="/img/hala/hala-zgoraj-v4.webp" />
 
       <section>
         <Container className="py-20 sm:py-24">
@@ -217,8 +217,8 @@ export default async function StrojniParkPage({
             </div>
             <div className="mx-auto w-full max-w-md">
               <PhotoFrame
-                src="/img/stroji/vrsta-strojev-c.webp"
-                alt={imgAlt("/img/stroji/vrsta-strojev-c.webp", imgDict)}
+                src="/img/stroji/vrsta-strojev-m.webp"
+                alt={imgAlt("/img/stroji/vrsta-strojev-m.webp", imgDict)}
                 aspect="aspect-[4/5]"
                 sizes="(min-width: 1024px) 28rem, 100vw"
               />
@@ -281,8 +281,8 @@ export default async function StrojniParkPage({
           <div className="grid items-center gap-14 lg:grid-cols-2">
             <div className="order-2 mx-auto w-full max-w-md lg:order-1">
               <PhotoFrame
-                src="/img/stroji/podajalniki-palic.webp"
-                alt={imgAlt("/img/stroji/podajalniki-palic.webp", imgDict)}
+                src="/img/stroji/podajalci-palic.webp"
+                alt={imgAlt("/img/stroji/podajalci-palic.webp", imgDict)}
                 aspect="aspect-[4/5]"
                 side="left"
                 sizes="(min-width: 1024px) 28rem, 100vw"

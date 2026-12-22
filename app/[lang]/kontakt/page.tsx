@@ -23,7 +23,7 @@ export async function generateMetadata({
     openGraph: {
       title: dict.kontakt.meta.title,
       description: dict.kontakt.meta.description,
-      images: [{ url: "/img/hala/hala-zgoraj-v3.webp", width: 2400, height: 1150 }],
+      images: [{ url: "/img/hala/hala-zgoraj-v4.webp", width: 2400, height: 1150 }],
     },
   };
 }

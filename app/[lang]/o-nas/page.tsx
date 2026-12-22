@@ -120,7 +120,7 @@ const T = {
   },
 } as const;
 
-const HALL = ["/img/hala/hala-zgoraj-v3.webp", "/img/galerija/galerija_15.webp", "/img/hala/operater.webp"];
+const HALL = ["/img/hala/hala-zgoraj-v4.webp", "/img/galerija/galerija_15.webp", "/img/hala/operater-m.webp"];
 
 export async function generateMetadata({
   params,
@@ -137,7 +137,7 @@ export async function generateMetadata({
     openGraph: {
       title: m.title,
       description: m.description,
-      images: [{ url: "/img/hala/hala-zgoraj-3.webp", width: 2400, height: 1330 }],
+      images: [{ url: "/img/hala/hala-zgoraj-4.webp", width: 2400, height: 1330 }],
     },
   };
 }
@@ -180,8 +180,8 @@ export default async function ONasPage({
       <PageHero
         title={t.title}
         intro={t.intro}
-        image="/img/hala/hala-zgoraj-3.webp"
-        imageAlt={imgAlt("/img/hala/hala-zgoraj-3.webp", imgDict)}
+        image="/img/hala/hala-zgoraj-4.webp"
+        imageAlt={imgAlt("/img/hala/hala-zgoraj-4.webp", imgDict)}
         position="object-[center_55%]"
       />
 

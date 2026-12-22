@@ -22,7 +22,7 @@ const ROUTES: Entry[] = [
     priority: 1,
     freq: "monthly",
     images: [
-      `${BASE_URL}/img/hala/hala-zgoraj-v3.webp`,
+      `${BASE_URL}/img/hala/hala-zgoraj-v4.webp`,
       ...["galerija_2", "galerija_12", "galerija_11", "galerija_3", "galerija_8"].map(G),
     ],
   },
@@ -31,7 +31,7 @@ const ROUTES: Entry[] = [
     key: "machines",
     priority: 0.8,
     freq: "monthly",
-    images: ["vrsta-strojev-c", "puma-tt1300syy-c", "lynx-2600sy-c", "spinner-tc300", "brother-speedio"].map(
+    images: ["vrsta-strojev-m", "puma-tt1300syy-m", "lynx-2600sy-m", "spinner-tc300", "brother-speedio"].map(
       (n) => `${BASE_URL}/img/stroji/${n}.webp`
     ),
   },
@@ -45,7 +45,7 @@ const ROUTES: Entry[] = [
     key: "about",
     priority: 0.7,
     freq: "monthly",
-    images: [`${BASE_URL}/img/team/direktor.webp`, `${BASE_URL}/img/hala/hala-zgoraj-v3.webp`],
+    images: [`${BASE_URL}/img/team/direktor.webp`, `${BASE_URL}/img/hala/hala-zgoraj-v4.webp`],
   },
   { key: "contact", priority: 0.9, freq: "yearly", images: [G("galerija_2")] },
   { key: "privacy", priority: 0.3, freq: "yearly", images: [] },

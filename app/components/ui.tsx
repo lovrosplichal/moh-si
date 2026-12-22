@@ -149,7 +149,7 @@ export function CTASection({
       <div className="mx-auto grid max-w-6xl md:grid-cols-[2fr_3fr]">
         <div className="relative min-h-[220px]">
           <Image
-            src="/img/hala/operater.webp"
+            src="/img/hala/operater-m.webp"
             alt={OPERATOR_ALT[lang ?? "sl"] ?? OPERATOR_ALT.sl}
             fill
             sizes="(min-width: 768px) 40vw, 100vw"
@@ -177,7 +177,7 @@ export function CTASection({
 export function PageHero({
   title,
   intro,
-  image = "/img/hala/hala-zgoraj-v3.webp",
+  image = "/img/hala/hala-zgoraj-v4.webp",
   imageAlt,
   position = "object-center",
 }: {

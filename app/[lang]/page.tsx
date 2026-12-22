@@ -24,15 +24,15 @@ import {
 
 // Four machines photographed in our own hall — the full list is on /strojni-park/.
 const MACHINE_TEASER = [
-  { src: "/img/stroji/puma-tt1300syy-c.webp", name: "Doosan Puma TT1300SYY" },
-  { src: "/img/stroji/lynx-2600sy-c.webp", name: "Doosan Lynx 2600SY" },
+  { src: "/img/stroji/puma-tt1300syy-m.webp", name: "Doosan Puma TT1300SYY" },
+  { src: "/img/stroji/lynx-2600sy-m.webp", name: "Doosan Lynx 2600SY" },
   { src: "/img/stroji/puma-dnt2600.webp", name: "Doosan Puma DNT 2600" },
-  { src: "/img/stroji/puma-tt1500sy-c.webp", name: "Doosan Puma TT1500SY" },
+  { src: "/img/stroji/puma-tt1500sy-m.webp", name: "Doosan Puma TT1500SY" },
 ];
 
 // Only photos taken in our own shop.
 const GALLERY = [
-  { src: "/img/hala/hala-zgoraj-3.webp", className: "col-span-2 row-span-2" },
+  { src: "/img/hala/hala-zgoraj-4.webp", className: "col-span-2 row-span-2" },
   { src: "/img/galerija/galerija_9.webp", className: "" },
   { src: "/img/galerija/galerija_12.webp", className: "" },
   { src: "/img/galerija/galerija_16.webp", className: "" },
@@ -206,8 +206,8 @@ export default async function HomePage({
       {/* Full-bleed shop photo */}
       <section className="relative h-[42vh] min-h-[260px] overflow-hidden bg-slate-900 sm:h-[72vh] sm:min-h-[420px]">
         <Image
-          src="/img/hala/hala-zgoraj-v3.webp"
-          alt={imgAlt("/img/hala/hala-zgoraj-v3.webp", imgDict)}
+          src="/img/hala/hala-zgoraj-v4.webp"
+          alt={imgAlt("/img/hala/hala-zgoraj-v4.webp", imgDict)}
           fill
           quality={85}
           sizes="100vw"
