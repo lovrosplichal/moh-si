@@ -169,8 +169,8 @@ export default async function HomePage({
       {/* Full-bleed shop photo */}
       <section className="relative h-[72vh] min-h-[420px] overflow-hidden bg-slate-900">
         <Image
-          src="/img/hala/hala-zgoraj.webp"
-          alt={imgAlt("/img/hala/hala-zgoraj.webp", imgDict)}
+          src="/img/hala/hala-zgoraj-v2.webp"
+          alt={imgAlt("/img/hala/hala-zgoraj-v2.webp", imgDict)}
           fill
           quality={85}
           sizes="100vw"
