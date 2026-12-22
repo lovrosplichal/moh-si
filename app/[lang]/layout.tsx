@@ -25,7 +25,7 @@ const META_BY_LOCALE: Record<
   { title: string; description: string; ogLocale: string }
 > = {
   sl: {
-    title: "MOH — serijsko CNC struženje, Škofja Loka",
+    title: "MOH — serijsko CNC struženje in obdelava kovin, Škofja Loka",
     description:
       "Serijsko CNC struženje od 500 do 300.000 kosov na leto. Ø82 mm s palice, Ø220 mm v vpenjalni glavi, 13 CNC strojev, ISO 9001 in 14001. Ponudba v 48 urah.",
     ogLocale: "sl_SI",

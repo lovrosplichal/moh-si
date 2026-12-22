@@ -9,9 +9,11 @@ import {
   Container,
   CTASection,
   PhotoFrame,
+  Faq,
   Title,
   WhySection,
 } from "../components/ui";
+import { HeroVideo } from "../components/HeroVideo";
 import { localizedPath } from "../i18n";
 import {
   getHomeDictionary,
@@ -74,6 +76,16 @@ export default async function HomePage({
   const who = WHO[lang] ?? WHO.sl;
   const why = WHY[lang] ?? WHY.sl;
   const WHY_ICONS = [Repeat, MessageSquare, Ruler];
+  const faq = HOME_FAQ[lang] ?? HOME_FAQ.sl;
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.items.map((it) => ({
+      "@type": "Question",
+      name: it.q,
+      acceptedAnswer: { "@type": "Answer", text: it.a },
+    })),
+  };
 
   const imageGallerySchema = {
     "@context": "https://schema.org",
@@ -93,18 +105,16 @@ export default async function HomePage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(imageGallerySchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
 
       {/* HERO — our own shop on video */}
       <section className="relative isolate overflow-hidden bg-black text-white">
-        <video
+        <HeroVideo
           src="/video/cnc-proizvodnja.mp4"
           poster="/img/hero-poster.webp"
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="metadata"
-          aria-hidden
           className="absolute inset-0 -z-10 h-full w-full object-cover opacity-55"
         />
         <Container className="flex min-h-[72vh] items-center py-24">
@@ -347,6 +357,13 @@ export default async function HomePage({
         </Container>
       </section>
 
+      {/* FAQ — the questions buyers (and search engines / AI assistants) ask */}
+      <section>
+        <Container className="py-20 sm:py-28">
+          <Faq title={faq.title} items={faq.items} />
+        </Container>
+      </section>
+
       <CTASection
         lang={lang}
         dict={{ title: h.contact.title, body: h.contact.body, buttonPrimary: h.contact.button }}
@@ -397,6 +414,52 @@ const WHY: Record<string, { ghost: string; title: string; intro: string; items: 
       ["Serie ripetitive", "Programma, utensili e controllo si preparano una volta; poi ogni consegna procede allo stesso modo."],
       ["Chiari su ciò che facciamo", "Non realizziamo pezzi singoli né prototipi. Se un pezzo non fa per noi, ve lo diciamo subito."],
       ["Controllo interno", "Misuriamo i pezzi nella nostra sala metrologica e li consegniamo con il rapporto di misura."],
+    ],
+  },
+};
+
+// Written so that the words buyers actually search for appear naturally:
+// strugarna, struženje po naročilu, CNC obdelava kovin / contract turning /
+// Lohndreherei, Drehteile nach Zeichnung / torneria conto terzi.
+const HOME_FAQ: Record<string, { title: string; items: { q: string; a: string }[] }> = {
+  sl: {
+    title: "Pogosta vprašanja",
+    items: [
+      { q: "Kaj izdeluje MOH?", a: "MOH je strugarna iz Škofje Loke. Izdelujemo CNC stružene kose po risbi kupca — puše, gredi, zatiče, osi, distančnike, priključke in matice — v serijah od 500 do 300.000 kosov na leto. Smo dobavitelj za serijsko struženje po naročilu za stranke v Sloveniji in po EU." },
+      { q: "Iz katerih materialov stružite?", a: "Jeklo, nerjavno jeklo (inox), medenina, aluminij in titan. S palice obdelamo kose do Ø82 mm, v vpenjalni glavi do Ø220 mm. Dvovretenske stružnice z Y-osjo in gnanimi orodji kos dokončajo v eni vpetosti." },
+      { q: "Kako hitro dobim ponudbo za CNC struženje?", a: "Pošljite risbo (PDF ali STEP) in pričakovano letno količino na info@moh.si ali prek obrazca na strani Kontakt. Ceno in rok dobite v 48 urah." },
+      { q: "Ali izdelujete posamezne kose ali prototipe?", a: "Ne. Specializirani smo za serijsko CNC obdelavo kovin — kose, ki se ponavljajo. Če kos ni za nas, vam to povemo takoj." },
+      { q: "Ali ste certificirani?", a: "Da, po ISO 9001 in ISO 14001 (SIQ). Kose merimo v lastni merilnici in jih dobavimo z merilnim protokolom in certifikatom materiala." },
+    ],
+  },
+  en: {
+    title: "Frequently asked questions",
+    items: [
+      { q: "What does MOH make?", a: "MOH is a CNC turning company in Škofja Loka, Slovenia. We make precision turned parts to the customer's drawing — bushings, shafts, pins, axles, spacers, fittings and nuts — in series from 500 to 300,000 parts a year. We work as a contract turning supplier for customers in Slovenia and across the EU." },
+      { q: "Which materials do you turn?", a: "Steel, stainless steel, brass, aluminium and titanium. Bar-fed up to Ø82 mm, chuck work up to Ø220 mm. Twin-spindle lathes with Y-axis and live tooling finish the part in a single setup." },
+      { q: "How fast do I get a quote for turned parts?", a: "Send the drawing (PDF or STEP) and the expected annual quantity to info@moh.si or through the contact form. You get price and lead time within 48 hours." },
+      { q: "Do you make single parts or prototypes?", a: "No. We specialise in series CNC turning — parts that are ordered again and again. If a part isn't for us, we tell you straight away." },
+      { q: "Are you certified?", a: "Yes, ISO 9001 and ISO 14001 (SIQ). Parts are measured in our own measuring room and delivered with an inspection report and material certificate." },
+    ],
+  },
+  de: {
+    title: "Häufige Fragen",
+    items: [
+      { q: "Was fertigt MOH?", a: "MOH ist eine Lohndreherei in Škofja Loka, Slowenien. Wir fertigen CNC-Drehteile nach Zeichnung — Buchsen, Wellen, Stifte, Achsen, Distanzstücke, Anschlussteile und Muttern — in Serien von 500 bis 300.000 Teilen pro Jahr, als Drehteile-Lieferant für Kunden in Slowenien und der EU." },
+      { q: "Welche Werkstoffe drehen Sie?", a: "Stahl, Edelstahl, Messing, Aluminium und Titan. Von der Stange bis Ø82 mm, im Futter bis Ø220 mm. Doppelspindel-Drehmaschinen mit Y-Achse und angetriebenen Werkzeugen bearbeiten das Teil in einer Aufspannung fertig." },
+      { q: "Wie schnell bekomme ich ein Angebot für Drehteile?", a: "Senden Sie die Zeichnung (PDF oder STEP) und die erwartete Jahresmenge an info@moh.si oder über das Kontaktformular. Preis und Liefertermin erhalten Sie innerhalb von 48 Stunden." },
+      { q: "Fertigen Sie Einzelteile oder Prototypen?", a: "Nein. Wir sind auf CNC-Seriendrehen spezialisiert — Teile, die regelmäßig nachbestellt werden. Passt ein Teil nicht zu uns, sagen wir es sofort." },
+      { q: "Sind Sie zertifiziert?", a: "Ja, nach ISO 9001 und ISO 14001 (SIQ). Die Teile werden in unserem eigenen Messraum geprüft und mit Messprotokoll und Materialzeugnis geliefert." },
+    ],
+  },
+  it: {
+    title: "Domande frequenti",
+    items: [
+      { q: "Cosa produce MOH?", a: "MOH è una torneria conto terzi a Škofja Loka, in Slovenia. Produciamo pezzi torniti CNC su disegno del cliente — boccole, alberi, perni, assi, distanziali, raccordi e dadi — in serie da 500 a 300.000 pezzi all'anno, per clienti in Slovenia e in tutta l'UE." },
+      { q: "Quali materiali tornite?", a: "Acciaio, acciaio inox, ottone, alluminio e titanio. Da barra fino a Ø82 mm, in autocentrante fino a Ø220 mm. Torni bimandrino con asse Y e utensili motorizzati finiscono il pezzo in un solo piazzamento." },
+      { q: "In quanto tempo ricevo un'offerta per pezzi torniti?", a: "Inviate il disegno (PDF o STEP) e la quantità annua prevista a info@moh.si o tramite il modulo di contatto. Prezzo e tempi di consegna entro 48 ore." },
+      { q: "Realizzate pezzi singoli o prototipi?", a: "No. Siamo specializzati nella tornitura CNC in serie — pezzi che si riordinano regolarmente. Se un pezzo non fa per noi, ve lo diciamo subito." },
+      { q: "Siete certificati?", a: "Sì, ISO 9001 e ISO 14001 (SIQ). I pezzi vengono misurati nella nostra sala metrologica e consegnati con rapporto di misura e certificato del materiale." },
     ],
   },
 };
