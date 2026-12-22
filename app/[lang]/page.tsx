@@ -39,6 +39,25 @@ const GALLERY = [
   { src: "/img/galerija/galerija_15.webp", className: "" },
 ];
 
+const TESTIMONIALS: Record<string, { title: string; items: { name: string; role: string; text: string }[] }> = {
+  sl: { title: "Kaj pravijo naše stranke", items: [
+    { name: "Marko O.", role: "razvoj (R&D)", text: "Pri podjetju MOH mi vsekakor največ pomeni zanesljivost. S tem imam v mislih, da so vedno dosegljivi in da se držijo zadanih rokov." },
+    { name: "Matej P.", role: "lastnik podjetja", text: "Všeč mi je, da pri dobavljenih izdelkih ni reklamacij." },
+  ] },
+  en: { title: "What our customers say", items: [
+    { name: "Marko O.", role: "R&D", text: "At MOH, reliability matters most to me. By that I mean they are always reachable and they stick to agreed deadlines." },
+    { name: "Matej P.", role: "company owner", text: "I like that there are no complaints about the delivered parts." },
+  ] },
+  de: { title: "Was unsere Kunden sagen", items: [
+    { name: "Marko O.", role: "Entwicklung (R&D)", text: "Bei MOH bedeutet mir Zuverlässigkeit am meisten. Damit meine ich, dass sie immer erreichbar sind und sich an die vereinbarten Termine halten." },
+    { name: "Matej P.", role: "Firmeninhaber", text: "Mir gefällt, dass es bei den gelieferten Teilen keine Reklamationen gibt." },
+  ] },
+  it: { title: "Cosa dicono i nostri clienti", items: [
+    { name: "Marko O.", role: "R&D", text: "Con MOH per me conta soprattutto l’affidabilità: sono sempre raggiungibili e rispettano le scadenze concordate." },
+    { name: "Matej P.", role: "titolare", text: "Mi piace che sui pezzi consegnati non ci siano reclami." },
+  ] },
+};
+
 export default async function HomePage({
   params,
 }: {
@@ -235,6 +254,24 @@ export default async function HomePage({
                 <span className="font-semibold text-white">{h.people.name}</span>, {h.people.role}
               </figcaption>
             </figure>
+          </div>
+        </Container>
+      </section>
+
+      {/* TESTIMONIALS — the two quotes from the old moh.si */}
+      <section className="bg-surface">
+        <Container className="py-20 sm:py-24">
+          <Title center>{(TESTIMONIALS[lang] ?? TESTIMONIALS.sl).title}</Title>
+          <div className="mt-14 grid gap-6 md:grid-cols-2">
+            {(TESTIMONIALS[lang] ?? TESTIMONIALS.sl).items.map((q) => (
+              <figure key={q.name} className="border-l-4 border-brand bg-background p-8">
+                <blockquote className="text-lg leading-relaxed">&bdquo;{q.text}&ldquo;</blockquote>
+                <figcaption className="mt-6 text-sm">
+                  <span className="font-bold">{q.name}</span>
+                  <span className="text-muted"> · {q.role}</span>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </Container>
       </section>

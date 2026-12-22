@@ -28,7 +28,7 @@
       "reasons": [
         {
           "title": "Von der Stange zum fertigen Teil",
-          "body": "Komplette CNC-Serienbearbeitung aus Rundstangen — Drehen, Fräsen, Bohren und Sub-Spindel-Übergabe zur Fertigstellung in einer Aufspannung."
+          "body": "Komplette CNC-Serienbearbeitung aus Rundstangen — Drehen, Bearbeitung mit angetriebenen Werkzeugen, Bohren und Sub-Spindel-Übergabe zur Fertigstellung in einer Aufspannung."
         },
         {
           "title": "Finish-Operationen an Rohlingen",
@@ -42,7 +42,7 @@
       "capabilities": [
         {
           "title": "Komplettbearbeitung aus Stange",
-          "body": "Drehen, Fräsen, Bohren und Fertigstellung des Teils in einer Aufspannung."
+          "body": "Drehen, Bearbeitung mit angetriebenen Werkzeugen, Bohren und Fertigstellung des Teils in einer Aufspannung."
         },
         {
           "title": "Y-Achse und Sub-Spindel",
