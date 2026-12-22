@@ -62,7 +62,7 @@ const T = {
     leadTitle: "Stroji, na katerih nastajajo vaši kosi",
     lead: [
       "Struženje je naše glavno delo, zato je večina strojev stružnic. Dvovretenske stružnice kos obdelajo z obeh strani v eni vpetosti, Y-os in gnana orodja pa dodajo izvrtine, utore in ploskve brez prestavljanja na drug stroj.",
-      "Stružnice so opremljene z avtomatskimi podajalniki palic, zato serije tečejo tudi brez stalnega nadzora.",
+      "Stružnice so opremljene z avtomatskimi podajalci palic, zato serije tečejo tudi brez stalnega nadzora.",
     ],
     facts: [
       ["Ø82 mm", "s palice, avtomatsko"],
@@ -70,7 +70,7 @@ const T = {
       ["13", "CNC strojev"],
     ],
     listTitle: "Seznam strojev",
-    feedTitle: "Podajalniki palic",
+    feedTitle: "Podajalci palic",
     feed: "Palice do Ø82 mm se v stroj podajajo samodejno. Tako lahko stroj dela tudi ponoči in čez vikend, kos za kosom z istim programom.",
     measureTitle: "Merilna oprema",
     measure: "Kose merimo v lastni merilnici. Prve kose in vzorce iz serije preverimo po kontrolnem planu, rezultate zapišemo v merilni protokol.",
