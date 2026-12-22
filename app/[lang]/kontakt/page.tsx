@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Building2, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Building2, Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Container, PageHero, Title } from "../../components/ui";
 import { RFQForm } from "./RFQForm";
 import { getDictionary, hasLocale } from "../dictionaries";
@@ -96,26 +96,6 @@ export default async function KontaktPage({
                     >
                       +386 41 639 099
                     </a>
-                  </div>
-                </li>
-
-                <li className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-brand text-white">
-                    <MessageCircle className="h-5 w-5" />
-                  </span>
-                  <div>
-                    <p className="text-sm text-muted">
-                      {t.contact.whatsappLabel}
-                    </p>
-                    <a
-                      href="https://wa.me/38641639099"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-1 inline-block text-base font-medium hover:underline"
-                    >
-                      +386 41 639 099
-                    </a>
-                    <p className="mt-1 text-sm text-muted">{t.contact.whatsappHint}</p>
                   </div>
                 </li>
 
