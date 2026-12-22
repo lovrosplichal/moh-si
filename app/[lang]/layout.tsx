@@ -90,8 +90,8 @@ export async function generateMetadata({
     other: {
       "geo.region": "SI-052",
       "geo.placename": "Škofja Loka",
-      "geo.position": "46.1655;14.3061",
-      ICBM: "46.1655, 14.3061",
+      "geo.position": "46.171831;14.342615",
+      ICBM: "46.171831, 14.342615",
     },
   };
 }
@@ -146,10 +146,10 @@ const jsonLd = {
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 46.1655,
-    longitude: 14.3061,
+    latitude: 46.171831,
+    longitude: 14.342615,
   },
-  hasMap: "https://www.google.com/maps?q=46.1655,14.3061",
+  hasMap: "https://www.google.com/maps?cid=17913824115568140106",
   makesOffer: [
     "CNC turning", "Serial production", "Millturn (Y-axis, driven tools, sub-spindle)",
     "Metal inserts", "Finishing of forgings and die-cast blanks", "PPAP documentation and packaging",
@@ -170,6 +170,7 @@ const jsonLd = {
   ],
   sameAs: [
     "https://www.linkedin.com/company/moh-d-o-o/",
+    "https://www.google.com/maps?cid=17913824115568140106",
   ],
 };
 
