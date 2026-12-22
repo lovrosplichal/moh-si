@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { Container, CTASection, PageHero, PhotoFrame, Title } from "../../components/ui";
+import { MessageSquare, Repeat, Ruler } from "lucide-react";
+import { Container, CTASection, PageHero, PhotoFrame, Title, WhySection } from "../../components/ui";
 import { getDictionary, getImageDictionary, hasLocale, imgAlt } from "../dictionaries";
 import { alternatesFor, breadcrumbSchema } from "../seo";
 import { Breadcrumbs } from "../../components/Breadcrumbs";
@@ -212,12 +213,12 @@ export default async function ONasPage({
         </Container>
       </section>
 
-      <section className="bg-black text-white">
+      <section className="bg-brand text-white">
         <Container>
           <dl className="grid grid-cols-2 py-12 lg:grid-cols-4">
             {t.facts.map(([v, l]) => (
               <div key={l} className="flex flex-col-reverse py-4 text-center">
-                <dt className="mt-1 text-sm text-white/70">{l}</dt>
+                <dt className="mt-1 text-sm text-white/85">{l}</dt>
                 <dd className="text-4xl font-bold">{v}</dd>
               </div>
             ))}
@@ -225,19 +226,14 @@ export default async function ONasPage({
         </Container>
       </section>
 
-      <section>
-        <Container className="py-20 sm:py-24">
-          <Title center>{t.howTitle}</Title>
-          <div className="mt-14 grid gap-10 md:grid-cols-3">
-            {t.how.map(([title, body]) => (
-              <div key={title} className="border-t-4 border-brand pt-6">
-                <h3 className="text-xl font-bold">{title}</h3>
-                <p className="mt-3 leading-relaxed text-muted">{body}</p>
-              </div>
-            ))}
-          </div>
-        </Container>
-      </section>
+      <WhySection
+        ghost={t.howTitle.toUpperCase()}
+        title={t.howTitle}
+        items={t.how.map(([title, body], i) => {
+          const Icon = [Repeat, MessageSquare, Ruler][i] ?? Repeat;
+          return { t: title, b: body, icon: <Icon className="h-6 w-6" /> };
+        })}
+      />
 
       <section className="bg-surface">
         <Container className="py-20 sm:py-24">

@@ -306,3 +306,47 @@ export function Faq({ title, items }: { title: string; items: { q: string; a: st
     </div>
   );
 }
+
+/**
+ * Black band with a huge faint word behind the title ("ZAKAJ MOH"), three dark
+ * cards underneath — the strongest section on the old moh.si, kept in spirit.
+ */
+export function WhySection({
+  ghost,
+  title,
+  intro,
+  items,
+}: {
+  ghost: string;
+  title: string;
+  intro?: string;
+  items: { icon: ReactNode; t: string; b: string }[];
+}) {
+  return (
+    <section className="relative isolate overflow-hidden bg-black text-white">
+      <span
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 top-10 -z-10 select-none whitespace-nowrap text-center text-[17vw] font-extrabold leading-none tracking-tight text-white/[0.06] sm:top-6 lg:text-[11rem]"
+      >
+        {ghost}
+      </span>
+      <Container className="py-20 sm:py-28">
+        <Title center light>
+          {title}
+        </Title>
+        {intro && (
+          <p className="mx-auto mt-6 max-w-2xl text-center text-lg leading-relaxed text-white/75">{intro}</p>
+        )}
+        <ul className="mt-14 grid gap-5 md:grid-cols-3">
+          {items.map((it) => (
+            <li key={it.t} className="bg-white/[0.07] p-8 transition-colors hover:bg-white/[0.11]">
+              <span className="flex h-12 w-12 items-center justify-center bg-brand text-white">{it.icon}</span>
+              <h3 className="mt-6 text-xl font-bold">{it.t}</h3>
+              <p className="mt-3 leading-relaxed text-white/70">{it.b}</p>
+            </li>
+          ))}
+        </ul>
+      </Container>
+    </section>
+  );
+}

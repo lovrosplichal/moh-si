@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, MessageSquare, Repeat, Ruler } from "lucide-react";
 import {
   btnOutline,
   btnOutlineLight,
@@ -10,6 +10,7 @@ import {
   CTASection,
   PhotoFrame,
   Title,
+  WhySection,
 } from "../components/ui";
 import { localizedPath } from "../i18n";
 import {
@@ -69,6 +70,10 @@ export default async function HomePage({
   const imgDict = await getImageDictionary(lang);
   const contactHref = localizedPath(lang, "contact");
   const machinesHref = localizedPath(lang, "machines");
+  const aboutHref = localizedPath(lang, "about");
+  const who = WHO[lang] ?? WHO.sl;
+  const why = WHY[lang] ?? WHY.sl;
+  const WHY_ICONS = [Repeat, MessageSquare, Ruler];
 
   const imageGallerySchema = {
     "@context": "https://schema.org",
@@ -142,29 +147,51 @@ export default async function HomePage({
         </Container>
       </section>
 
-      {/* WHAT WE DO */}
+      {/* WHO WE ARE — the old site's slogan, kept */}
       <section>
         <Container className="py-20 sm:py-28">
           <div className="grid items-center gap-14 lg:grid-cols-2">
             <div>
-              <Title>{h.work.title}</Title>
-              <p className="mt-6 leading-relaxed text-muted">{h.work.body}</p>
-              <dl className="mt-8 space-y-3">
-                {h.work.rows.map((r) => (
-                  <div key={r.k} className="flex flex-col gap-0.5 sm:flex-row sm:gap-2">
-                    <dt className="shrink-0 font-semibold sm:w-40">{r.k}</dt>
-                    <dd className="text-muted">{r.v}</dd>
-                  </div>
-                ))}
-              </dl>
+              <h2 className="text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">
+                Metal Solutions <span className="text-brand">Simplified.</span>
+              </h2>
+              <span aria-hidden className="mt-5 block h-1 w-24 bg-brand" />
+              <p className="mt-8 text-xl font-semibold leading-snug">{who.sub}</p>
+              <p className="mt-4 leading-relaxed text-muted">{h.work.body}</p>
+              <Link href={aboutHref} className={`${btnOutline} mt-8`}>
+                {who.cta} <ArrowRight className="h-4 w-4" />
+              </Link>
             </div>
-            <PhotoFrame
-              src="/img/galerija/galerija_12.webp"
-              alt={imgAlt("/img/galerija/galerija_12.webp", imgDict)}
-            />
+            <div className="relative">
+              <PhotoFrame
+                src="/img/galerija/galerija_12.webp"
+                alt={imgAlt("/img/galerija/galerija_12.webp", imgDict)}
+              />
+              <div className="absolute bottom-0 right-8 bg-white px-4 py-3 shadow-lg">
+                <Image src="/img/certifikati.png" alt="ISO 9001 Q-2272, ISO 14001 E-645 — SIQ, IQNet" width={232} height={80} className="h-12 w-auto" />
+              </div>
+            </div>
           </div>
+          <dl className="mt-16 grid gap-px overflow-hidden border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+            {h.work.rows.map((r) => (
+              <div key={r.k} className="bg-background p-6">
+                <dt className="text-sm font-semibold text-brand">{r.k}</dt>
+                <dd className="mt-1 leading-relaxed">{r.v}</dd>
+              </div>
+            ))}
+          </dl>
         </Container>
       </section>
+
+      <WhySection
+        ghost={why.ghost}
+        title={why.title}
+        intro={why.intro}
+        items={why.items.map(([t, b], i) => {
+          const Icon = WHY_ICONS[i];
+          return { t, b, icon: <Icon className="h-6 w-6" /> };
+        })}
+      />
 
       {/* Full-bleed shop photo */}
       <section className="relative h-[72vh] min-h-[420px] overflow-hidden bg-slate-900">
@@ -181,16 +208,16 @@ export default async function HomePage({
       {/* MACHINE PARK teaser */}
       <section className="bg-surface">
         <Container className="py-20 sm:py-28">
-          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+          <div className="flex flex-col justify-between gap-6 bg-brand p-8 text-white sm:p-12 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
-              <Title>{h.machines.title}</Title>
-              <p className="mt-6 leading-relaxed text-muted">{h.machines.body}</p>
+              <Title light>{h.machines.title}</Title>
+              <p className="mt-6 leading-relaxed text-white/90">{h.machines.body}</p>
             </div>
-            <Link href={machinesHref} className={`${btnOutline} self-start lg:self-auto`}>
+            <Link href={machinesHref} className={`${btnOutlineLight} self-start lg:self-auto`}>
               {h.machines.more} <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-          <ul className="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          <ul className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {MACHINE_TEASER.map((m) => (
               <li key={m.src}>
                 <Link href={machinesHref} className="group block bg-background">
@@ -218,13 +245,13 @@ export default async function HomePage({
       <section>
         <Container className="py-20 sm:py-28">
           <Title center>{h.process.title}</Title>
-          <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          <ol className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {h.process.steps.map((s, i) => (
-              <li key={s.t} className="text-center">
-                <span className="mx-auto flex h-14 w-14 items-center justify-center bg-brand text-2xl font-bold text-white">
-                  {i + 1}
+              <li key={s.t} className="border-t-4 border-brand pt-6">
+                <span className="block text-6xl font-extrabold leading-none text-brand/25">
+                  {String(i + 1).padStart(2, "0")}
                 </span>
-                <h3 className="mt-5 text-lg font-bold">{s.t}</h3>
+                <h3 className="mt-4 text-lg font-bold">{s.t}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{s.b}</p>
               </li>
             ))}
@@ -327,3 +354,49 @@ export default async function HomePage({
     </>
   );
 }
+
+const WHO: Record<string, { sub: string; cta: string }> = {
+  sl: { sub: "Strugarna iz Škofje Loke, ki dela serije.", cta: "Spoznaj nas" },
+  en: { sub: "A turning shop in Škofja Loka that makes series.", cta: "About us" },
+  de: { sub: "Eine Dreherei in Škofja Loka, die Serien fertigt.", cta: "Über uns" },
+  it: { sub: "Un'officina di tornitura a Škofja Loka che produce in serie.", cta: "Chi siamo" },
+};
+
+const WHY: Record<string, { ghost: string; title: string; intro: string; items: [string, string][] }> = {
+  sl: {
+    ghost: "ZAKAJ MOH", title: "Zakaj MOH",
+    intro: "Ne obljubljamo vsega. Obljubimo tisto, kar zmoremo, in to držimo.",
+    items: [
+      ["Serije, ki se ponavljajo", "Program, orodja in kontrola so pripravljeni enkrat, potem vsaka dobava teče enako."],
+      ["Odkrito o tem, kaj zmoremo", "Posameznih kosov in prototipov ne delamo. Če kos ni za nas, vam to povemo takoj."],
+      ["Kontrola v lastni hiši", "Kose merimo v lastni merilnici in jih dobavimo z merilnim protokolom."],
+    ],
+  },
+  en: {
+    ghost: "WHY MOH", title: "Why MOH",
+    intro: "We don't promise everything. We promise what we can do, and we keep to it.",
+    items: [
+      ["Repeat series", "Programme, tooling and inspection are set up once; after that every delivery runs the same way."],
+      ["Honest about what we do", "We don't make single parts or prototypes. If a part isn't for us, we tell you straight away."],
+      ["Inspection in-house", "We measure parts in our own measuring room and deliver them with an inspection report."],
+    ],
+  },
+  de: {
+    ghost: "WARUM MOH", title: "Warum MOH",
+    intro: "Wir versprechen nicht alles. Wir versprechen, was wir können – und halten es.",
+    items: [
+      ["Wiederkehrende Serien", "Programm, Werkzeuge und Prüfung werden einmal eingerichtet, danach läuft jede Lieferung gleich."],
+      ["Offen darüber, was wir können", "Einzelteile und Prototypen fertigen wir nicht. Passt ein Teil nicht zu uns, sagen wir es sofort."],
+      ["Prüfung im eigenen Haus", "Wir messen die Teile in unserem eigenen Messraum und liefern sie mit Messprotokoll."],
+    ],
+  },
+  it: {
+    ghost: "PERCHÉ MOH", title: "Perché MOH",
+    intro: "Non promettiamo tutto. Promettiamo ciò che sappiamo fare, e lo manteniamo.",
+    items: [
+      ["Serie ripetitive", "Programma, utensili e controllo si preparano una volta; poi ogni consegna procede allo stesso modo."],
+      ["Chiari su ciò che facciamo", "Non realizziamo pezzi singoli né prototipi. Se un pezzo non fa per noi, ve lo diciamo subito."],
+      ["Controllo interno", "Misuriamo i pezzi nella nostra sala metrologica e li consegniamo con il rapporto di misura."],
+    ],
+  },
+};
