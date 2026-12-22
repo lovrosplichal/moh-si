@@ -3,29 +3,41 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Container, CTASection, PageHero, PhotoFrame, Title } from "../../components/ui";
 import { Breadcrumbs } from "../../components/Breadcrumbs";
-import { getDictionary, getHomeDictionary, hasLocale } from "../dictionaries";
+import { getDictionary, getHomeDictionary, getImageDictionary, hasLocale, imgAlt } from "../dictionaries";
 import { alternatesFor, breadcrumbSchema } from "../seo";
 
-// Machine list from the company presentation (Dec 2026). "own" photos were
-// taken in our hall; "maker" photos are the manufacturer's catalogue shots
-// that the old moh.si used. No photo yet → a plain tile, never a stand-in.
-type Photo = { src: string; kind: "own" | "maker" };
+// Machine list from the company presentation (Dec 2026). Every machine is
+// shown with the manufacturer's picture on the same white canvas, so the grid
+// looks even; our own photos from the hall are in a separate gallery below.
+const K = (n: string) => `/img/stroji/katalog/${n}.webp`;
 const MACHINES: {
   code: string;
   name: string;
   type: "twin" | "twinY" | "live" | "y" | "turning" | "vertical" | "milling";
-  photo?: Photo;
+  src: string;
 }[] = [
-  { code: "M-OB-01", name: "Doosan Puma TT1300SYY", type: "twinY", photo: { src: "/img/stroji/puma-tt1300syy.webp", kind: "own" } },
-  { code: "M-OB-02", name: "Doosan Puma TT1500SY", type: "twin", photo: { src: "/img/stroji/puma-tt1500sy.webp", kind: "own" } },
-  { code: "M-OB-05", name: "Doosan Lynx 2600SY", type: "y", photo: { src: "/img/stroji/lynx-2600sy.webp", kind: "own" } },
-  { code: "M-OB-20", name: "Doosan Puma DNT 2600L", type: "turning", photo: { src: "/img/stroji/puma-dnt2600.webp", kind: "own" } },
-  { code: "M-OB-11", name: "Brother Speedio", type: "milling", photo: { src: "/img/stroji/brother-speedio.webp", kind: "own" } },
-  { code: "M-OB-17", name: "Doosan Lynx 2600SY", type: "y", photo: { src: "/img/stroji/katalog/lynx-2600sy.webp", kind: "maker" } },
-  { code: "M-OB-18", name: "Doosan Lynx 2100SY", type: "y", photo: { src: "/img/stroji/katalog/lynx-220lsy.webp", kind: "maker" } },
-  { code: "M-OB-03", name: "Doosan Lynx 220M", type: "live", photo: { src: "/img/stroji/katalog/lynx-220lm.webp", kind: "maker" } },
-  { code: "M-OB-04", name: "Doosan Puma TT2100SYYB", type: "twinY" },
-  { code: "M-OB-13", name: "EMAG VL2", type: "vertical" },
+  { code: "M-OB-01", name: "Doosan Puma TT1300SYY", type: "twinY", src: K("puma-tt1300syy") },
+  { code: "M-OB-04", name: "Doosan Puma TT2100SYYB", type: "twinY", src: K("puma-tt2100syyb") },
+  { code: "M-OB-02", name: "Doosan Puma TT1500SY", type: "twin", src: K("puma-tt1500sy") },
+  { code: "M-OB-05", name: "Doosan Lynx 2600SY", type: "y", src: K("lynx-2600sy") },
+  { code: "M-OB-17", name: "Doosan Lynx 2600SY", type: "y", src: K("lynx-2600sy") },
+  { code: "M-OB-18", name: "Doosan Lynx 2100SY", type: "y", src: K("lynx-2100sy") },
+  { code: "M-OB-03", name: "Doosan Lynx 220M", type: "live", src: K("lynx-220m") },
+  { code: "M-OB-20", name: "Doosan Puma DNT 2600L", type: "turning", src: K("puma-dnt2600l") },
+  { code: "M-OB-13", name: "EMAG VL 2", type: "vertical", src: K("emag-vl2") },
+  { code: "M-OB-11", name: "Brother Speedio S700X1", type: "milling", src: K("brother-speedio-s700x1") },
+];
+
+// Photos taken in our own hall.
+const HALL = [
+  "/img/stroji/vrsta-strojev.webp",
+  "/img/stroji/puma-tt1300syy.webp",
+  "/img/stroji/lynx-2600sy.webp",
+  "/img/stroji/puma-dnt2600.webp",
+  "/img/stroji/brother-speedio.webp",
+  "/img/stroji/notranjost-struznice.webp",
+  "/img/stroji/spinner-tc300.webp",
+  "/img/stroji/puma-tt1500sy.webp",
 ];
 
 const MEASURING = [
@@ -36,6 +48,9 @@ const MEASURING = [
 
 const T = {
   sl: {
+    altSuffix: "v hali MOH, Škofja Loka",
+    makerNote: "Slike strojev so slike proizvajalcev.",
+    hallTitle: "Iz naše hale",
     title: "Strojni park",
     intro: "Deset CNC strojev v naši hali v Škofji Loki. Večinoma so to Doosanove stružnice, ki delajo iste družine kosov, zato lahko en kos teče na več strojih hkrati.",
     meta: "Strojni park MOH: 10 CNC strojev, dvovretenske stružnice Doosan z Y-osjo, Ø82 mm s palice, Ø220 mm v vpenjalni glavi.",
@@ -50,9 +65,6 @@ const T = {
       ["10", "CNC strojev"],
     ],
     listTitle: "Seznam strojev",
-    own: "Fotografija iz naše hale",
-    maker: "Slika proizvajalca",
-    noPhoto: "Fotografija sledi",
     feedTitle: "Podajalniki palic",
     feed: "Palice do Ø82 mm se v stroj podajajo samodejno. Tako lahko stroj dela tudi ponoči in čez vikend, kos za kosom z istim programom.",
     measureTitle: "Merilna oprema",
@@ -60,6 +72,9 @@ const T = {
     measureItems: { cmm: "3D koordinatni merilni stroj", rough: "merilec hrapavosti", proj: "profilni projektor" },
   },
   en: {
+    altSuffix: "at MOH, Škofja Loka, Slovenia",
+    makerNote: "Machine pictures are the manufacturers' images.",
+    hallTitle: "From our hall",
     title: "Machine park",
     intro: "Ten CNC machines in our hall in Škofja Loka. Most of them are Doosan lathes that run the same families of parts, so one part can run on several machines at once.",
     meta: "MOH machine park: 10 CNC machines, Doosan twin-spindle lathes with Y-axis, Ø82 mm bar-fed, Ø220 mm chuck work.",
@@ -74,9 +89,6 @@ const T = {
       ["10", "CNC machines"],
     ],
     listTitle: "Machine list",
-    own: "Photo from our hall",
-    maker: "Manufacturer's photo",
-    noPhoto: "Photo coming soon",
     feedTitle: "Bar feeders",
     feed: "Bars up to Ø82 mm are fed into the machine automatically, so it can keep working overnight and at weekends, part after part with the same program.",
     measureTitle: "Measuring equipment",
@@ -84,6 +96,9 @@ const T = {
     measureItems: { cmm: "3D coordinate measuring machine", rough: "surface roughness tester", proj: "profile projector" },
   },
   de: {
+    altSuffix: "bei MOH, Škofja Loka, Slowenien",
+    makerNote: "Die Maschinenbilder sind Herstellerbilder.",
+    hallTitle: "Aus unserer Halle",
     title: "Maschinenpark",
     intro: "Zehn CNC-Maschinen in unserer Halle in Škofja Loka. Die meisten sind Doosan-Drehmaschinen für dieselben Teilefamilien – ein Teil kann also auf mehreren Maschinen gleichzeitig laufen.",
     meta: "Maschinenpark MOH: 10 CNC-Maschinen, Doosan-Doppelspindel-Drehmaschinen mit Y-Achse, Ø82 mm von der Stange, Ø220 mm im Futter.",
@@ -98,9 +113,6 @@ const T = {
       ["10", "CNC-Maschinen"],
     ],
     listTitle: "Maschinenliste",
-    own: "Foto aus unserer Halle",
-    maker: "Herstellerfoto",
-    noPhoto: "Foto folgt",
     feedTitle: "Stangenlader",
     feed: "Stangen bis Ø82 mm werden automatisch zugeführt. So kann die Maschine auch nachts und am Wochenende arbeiten, Teil für Teil mit demselben Programm.",
     measureTitle: "Messtechnik",
@@ -108,6 +120,9 @@ const T = {
     measureItems: { cmm: "3D-Koordinatenmessgerät", rough: "Rauheitsmessgerät", proj: "Profilprojektor" },
   },
   it: {
+    altSuffix: "presso MOH, Škofja Loka, Slovenia",
+    makerNote: "Le immagini delle macchine sono dei produttori.",
+    hallTitle: "Dal nostro capannone",
     title: "Parco macchine",
     intro: "Dieci macchine CNC nel nostro capannone a Škofja Loka. Sono per lo più torni Doosan che lavorano le stesse famiglie di pezzi, così un pezzo può girare su più macchine contemporaneamente.",
     meta: "Parco macchine MOH: 10 macchine CNC, torni bimandrino Doosan con asse Y, Ø82 mm da barra, Ø220 mm in autocentrante.",
@@ -122,9 +137,6 @@ const T = {
       ["10", "macchine CNC"],
     ],
     listTitle: "Elenco macchine",
-    own: "Foto dal nostro capannone",
-    maker: "Foto del produttore",
-    noPhoto: "Foto in arrivo",
     feedTitle: "Caricatori di barre",
     feed: "Le barre fino a Ø82 mm vengono caricate automaticamente, così la macchina può lavorare anche di notte e nel fine settimana, pezzo dopo pezzo con lo stesso programma.",
     measureTitle: "Strumenti di misura",
@@ -162,6 +174,7 @@ export default async function StrojniParkPage({
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const h = await getHomeDictionary(lang);
+  const imgDict = await getImageDictionary(lang);
   const t = T[lang];
 
   const crumbs = [
@@ -200,7 +213,7 @@ export default async function StrojniParkPage({
             <div className="mx-auto w-full max-w-md">
               <PhotoFrame
                 src="/img/stroji/vrsta-strojev.webp"
-                alt={t.title}
+                alt={imgAlt("/img/stroji/vrsta-strojev.webp", imgDict)}
                 aspect="aspect-[4/5]"
                 sizes="(min-width: 1024px) 28rem, 100vw"
               />
@@ -216,35 +229,42 @@ export default async function StrojniParkPage({
             {MACHINES.map((m) => (
               <li key={m.code} className="flex flex-col bg-background">
                 <div className="relative aspect-[4/3] overflow-hidden bg-white">
-                  {m.photo ? (
-                    <Image
-                      src={m.photo.src}
-                      alt={`${m.name} — ${h.machines.types[m.type]}`}
-                      fill
-                      quality={85}
-                      sizes="(min-width: 1024px) 22rem, (min-width: 640px) 50vw, 100vw"
-                      className={
-                        m.photo.kind === "own" ? "object-cover" : "object-contain p-6"
-                      }
-                    />
-                  ) : (
-                    <div className="flex h-full items-center justify-center bg-surface text-sm text-muted">
-                      {t.noPhoto}
-                    </div>
-                  )}
+                  <Image
+                    src={m.src}
+                    alt={`${m.name} — ${h.machines.types[m.type]}, ${t.altSuffix}`}
+                    fill
+                    sizes="(min-width: 1024px) 22rem, (min-width: 640px) 50vw, 100vw"
+                    className="object-contain"
+                  />
                 </div>
                 <div className="flex flex-1 flex-col border-t-4 border-brand p-5">
                   <h3 className="text-lg font-bold">{m.name}</h3>
                   <p className="mt-1 text-sm text-muted">{h.machines.types[m.type]}</p>
-                  {m.photo && (
-                    <p className="mt-auto pt-4 text-xs text-muted/80">
-                      {m.photo.kind === "own" ? t.own : t.maker}
-                    </p>
-                  )}
                 </div>
               </li>
             ))}
           </ul>
+          <p className="mt-6 text-center text-xs text-muted">{t.makerNote}</p>
+        </Container>
+      </section>
+
+      <section>
+        <Container className="py-20 sm:py-24">
+          <Title center>{t.hallTitle}</Title>
+          <div className="mt-14 grid grid-cols-2 gap-3 lg:grid-cols-4">
+            {HALL.map((src) => (
+              <div key={src} className="relative aspect-[3/4] overflow-hidden bg-surface">
+                <Image
+                  src={src}
+                  alt={imgAlt(src, imgDict)}
+                  fill
+                  quality={85}
+                  sizes="(min-width: 1024px) 18rem, 50vw"
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </div>
         </Container>
       </section>
 
@@ -254,7 +274,7 @@ export default async function StrojniParkPage({
             <div className="order-2 mx-auto w-full max-w-md lg:order-1">
               <PhotoFrame
                 src="/img/stroji/podajalniki-palic.webp"
-                alt={t.feedTitle}
+                alt={imgAlt("/img/stroji/podajalniki-palic.webp", imgDict)}
                 aspect="aspect-[4/5]"
                 side="left"
                 sizes="(min-width: 1024px) 28rem, 100vw"

@@ -178,7 +178,7 @@ export default async function HomePage({
                   <div className="relative aspect-[3/4] overflow-hidden">
                     <Image
                       src={m.src}
-                      alt={m.name}
+                      alt={`${m.name} — CNC stroj v hali MOH, Škofja Loka`}
                       fill
                       quality={85}
                       sizes="(min-width: 1024px) 18rem, 50vw"

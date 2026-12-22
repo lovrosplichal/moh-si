@@ -124,6 +124,13 @@ export function PhotoFrame({
   );
 }
 
+const OPERATOR_ALT: Record<string, string> = {
+  sl: "Operater ob CNC stroju s kolaborativnim robotom v proizvodnji MOH",
+  en: "Operator at a CNC machine with a collaborative robot at MOH",
+  de: "Bediener an einer CNC-Maschine mit kollaborativem Roboter bei MOH",
+  it: "Operatore a una macchina CNC con robot collaborativo presso MOH",
+};
+
 export function CTASection({
   lang,
   dict,
@@ -143,7 +150,7 @@ export function CTASection({
         <div className="relative min-h-[220px]">
           <Image
             src="/img/hala/operater.webp"
-            alt=""
+            alt={OPERATOR_ALT[lang ?? "sl"] ?? OPERATOR_ALT.sl}
             fill
             sizes="(min-width: 768px) 40vw, 100vw"
             className="object-cover"
@@ -185,7 +192,7 @@ export function PageHero({
     <section className="relative isolate overflow-hidden bg-black">
       <Image
         src={image}
-        alt={imageAlt ?? ""}
+        alt={imageAlt ?? `${title} — MOH, CNC struženje, Škofja Loka`}
         fill
         priority
         quality={85}
