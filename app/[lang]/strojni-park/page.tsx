@@ -209,7 +209,7 @@ export default async function StrojniParkPage({
               <dl className="mt-10 grid grid-cols-3 gap-3 sm:gap-4">
                 {t.facts.map(([v, l]) => (
                   <div key={l} className="border-l-4 border-brand pl-3 sm:pl-4">
-                    <dd className="whitespace-nowrap text-xl font-bold sm:text-3xl">{v}</dd>
+                    <dd className="whitespace-nowrap text-lg font-bold sm:text-3xl">{v}</dd>
                     <dt className="mt-1 text-sm text-muted">{l}</dt>
                   </div>
                 ))}
