@@ -75,7 +75,7 @@ export function RFQForm({
     for (const f of files) fd.append("files", f);
 
     try {
-      const res = await fetch("/api/rfq", { method: "POST", body: fd });
+      const res = await fetch("/api/rfq/", { method: "POST", body: fd });
       if (!res.ok) {
         const data = await res.json().catch(() => null);
         setStatus({ kind: "error", message: data?.error ?? dict.errors.generic });
