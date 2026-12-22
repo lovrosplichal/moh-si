@@ -136,7 +136,7 @@
     "dekorativni": {
       "meta": {
         "title": "Möbelbeschläge — Edelstahl-Rosetten, Distanzstücke, Schrauben",
-        "description": "Präzise Dreh- und Frästeile für Möbel- und dekorative Anwendungen — Rosetten, Distanzstücke, Einsätze, Schrauben. Überwiegend aus Edelstahl, mit konstanter Chargenwiederholbarkeit."
+        "description": "Präzise Drehteile für Möbel- und dekorative Anwendungen — Rosetten, Distanzstücke, Einsätze, Schrauben. Überwiegend aus Edelstahl, mit konstanter Chargenwiederholbarkeit."
       },
       "eyebrow": "Möbelbeschläge",
       "title": "Präzise Metallteile für Möbel- und dekorative Anwendungen",
@@ -158,7 +158,7 @@
       "capabilities": [
         {
           "title": "Rosetten und Türbeschläge",
-          "body": "Dreh- und Frästeile für Tür- und Möbelrosetten."
+          "body": "Drehteile für Tür- und Möbelrosetten."
         },
         {
           "title": "Distanzstücke",
@@ -248,11 +248,11 @@
     "motorsport": {
       "meta": {
         "title": "Motorsport — Buchsen, Wellen, Aluminiumgehäuse",
-        "description": "Präzise Dreh- und Frästeile für Motorsport- und Performance-Anwendungen — Buchsen, Wellen, Aluminiumgehäuse und Distanzstücke. Bearbeitung von kundenseitig geliefertem Material auf Anfrage."
+        "description": "Präzise Drehteile für Motorsport- und Performance-Anwendungen — Buchsen, Wellen, Aluminiumgehäuse und Distanzstücke. Bearbeitung von kundenseitig geliefertem Material auf Anfrage."
       },
       "eyebrow": "Motorsport",
       "title": "CNC-Teile für Motorsport- und Performance-Anwendungen",
-      "intro": "Präzise Dreh- und Frästeile — Buchsen, Wellen, Aluminiumgehäuse, Distanzstücke und Funktionsteile, die in Motorsport- und Performance-Anwendungen zum Einsatz kommen. Wir bearbeiten verschiedene Materialien; auf Wunsch können wir auch vom Kunden geliefertes Material bearbeiten. Enge Toleranzen, verlässliche Dokumentation und flexible Serien — für Entwicklungs- und Serienprojekte.",
+      "intro": "Präzise Drehteile — Buchsen, Wellen, Aluminiumgehäuse, Distanzstücke und Funktionsteile, die in Motorsport- und Performance-Anwendungen zum Einsatz kommen. Wir bearbeiten verschiedene Materialien; auf Wunsch können wir auch vom Kunden geliefertes Material bearbeiten. Enge Toleranzen, verlässliche Dokumentation und flexible Serien — für Entwicklungs- und Serienprojekte.",
       "reasons": [
         {
           "title": "Buchsen, Wellen, Gehäuse",
@@ -349,7 +349,7 @@
       "faq": [
         {
           "q": "Was fertigen Sie für den Motorsport?",
-          "a": "Präzisionsgedrehte und -gefräste Komponenten wie Buchsen und Wellen, oft aus kundenseitig geliefertem Material, in engen Toleranzen."
+          "a": "Präzisionsgedrehte Komponenten wie Buchsen und Wellen, oft aus kundenseitig geliefertem Material, in engen Toleranzen."
         },
         {
           "q": "Bearbeiten Sie kundenseitig geliefertes Material?",
@@ -364,11 +364,11 @@
     "hidravlika": {
       "meta": {
         "title": "Hydraulik — CNC-Teile für anspruchsvolle Hydraulik-Baugruppen",
-        "description": "Dreh- und Frästeile für Hydraulik-Baugruppen: Gehäuse, Kolbenstangen, Verteiler, Einsätze. Stabiler Chargen-Durchsatz, Materialrückverfolgbarkeit und enge geometrische Toleranzen."
+        "description": "Drehteile für Hydraulik-Baugruppen: Gehäuse, Kolbenstangen, Verteiler, Einsätze. Stabiler Chargen-Durchsatz, Materialrückverfolgbarkeit und enge geometrische Toleranzen."
       },
       "eyebrow": "Hydraulik",
       "title": "CNC-Teile für anspruchsvolle Hydraulik-Baugruppen",
-      "intro": "Dreh- und Frästeile für Hydraulik-Baugruppen — Gehäuse, Kolbenstangen, Verteiler und Einsätze. Hydraulik verlangt enge Geometrie, kontrollierte Oberflächen und zuverlässige Materialrückverfolgbarkeit; all dies sind unsere Standards.",
+      "intro": "Drehteile für Hydraulik-Baugruppen — Gehäuse, Kolbenstangen, Verteiler und Einsätze. Hydraulik verlangt enge Geometrie, kontrollierte Oberflächen und zuverlässige Materialrückverfolgbarkeit; all dies sind unsere Standards.",
       "reasons": [
         {
           "title": "Enge Geometrie",
@@ -394,7 +394,7 @@
         },
         {
           "title": "Verteiler und Manifolds",
-          "body": "Frästeile mit internen Kanälen und Anschlusspunkten."
+          "body": "Teile mit internen Kanälen und Anschlusspunkten, bearbeitet mit angetriebenen Werkzeugen."
         },
         {
           "title": "Ventilsitze und Einsätze",

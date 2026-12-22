@@ -42,7 +42,7 @@
       "capabilities": [
         {
           "title": "Complete machining from bar",
-          "body": "Turning, milling, drilling and finishing the part in a single setup."
+          "body": "Turning, drilling and live-tool machining — the part finished in a single setup."
         },
         {
           "title": "Y-axis and sub-spindle",
@@ -136,7 +136,7 @@
     "dekorativni": {
       "meta": {
         "title": "Furniture hardware — stainless rosettes, spacers, screws",
-        "description": "Precision turned and milled parts for furniture and decorative applications — rosettes, spacers, inserts, screws. Mainly in stainless steels, with consistent batch repeatability."
+        "description": "Precision turned parts for furniture and decorative applications — rosettes, spacers, inserts, screws. Mainly in stainless steels, with consistent batch repeatability."
       },
       "eyebrow": "Furniture hardware",
       "title": "Precision metal parts for furniture and decorative applications",
@@ -158,7 +158,7 @@
       "capabilities": [
         {
           "title": "Rosettes and door hardware",
-          "body": "Turned and milled parts for door and furniture rosettes."
+          "body": "Turned parts for door and furniture rosettes."
         },
         {
           "title": "Spacers",
@@ -248,11 +248,11 @@
     "motorsport": {
       "meta": {
         "title": "Motorsport — bushings, shafts, aluminium housings",
-        "description": "Precision turned and milled parts for motorsport and performance applications — bushings, shafts, aluminium housings and spacers. Machining of customer-supplied material on request."
+        "description": "Precision turned parts for motorsport and performance applications — bushings, shafts, aluminium housings and spacers. Machining of customer-supplied material on request."
       },
       "eyebrow": "Motorsport",
       "title": "CNC parts for motorsport and performance applications",
-      "intro": "Precision turned and milled parts — bushings, shafts, aluminium housings, spacers and functional components that find their use in motorsport and performance applications. We machine various materials; if the customer wishes, we can also machine material they supply themselves. Tight tolerances, reliable documentation and flexible batches — for development and serial projects.",
+      "intro": "Precision turned parts — bushings, shafts, aluminium housings, spacers and functional components that find their use in motorsport and performance applications. We machine various materials; if the customer wishes, we can also machine material they supply themselves. Tight tolerances, reliable documentation and flexible batches — for development and serial projects.",
       "reasons": [
         {
           "title": "Bushings, shafts, housings",
@@ -349,7 +349,7 @@
       "faq": [
         {
           "q": "What do you produce for motorsport?",
-          "a": "Precision turned and milled components such as bushings and shafts, often from customer-supplied material, to tight tolerances."
+          "a": "Precision turned components such as bushings and shafts, often from customer-supplied material, to tight tolerances."
         },
         {
           "q": "Do you machine customer-supplied material?",
@@ -364,11 +364,11 @@
     "hidravlika": {
       "meta": {
         "title": "Hydraulics — CNC parts for demanding hydraulic assemblies",
-        "description": "Turned and milled parts for hydraulic assemblies: housings, piston rods, manifolds, inserts. Stable batch throughput, material traceability and tight geometric tolerances."
+        "description": "Turned parts for hydraulic assemblies: housings, piston rods, manifolds, inserts. Stable batch throughput, material traceability and tight geometric tolerances."
       },
       "eyebrow": "Hydraulics",
       "title": "CNC parts for demanding hydraulic assemblies",
-      "intro": "Turned and milled parts for hydraulic assemblies — housings, piston rods, manifolds and inserts. Hydraulics demand tight geometry, controlled surfaces and reliable material traceability; all of these are our standards.",
+      "intro": "Turned parts for hydraulic assemblies — housings, piston rods, manifolds and inserts. Hydraulics demand tight geometry, controlled surfaces and reliable material traceability; all of these are our standards.",
       "reasons": [
         {
           "title": "Tight geometry",
@@ -394,7 +394,7 @@
         },
         {
           "title": "Manifolds and distributors",
-          "body": "Milled parts with internal channels and connection points."
+          "body": "Parts with internal channels and connection points, machined with live tools."
         },
         {
           "title": "Valve seats and inserts",

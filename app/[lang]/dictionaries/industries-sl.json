@@ -42,7 +42,7 @@
       "capabilities": [
         {
           "title": "Kompletna obdelava iz palic",
-          "body": "Struženje, rezkanje, vrtanje in dokončanje kosa v eni vpetosti."
+          "body": "Struženje, vrtanje in obdelava z gnanimi orodji — kos dokončan v eni vpetosti."
         },
         {
           "title": "Y-os in subspindle",
@@ -136,7 +136,7 @@
     "dekorativni": {
       "meta": {
         "title": "Pohištveni elementi — inox rozete, distančniki, vijaki",
-        "description": "Precizni struženi in rezkani kosi za pohištvene in dekorativne aplikacije — rozete, distančniki, inserti, vijaki. Pretežno iz nerjavnih jekel (inox), z dosledno serijsko ponovljivostjo."
+        "description": "Precizni struženi kosi za pohištvene in dekorativne aplikacije — rozete, distančniki, inserti, vijaki. Pretežno iz nerjavnih jekel (inox), z dosledno serijsko ponovljivostjo."
       },
       "eyebrow": "Pohištveni elementi",
       "title": "Precizni kovinski kosi za pohištvene in dekorativne aplikacije",
@@ -158,7 +158,7 @@
       "capabilities": [
         {
           "title": "Rozete in vratna okovja",
-          "body": "Struženi in rezkani kosi za vratne in pohištvene rozete."
+          "body": "Struženi kosi za vratne in pohištvene rozete."
         },
         {
           "title": "Distančniki",
@@ -248,11 +248,11 @@
     "motorsport": {
       "meta": {
         "title": "Motorsport — puše, gredi, aluminijasta ohišja",
-        "description": "Precizni struženi in rezkani kosi za motorsport in performance aplikacije — puše, gredi, aluminijasta ohišja in distančniki. Obdelava materiala stranke po dogovoru."
+        "description": "Precizni struženi kosi za motorsport in performance aplikacije — puše, gredi, aluminijasta ohišja in distančniki. Obdelava materiala stranke po dogovoru."
       },
       "eyebrow": "Motorsport",
       "title": "CNC kosi za motorsport in performance aplikacije",
-      "intro": "Precizni struženi in rezkani kosi — puše, gredi, aluminijasta ohišja, distančniki in funkcionalni kosi, ki najdejo uporabo v motorsport in performance aplikacijah. Obdelujemo različne materiale; če stranka želi, lahko obdelujemo tudi material, ki ga sama dobavi. Ozke tolerance, zanesljiva dokumentacija in fleksibilne serije — za razvojne in serijske projekte.",
+      "intro": "Precizni struženi kosi — puše, gredi, aluminijasta ohišja, distančniki in funkcionalni kosi, ki najdejo uporabo v motorsport in performance aplikacijah. Obdelujemo različne materiale; če stranka želi, lahko obdelujemo tudi material, ki ga sama dobavi. Ozke tolerance, zanesljiva dokumentacija in fleksibilne serije — za razvojne in serijske projekte.",
       "reasons": [
         {
           "title": "Puše, gredi, ohišja",
@@ -364,11 +364,11 @@
     "hidravlika": {
       "meta": {
         "title": "Hidravlika — CNC kosi za zahtevne hidravlične sklope",
-        "description": "Struženi in rezkani kosi za hidravlične sklope: ohišja, batnice, manifoldi, inserti. Stabilna pretočnost serij, materialna sledljivost in ozke geometrijske tolerance."
+        "description": "Struženi kosi za hidravlične sklope: ohišja, batnice, manifoldi, inserti. Stabilna pretočnost serij, materialna sledljivost in ozke geometrijske tolerance."
       },
       "eyebrow": "Hidravlika",
       "title": "CNC kosi za zahtevne hidravlične sklope",
-      "intro": "Struženi in rezkani kosi za hidravlične sklope — ohišja, batnice, manifoldi in inserti. Hidravlika zahteva tesno geometrijo, kontrolirane površine in zanesljivo materialno sledljivost; vse to so naši standardi.",
+      "intro": "Struženi kosi za hidravlične sklope — ohišja, batnice, manifoldi in inserti. Hidravlika zahteva tesno geometrijo, kontrolirane površine in zanesljivo materialno sledljivost; vse to so naši standardi.",
       "reasons": [
         {
           "title": "Tesna geometrija",
@@ -394,7 +394,7 @@
         },
         {
           "title": "Manifoldi in razdelilniki",
-          "body": "Rezkani kosi z internimi kanali in priključnimi mesti."
+          "body": "Kosi z notranjimi kanali in priključnimi mesti, obdelani z gnanimi orodji."
         },
         {
           "title": "Ventilski sedeži in inserti",

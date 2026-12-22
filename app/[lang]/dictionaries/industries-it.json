@@ -42,7 +42,7 @@
       "capabilities": [
         {
           "title": "Lavorazione completa da barra",
-          "body": "Tornitura, fresatura, foratura e completamento del pezzo in un solo fissaggio."
+          "body": "Tornitura, foratura e lavorazione con utensili motorizzati — pezzo finito in un solo fissaggio."
         },
         {
           "title": "Asse Y e sub-mandrino",
@@ -136,7 +136,7 @@
     "dekorativni": {
       "meta": {
         "title": "Componenti per arredo — rosette, distanziali, viti in inox",
-        "description": "Pezzi torniti e fresati di precisione per applicazioni di arredo e decorative — rosette, distanziali, inserti, viti. Prevalentemente in acciaio inox, con ripetibilità costante del lotto."
+        "description": "Pezzi torniti di precisione per applicazioni di arredo e decorative — rosette, distanziali, inserti, viti. Prevalentemente in acciaio inox, con ripetibilità costante del lotto."
       },
       "eyebrow": "Componenti per arredo",
       "title": "Pezzi metallici di precisione per applicazioni di arredo e decorative",
@@ -158,7 +158,7 @@
       "capabilities": [
         {
           "title": "Rosette e ferramenta per porte",
-          "body": "Pezzi torniti e fresati per rosette per porte e arredo."
+          "body": "Pezzi torniti per rosette per porte e arredo."
         },
         {
           "title": "Distanziali",
@@ -248,11 +248,11 @@
     "motorsport": {
       "meta": {
         "title": "Motorsport — boccole, alberi, scatole in alluminio",
-        "description": "Pezzi torniti e fresati di precisione per applicazioni motorsport e performance — boccole, alberi, scatole in alluminio e distanziali. Lavorazione di materiale fornito dal cliente su richiesta."
+        "description": "Pezzi torniti di precisione per applicazioni motorsport e performance — boccole, alberi, scatole in alluminio e distanziali. Lavorazione di materiale fornito dal cliente su richiesta."
       },
       "eyebrow": "Motorsport",
       "title": "Pezzi CNC per applicazioni motorsport e performance",
-      "intro": "Pezzi torniti e fresati di precisione — boccole, alberi, scatole in alluminio, distanziali e pezzi funzionali che trovano impiego in applicazioni motorsport e performance. Lavoriamo vari materiali; su richiesta del cliente possiamo lavorare anche materiale fornito da lui. Tolleranze strette, documentazione affidabile e serie flessibili — per progetti di sviluppo e di serie.",
+      "intro": "Pezzi torniti di precisione — boccole, alberi, scatole in alluminio, distanziali e pezzi funzionali che trovano impiego in applicazioni motorsport e performance. Lavoriamo vari materiali; su richiesta del cliente possiamo lavorare anche materiale fornito da lui. Tolleranze strette, documentazione affidabile e serie flessibili — per progetti di sviluppo e di serie.",
       "reasons": [
         {
           "title": "Boccole, alberi, scatole",
@@ -349,7 +349,7 @@
       "faq": [
         {
           "q": "Cosa producete per il motorsport?",
-          "a": "Componenti torniti e fresati di precisione come boccole e alberi, spesso da materiale fornito dal cliente, con tolleranze strette."
+          "a": "Componenti torniti di precisione come boccole e alberi, spesso da materiale fornito dal cliente, con tolleranze strette."
         },
         {
           "q": "Lavorate materiale fornito dal cliente?",
@@ -364,11 +364,11 @@
     "hidravlika": {
       "meta": {
         "title": "Idraulica — pezzi CNC per assiemi idraulici esigenti",
-        "description": "Pezzi torniti e fresati per assiemi idraulici: scatole, steli pistone, manifold, inserti. Flusso di serie stabile, tracciabilità materiale e tolleranze geometriche strette."
+        "description": "Pezzi torniti per assiemi idraulici: scatole, steli pistone, manifold, inserti. Flusso di serie stabile, tracciabilità materiale e tolleranze geometriche strette."
       },
       "eyebrow": "Idraulica",
       "title": "Pezzi CNC per assiemi idraulici esigenti",
-      "intro": "Pezzi torniti e fresati per assiemi idraulici — scatole, steli pistone, manifold e inserti. L'idraulica richiede geometria stretta, superfici controllate e tracciabilità materiale affidabile; tutto questo è il nostro standard.",
+      "intro": "Pezzi torniti per assiemi idraulici — scatole, steli pistone, manifold e inserti. L'idraulica richiede geometria stretta, superfici controllate e tracciabilità materiale affidabile; tutto questo è il nostro standard.",
       "reasons": [
         {
           "title": "Geometria stretta",
@@ -394,7 +394,7 @@
         },
         {
           "title": "Manifold e distributori",
-          "body": "Pezzi fresati con canali interni e punti di connessione."
+          "body": "Pezzi con canali interni e punti di connessione, lavorati con utensili motorizzati."
         },
         {
           "title": "Sedi valvola e inserti",

@@ -86,7 +86,7 @@
       "y": "lathe, Y-axis",
       "turning": "lathe",
       "vertical": "vertical lathe",
-      "milling": "machining centre (milling)"
+      "milling": "machining centre"
     },
     "barFeeders": "Bar feeders",
     "more": "Full machine park"
