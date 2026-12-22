@@ -17,13 +17,18 @@ const MACHINES: {
   src: string;
   count?: number;
 }[] = [
+  // Codes as in the CRM (Machine table). M-OB-03 Lynx 220LM was sold end of
+  // Nov 2026 and replaced by a Puma TT1800SY that is not in the CRM yet.
   { code: "M-OB-01", name: "Doosan Puma TT1300SYY", type: "twinY", src: K("puma-tt1300syy") },
-  { code: "M-OB-04", name: "Doosan Puma TT2100SYYB", type: "twinY", src: K("puma-tt2100syyb") },
   { code: "M-OB-02", name: "Doosan Puma TT1500SY", type: "twin", src: K("puma-tt1500sy") },
+  { code: "TT1800", name: "Doosan Puma TT1800SY", type: "twinY", src: K("puma-tt1800sy") },
+  { code: "M-OB-04", name: "Doosan Puma TT2100SYYB", type: "twinY", src: K("puma-tt2100syyb") },
   { code: "M-OB-05+17", name: "Doosan Lynx 2600SY", type: "y", src: K("lynx-2600sy"), count: 2 },
   { code: "M-OB-18", name: "Doosan Lynx 2100SY", type: "y", src: K("lynx-2100sy") },
-  { code: "M-OB-03", name: "Doosan Lynx 220M", type: "live", src: K("lynx-220m") },
-  { code: "M-OB-20", name: "Doosan Puma DNT 2600L", type: "turning", src: K("puma-dnt2600l") },
+  { code: "M-OB-06", name: "Doosan Lynx 220LSY", type: "y", src: K("lynx-220lsy") },
+  { code: "M-OB-20", name: "Doosan Puma DNT 2600", type: "turning", src: K("puma-dnt2600l") },
+  { code: "M-OB-07", name: "Mori Seiki SL-204", type: "turning", src: K("mori-seiki-sl") },
+  { code: "M-OB-16", name: "Spinner TC300", type: "live", src: K("spinner-tc300") },
   { code: "M-OB-13", name: "EMAG VL 2", type: "vertical", src: K("emag-vl2") },
   { code: "M-OB-11", name: "Brother Speedio S700X1", type: "milling", src: K("brother-speedio-s700x1") },
 ];
@@ -52,8 +57,8 @@ const T = {
     makerNote: "Slike strojev so slike proizvajalcev.",
     hallTitle: "Iz naše hale",
     title: "Strojni park",
-    intro: "Deset CNC strojev v naši hali v Škofji Loki. Večinoma so to Doosanove stružnice, ki delajo iste družine kosov, zato lahko en kos teče na več strojih hkrati.",
-    meta: "Strojni park MOH: 10 CNC strojev, dvovretenske stružnice Doosan z Y-osjo, Ø82 mm s palice, Ø220 mm v vpenjalni glavi.",
+    intro: "Trinajst CNC strojev v naši hali v Škofji Loki. Večinoma so to Doosanove stružnice, ki delajo iste družine kosov, zato lahko en kos teče na več strojih hkrati.",
+    meta: "Strojni park MOH: 13 CNC strojev, dvovretenske stružnice Doosan z Y-osjo, Ø82 mm s palice, Ø220 mm v vpenjalni glavi.",
     leadTitle: "Stroji, na katerih nastajajo vaši kosi",
     lead: [
       "Struženje je naše glavno delo, zato je večina strojev stružnic. Dvovretenske stružnice kos obdelajo z obeh strani v eni vpetosti, Y-os in gnana orodja pa dodajo izvrtine, utore in ploskve brez prestavljanja na drug stroj.",
@@ -62,7 +67,7 @@ const T = {
     facts: [
       ["Ø82 mm", "s palice, avtomatsko"],
       ["Ø220 mm", "v vpenjalni glavi"],
-      ["10", "CNC strojev"],
+      ["13", "CNC strojev"],
     ],
     listTitle: "Seznam strojev",
     feedTitle: "Podajalniki palic",
@@ -76,8 +81,8 @@ const T = {
     makerNote: "Machine pictures are the manufacturers' images.",
     hallTitle: "From our hall",
     title: "Machine park",
-    intro: "Ten CNC machines in our hall in Škofja Loka. Most of them are Doosan lathes that run the same families of parts, so one part can run on several machines at once.",
-    meta: "MOH machine park: 10 CNC machines, Doosan twin-spindle lathes with Y-axis, Ø82 mm bar-fed, Ø220 mm chuck work.",
+    intro: "Thirteen CNC machines in our hall in Škofja Loka. Most of them are Doosan lathes that run the same families of parts, so one part can run on several machines at once.",
+    meta: "MOH machine park: 13 CNC machines, Doosan twin-spindle lathes with Y-axis, Ø82 mm bar-fed, Ø220 mm chuck work.",
     leadTitle: "The machines your parts are made on",
     lead: [
       "Turning is our main work, so most of our machines are lathes. Twin-spindle lathes machine a part from both sides in one setup, while the Y-axis and live tools add holes, slots and flats without moving the part to another machine.",
@@ -86,7 +91,7 @@ const T = {
     facts: [
       ["Ø82 mm", "bar-fed, automatic"],
       ["Ø220 mm", "chuck work"],
-      ["10", "CNC machines"],
+      ["13", "CNC machines"],
     ],
     listTitle: "Machine list",
     feedTitle: "Bar feeders",
@@ -100,8 +105,8 @@ const T = {
     makerNote: "Die Maschinenbilder sind Herstellerbilder.",
     hallTitle: "Aus unserer Halle",
     title: "Maschinenpark",
-    intro: "Zehn CNC-Maschinen in unserer Halle in Škofja Loka. Die meisten sind Doosan-Drehmaschinen für dieselben Teilefamilien – ein Teil kann also auf mehreren Maschinen gleichzeitig laufen.",
-    meta: "Maschinenpark MOH: 10 CNC-Maschinen, Doosan-Doppelspindel-Drehmaschinen mit Y-Achse, Ø82 mm von der Stange, Ø220 mm im Futter.",
+    intro: "Dreizehn CNC-Maschinen in unserer Halle in Škofja Loka. Die meisten sind Doosan-Drehmaschinen für dieselben Teilefamilien – ein Teil kann also auf mehreren Maschinen gleichzeitig laufen.",
+    meta: "Maschinenpark MOH: 13 CNC-Maschinen, Doosan-Doppelspindel-Drehmaschinen mit Y-Achse, Ø82 mm von der Stange, Ø220 mm im Futter.",
     leadTitle: "Die Maschinen, auf denen Ihre Teile entstehen",
     lead: [
       "Drehen ist unsere Hauptarbeit, deshalb sind die meisten Maschinen Drehmaschinen. Doppelspindler bearbeiten ein Teil in einer Aufspannung von beiden Seiten, Y-Achse und angetriebene Werkzeuge ergänzen Bohrungen, Nuten und Flächen ohne Umspannen.",
@@ -110,7 +115,7 @@ const T = {
     facts: [
       ["Ø82 mm", "von der Stange, automatisch"],
       ["Ø220 mm", "im Futter"],
-      ["10", "CNC-Maschinen"],
+      ["13", "CNC-Maschinen"],
     ],
     listTitle: "Maschinenliste",
     feedTitle: "Stangenlader",
@@ -124,8 +129,8 @@ const T = {
     makerNote: "Le immagini delle macchine sono dei produttori.",
     hallTitle: "Dal nostro capannone",
     title: "Parco macchine",
-    intro: "Dieci macchine CNC nel nostro capannone a Škofja Loka. Sono per lo più torni Doosan che lavorano le stesse famiglie di pezzi, così un pezzo può girare su più macchine contemporaneamente.",
-    meta: "Parco macchine MOH: 10 macchine CNC, torni bimandrino Doosan con asse Y, Ø82 mm da barra, Ø220 mm in autocentrante.",
+    intro: "Tredici macchine CNC nel nostro capannone a Škofja Loka. Sono per lo più torni Doosan che lavorano le stesse famiglie di pezzi, così un pezzo può girare su più macchine contemporaneamente.",
+    meta: "Parco macchine MOH: 13 macchine CNC, torni bimandrino Doosan con asse Y, Ø82 mm da barra, Ø220 mm in autocentrante.",
     leadTitle: "Le macchine su cui nascono i vostri pezzi",
     lead: [
       "La tornitura è il nostro lavoro principale, per questo la maggior parte delle macchine sono torni. I bimandrino lavorano il pezzo da entrambi i lati in un solo piazzamento; asse Y e utensili motorizzati aggiungono fori, cave e piani senza spostarlo su un'altra macchina.",
@@ -134,7 +139,7 @@ const T = {
     facts: [
       ["Ø82 mm", "da barra, automatico"],
       ["Ø220 mm", "in autocentrante"],
-      ["10", "macchine CNC"],
+      ["13", "macchine CNC"],
     ],
     listTitle: "Elenco macchine",
     feedTitle: "Caricatori di barre",

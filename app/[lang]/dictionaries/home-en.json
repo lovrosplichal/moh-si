@@ -72,7 +72,7 @@
   },
   "machines": {
     "label": "Machine park",
-    "title": "Ten machines, mostly Doosan.",
+    "title": "Thirteen machines, mostly Doosan.",
     "body": "Several twin-spindle and Y-axis lathes run the same part families, so one part can run on more than one machine at a time.",
     "cols": {
       "code": "Code",

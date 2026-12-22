@@ -23,7 +23,7 @@ import {
 const MACHINE_TEASER = [
   { src: "/img/stroji/puma-tt1300syy.webp", name: "Doosan Puma TT1300SYY" },
   { src: "/img/stroji/lynx-2600sy.webp", name: "Doosan Lynx 2600SY" },
-  { src: "/img/stroji/puma-dnt2600.webp", name: "Doosan Puma DNT 2600L" },
+  { src: "/img/stroji/puma-dnt2600.webp", name: "Doosan Puma DNT 2600" },
   { src: "/img/stroji/brother-speedio.webp", name: "Brother Speedio" },
 ];
 

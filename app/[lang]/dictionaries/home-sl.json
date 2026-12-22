@@ -72,7 +72,7 @@
   },
   "machines": {
     "label": "Strojni park",
-    "title": "Deset strojev, večinoma Doosan.",
+    "title": "Trinajst strojev, večinoma Doosan.",
     "body": "Več dvovretenskih stružnic in stružnic z Y-osjo dela iste družine kosov, zato lahko isti kos teče na več strojih hkrati.",
     "cols": {
       "code": "Oznaka",

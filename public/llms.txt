@@ -6,7 +6,7 @@ Key facts:
 - Company: MOH, obdelava kovinskih izdelkov, d.o.o., Kidričeva cesta 101, 4220 Škofja Loka, Slovenia
 - VAT ID: SI21221685 · registered 2016 · 14 employees
 - Capability: bar-fed turning up to Ø82 mm (automated), chuck turning up to Ø220 mm; twin-spindle lathes, Y-axis, live tooling, single-setup machining
-- Machine park: 10 CNC machines, mostly Doosan (Puma TT1300SYY, TT1500, TT2100SYYB, DNT 2600L; Lynx 220M, 2100SY, 2× 2600SY), EMAG VL2 vertical lathe, Brother Speedio machining centre
+- Machine park: 13 CNC machines, mostly Doosan (Puma TT1300SYY, TT1500SY, TT1800SY, TT2100SYYB, DNT 2600; Lynx 2× 2600SY, 2100SY, 220LSY), Mori Seiki SL-204, Spinner TC300, EMAG VL2 vertical lathe, Brother Speedio machining centre
 - Typical parts: bushings, shafts, pins, axles, spacers, fittings, nuts
 - Batch sizes: 500 to 300,000 parts per year (no single pieces or prototypes)
 - Quality: ISO 9001 and ISO 14001 (SIQ); measurement reports, material traceability and certificates

@@ -72,7 +72,7 @@
   },
   "machines": {
     "label": "Maschinenpark",
-    "title": "Zehn Maschinen, überwiegend Doosan.",
+    "title": "Dreizehn Maschinen, überwiegend Doosan.",
     "body": "Mehrere Doppelspindel- und Y-Achs-Drehmaschinen fertigen dieselben Teilefamilien — ein Teil kann also auf mehreren Maschinen gleichzeitig laufen.",
     "cols": {
       "code": "Kennung",

@@ -7,12 +7,12 @@ import { alternatesFor, breadcrumbSchema } from "../seo";
 import { Breadcrumbs } from "../../components/Breadcrumbs";
 
 // Plain copy, facts only (company presentation + register): founded 2016,
-// 14 people, 10 CNC machines, 650+ projects, ISO 9001/14001.
+// 14 people, 13 CNC machines, 650+ projects, ISO 9001/14001.
 const T = {
   sl: {
     meta: {
       title: "O nas",
-      description: "MOH je strugarna iz Škofje Loke. Od leta 2016 izdelujemo CNC stružene kose v serijah za stranke v Sloveniji in po EU. 14 ljudi, 10 CNC strojev, ISO 9001 in 14001.",
+      description: "MOH je strugarna iz Škofje Loke. Od leta 2016 izdelujemo CNC stružene kose v serijah za stranke v Sloveniji in po EU. 14 ljudi, 13 CNC strojev, ISO 9001 in 14001.",
     },
     title: "O nas",
     intro: "Smo MOH, strugarna iz Škofje Loke. Od leta 2016 izdelujemo stružene kose v serijah za stranke v Sloveniji in po Evropi.",
@@ -25,7 +25,7 @@ const T = {
     facts: [
       ["2016", "leto ustanovitve"],
       ["14", "zaposlenih"],
-      ["10", "CNC strojev"],
+      ["13", "CNC strojev"],
       ["650+", "zaključenih projektov"],
     ],
     howTitle: "Kako delamo",
@@ -39,7 +39,7 @@ const T = {
   en: {
     meta: {
       title: "About us",
-      description: "MOH is a turning shop in Škofja Loka, Slovenia. Since 2016 we have been making CNC turned parts in series for customers in Slovenia and across the EU. 14 people, 10 CNC machines, ISO 9001 and 14001.",
+      description: "MOH is a turning shop in Škofja Loka, Slovenia. Since 2016 we have been making CNC turned parts in series for customers in Slovenia and across the EU. 14 people, 13 CNC machines, ISO 9001 and 14001.",
     },
     title: "About us",
     intro: "We are MOH, a turning shop in Škofja Loka, Slovenia. Since 2016 we have been making turned parts in series for customers in Slovenia and across Europe.",
@@ -52,7 +52,7 @@ const T = {
     facts: [
       ["2016", "founded"],
       ["14", "employees"],
-      ["10", "CNC machines"],
+      ["13", "CNC machines"],
       ["650+", "completed projects"],
     ],
     howTitle: "How we work",
@@ -66,7 +66,7 @@ const T = {
   de: {
     meta: {
       title: "Über uns",
-      description: "MOH ist eine Dreherei in Škofja Loka, Slowenien. Seit 2016 fertigen wir CNC-Drehteile in Serie für Kunden in Slowenien und in der EU. 14 Mitarbeiter, 10 CNC-Maschinen, ISO 9001 und 14001.",
+      description: "MOH ist eine Dreherei in Škofja Loka, Slowenien. Seit 2016 fertigen wir CNC-Drehteile in Serie für Kunden in Slowenien und in der EU. 14 Mitarbeiter, 13 CNC-Maschinen, ISO 9001 und 14001.",
     },
     title: "Über uns",
     intro: "Wir sind MOH, eine Dreherei in Škofja Loka, Slowenien. Seit 2016 fertigen wir Drehteile in Serie für Kunden in Slowenien und ganz Europa.",
@@ -79,7 +79,7 @@ const T = {
     facts: [
       ["2016", "gegründet"],
       ["14", "Mitarbeiter"],
-      ["10", "CNC-Maschinen"],
+      ["13", "CNC-Maschinen"],
       ["650+", "abgeschlossene Projekte"],
     ],
     howTitle: "Wie wir arbeiten",
@@ -93,7 +93,7 @@ const T = {
   it: {
     meta: {
       title: "Chi siamo",
-      description: "MOH è un'officina di tornitura a Škofja Loka, Slovenia. Dal 2016 produciamo pezzi torniti CNC in serie per clienti in Slovenia e nell'UE. 14 persone, 10 macchine CNC, ISO 9001 e 14001.",
+      description: "MOH è un'officina di tornitura a Škofja Loka, Slovenia. Dal 2016 produciamo pezzi torniti CNC in serie per clienti in Slovenia e nell'UE. 14 persone, 13 macchine CNC, ISO 9001 e 14001.",
     },
     title: "Chi siamo",
     intro: "Siamo MOH, un'officina di tornitura a Škofja Loka, in Slovenia. Dal 2016 produciamo pezzi torniti in serie per clienti in Slovenia e in tutta Europa.",
@@ -106,7 +106,7 @@ const T = {
     facts: [
       ["2016", "anno di fondazione"],
       ["14", "dipendenti"],
-      ["10", "macchine CNC"],
+      ["13", "macchine CNC"],
       ["650+", "progetti conclusi"],
     ],
     howTitle: "Come lavoriamo",

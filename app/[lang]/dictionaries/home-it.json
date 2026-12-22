@@ -72,7 +72,7 @@
   },
   "machines": {
     "label": "Parco macchine",
-    "title": "Dieci macchine, per lo più Doosan.",
+    "title": "Tredici macchine, per lo più Doosan.",
     "body": "Diversi torni bimandrino e con asse Y lavorano le stesse famiglie di pezzi, quindi un pezzo può girare su più macchine contemporaneamente.",
     "cols": {
       "code": "Codice",
