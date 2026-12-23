@@ -32,7 +32,7 @@ const MACHINE_TEASER = [
 
 // Only photos taken in our own shop.
 const GALLERY = [
-  { src: "/img/galerija/galerija_12.webp", className: "col-span-2 row-span-2" },
+  { src: "/img/galerija/galerija_14.webp", className: "col-span-2 row-span-2" },
   { src: "/img/galerija/galerija_9.webp", className: "" },
   { src: "/img/galerija/galerija_7.webp", className: "" },
   { src: "/img/galerija/galerija_16.webp", className: "" },
