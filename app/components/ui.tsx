@@ -177,7 +177,7 @@ export function CTASection({
 export function PageHero({
   title,
   intro,
-  image = "/img/hala/hala-zgoraj-v4.webp",
+  image = "/img/hala/hala-zgoraj-v5.webp",
   imageAlt,
   position = "object-center",
 }: {
