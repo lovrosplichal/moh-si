@@ -137,7 +137,7 @@ export async function generateMetadata({
     openGraph: {
       title: m.title,
       description: m.description,
-      images: [{ url: "/img/hala/hala-zgoraj-4.webp", width: 2400, height: 1330 }],
+      images: [{ url: "/img/hala/hala-zgoraj-5.webp", width: 2400, height: 1333 }],
     },
   };
 }
@@ -180,8 +180,8 @@ export default async function ONasPage({
       <PageHero
         title={t.title}
         intro={t.intro}
-        image="/img/hala/hala-zgoraj-4.webp"
-        imageAlt={imgAlt("/img/hala/hala-zgoraj-4.webp", imgDict)}
+        image="/img/hala/hala-zgoraj-5.webp"
+        imageAlt={imgAlt("/img/hala/hala-zgoraj-5.webp", imgDict)}
         position="object-[center_55%]"
       />
 

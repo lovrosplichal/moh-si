@@ -64,8 +64,8 @@ export default async function PanogePage({
       <PageHero
         title={t.hero.title}
         intro={t.hero.intro}
-        image="/img/hala/hala-zgoraj-4.webp"
-        imageAlt={imgAlt("/img/hala/hala-zgoraj-4.webp", imgDict)}
+        image="/img/hala/hala-zgoraj-5.webp"
+        imageAlt={imgAlt("/img/hala/hala-zgoraj-5.webp", imgDict)}
       />
 
       {/* Main industry */}
