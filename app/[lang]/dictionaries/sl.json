@@ -10,7 +10,7 @@
   },
   "cta": {
     "inquiry": "Povpraševanje",
-    "sendRfq": "Pošljite RFQ",
+    "sendRfq": "Pošljite povpraševanje",
     "menuOpen": "Odpri meni",
     "menuClose": "Zapri meni",
     "ariaHome": "MOH — Domov"
@@ -22,8 +22,8 @@
   },
   "ctaSection": {
     "title": "Imate načrt ali tehnično dokumentacijo?",
-    "body": "Pošljite nam povpraševanje (RFQ) in v kratkem času vam pripravimo ponudbo s tehničnim odzivom.",
-    "buttonPrimary": "Pošljite RFQ"
+    "body": "Pošljite nam povpraševanje in v kratkem času vam pripravimo ponudbo s tehničnim odzivom.",
+    "buttonPrimary": "Pošljite povpraševanje"
   },
   "footer": {
     "tagline": "Serijsko CNC struženje v Škofji Loki — od 500 do 300.000 kosov na leto, za stranke v Sloveniji in po EU.",
@@ -110,7 +110,7 @@
       "items": [
         {
           "title": "Hiter odziv",
-          "body": "Tehnično ovrednoten odziv na RFQ v 48 urah."
+          "body": "Tehnično ovrednoten odziv na povpraševanje v 48 urah."
         },
         {
           "title": "Izkušena ekipa",
@@ -165,7 +165,7 @@
           "context": "Hidravlični proizvajalec, AT"
         },
         {
-          "quote": "Hitri odzivi na RFQ in dosledne dobave. Tehnično znanje, ki se pozna.",
+          "quote": "Hitri odzivi na povpraševanja in dosledne dobave. Tehnično znanje, ki se pozna.",
           "role": "Vodja nabave",
           "context": "Industrijski partner, DE"
         }
@@ -283,7 +283,7 @@
         "Lastna 3D CMM",
         "ISO 9001 + 14001",
         "Slovenija in EU",
-        "Odziv na RFQ v 48 h"
+        "Odziv na povpraševanje v 48 h"
       ]
     }
   },
@@ -336,7 +336,7 @@
       },
       {
         "title": "Procesna in kakovostna podpora",
-        "body": "Tehnično ovrednotenje vsakega RFQ, izbira tehnologije in dokumentirana kontrola — od zagona serije do dobave.",
+        "body": "Tehnično ovrednotenje vsakega povpraševanja, izbira tehnologije in dokumentirana kontrola — od zagona serije do dobave.",
         "points": [
           "DFM povratne informacije",
           "Lastna CMM kontrola na 3D merilnem stroju DEA",
@@ -379,7 +379,7 @@
     "specs": {
       "eyebrow": "Tehnične specifikacije",
       "title": "Specifikacije v kratkem",
-      "intro": "Tehnične karakteristike, ki vam pomagajo hitro oceniti, ali smo pravi partner za vaš RFQ.",
+      "intro": "Tehnične karakteristike, ki vam pomagajo hitro oceniti, ali smo pravi partner za vaše povpraševanje.",
       "rows": [
         {
           "label": "Maks. premer struženja",
@@ -399,7 +399,7 @@
         },
         {
           "label": "Tolerance",
-          "value": "ozke tolerance, specifični razponi po RFQ"
+          "value": "ozke tolerance po zahtevah kupca"
         },
         {
           "label": "Površinska obdelava",
@@ -418,11 +418,11 @@
           "value": "Slovenija in EU"
         },
         {
-          "label": "Odziv na RFQ",
+          "label": "Odziv na povpraševanje",
           "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],
-      "footnote": "Specifični parametri (maks. dolžina kosa, tolerančni razponi, Ra površinske obdelave) se določajo po vsakem RFQ. Pošljite nam risbo ali 3D model in pripravimo tehnično ovrednoten odziv."
+      "footnote": "Specifični parametri (maks. dolžina kosa, tolerančni razponi, Ra površinske obdelave) se določijo za vsako povpraševanje posebej. Pošljite nam risbo ali 3D model in pripravimo tehnično ovrednoten odziv."
     },
     "faq": {
       "eyebrow": "Pogosta vprašanja",
@@ -442,12 +442,12 @@
           "a": "Karbonska in nerjavna jekla, aluminij in aluminijaste zlitine, hrome-molibdenska jekla, medenina, titan. Po dogovoru obdelamo tudi posebne materiale ali odkovke, ki nam jih dobavi naročnik."
         },
         {
-          "q": "Kako hiter je vaš odziv na RFQ?",
-          "a": "Trudimo se odgovoriti na vsako RFQ s tehnično ovrednotenim odzivom v 48 urah. Če potrebujete hitrejši odgovor, nam to označite v povpraševanju."
+          "q": "Kako hiter je vaš odziv na povpraševanje?",
+          "a": "Trudimo se odgovoriti na vsako povpraševanje s tehnično ovrednotenim odzivom v 48 urah. Če potrebujete hitrejši odgovor, nam to označite v povpraševanju."
         },
         {
           "q": "Kakšen je največji premer kosa, ki ga lahko izdelate?",
-          "a": "Maksimalni premer struženja je ø 220 mm (s palice do ø 82 mm). Specifični parametri (dolžina, tolerance, Ra) se določijo po vsakem RFQ — pošljite nam risbo ali 3D model in pripravimo odziv."
+          "a": "Maksimalni premer struženja je ø 220 mm (s palice do ø 82 mm). Specifični parametri (dolžina, tolerance, Ra) se določijo za vsako povpraševanje posebej — pošljite nam risbo ali 3D model in pripravimo odziv."
         }
       ]
     }
@@ -489,7 +489,7 @@
         },
         {
           "title": "Tehnična ekspertiza",
-          "body": "Desetletje izkušenj s kompleksnimi geometrijami nam omogoča, da že pri RFQ predlagamo procesne izboljšave in zmanjšamo tveganja."
+          "body": "Desetletje izkušenj s kompleksnimi geometrijami nam omogoča, da že pri povpraševanju predlagamo procesne izboljšave in zmanjšamo tveganja."
         },
         {
           "title": "Mednarodne dobave",
@@ -596,7 +596,7 @@
         {
           "step": "01",
           "title": "Tehnično ovrednotenje",
-          "body": "Vsak RFQ pregledamo z DFM logiko. Prepoznamo tvegane geometrije in predlagamo izboljšave še pred zagonom serije."
+          "body": "Vsako povpraševanje pregledamo z DFM logiko. Prepoznamo tvegane geometrije in predlagamo izboljšave še pred zagonom serije."
         },
         {
           "step": "02",
@@ -618,17 +618,17 @@
   },
   "kontakt": {
     "meta": {
-      "title": "Kontakt — RFQ in povpraševanja",
-      "description": "Pošljite nam povpraševanje (RFQ). Email info@moh.si. Hiter tehnično ovrednoten odziv na vsako povpraševanje."
+      "title": "Kontakt in povpraševanje",
+      "description": "Pošljite nam povpraševanje. Email info@moh.si. Hiter tehnično ovrednoten odziv na vsako povpraševanje."
     },
     "hero": {
       "eyebrow": "Kontakt",
-      "title": "Pošljite nam povpraševanje (RFQ)",
+      "title": "Pošljite nam povpraševanje",
       "intro": "Smo le en email oddaljeni. Pošljite nam dokumentacijo ali kratek opis kosa, in v kratkem času vam pripravimo tehnično ovrednoten odziv."
     },
     "contact": {
       "title": "Kontakt",
-      "intro": "Za RFQ in tehnična vprašanja smo dosegljivi prek vseh spodnjih kanalov.",
+      "intro": "Za povpraševanja in tehnična vprašanja smo dosegljivi prek vseh spodnjih kanalov.",
       "emailLabel": "Email",
       "phoneLabel": "Telefon",
       "whatsappLabel": "WhatsApp",
@@ -646,9 +646,9 @@
     }
   },
   "rfqForm": {
-    "title": "RFQ — Pošljite povpraševanje",
+    "title": "Pošljite povpraševanje",
     "intro": "Pošljite, kar imate trenutno na voljo — risbe, 3D modele, opis ali fotografije. Hitrejši kot pošljete dokumentacijo, hitrejši je naš odziv.",
-    "ariaLabel": "Obrazec za RFQ",
+    "ariaLabel": "Obrazec za povpraševanje",
     "fields": {
       "name": "Ime in priimek",
       "namePh": "Janez Novak",
@@ -751,7 +751,7 @@
     "privacy": {
       "meta": {
         "title": "Politika zasebnosti",
-        "description": "Politika zasebnosti MOH d.o.o. — kako obdelujemo osebne podatke, zbrane prek spletne strani in obrazca RFQ."
+        "description": "Politika zasebnosti MOH d.o.o. — kako obdelujemo osebne podatke, zbrane prek spletne strani in obrazca za povpraševanje."
       },
       "hero": {
         "eyebrow": "Zasebnost",
@@ -767,7 +767,7 @@
         },
         {
           "title": "Kateri podatki se zbirajo",
-          "body": "Prek obrazca za povpraševanje (RFQ) zbiramo: ime in priimek, ime podjetja, e-poštni naslov, telefonsko številko, predvideno letno količino, vrsto materiala, opis projekta in priložene datoteke (risbe, 3D modeli, fotografije). Vsi podatki so prostovoljno posredovani z namenom pridobitve tehnično ovrednotenega odziva."
+          "body": "Prek obrazca za povpraševanje zbiramo: ime in priimek, ime podjetja, e-poštni naslov, telefonsko številko, predvideno letno količino, vrsto materiala, opis projekta in priložene datoteke (risbe, 3D modeli, fotografije). Vsi podatki so prostovoljno posredovani z namenom pridobitve tehnično ovrednotenega odziva."
         },
         {
           "title": "Namen obdelave",
@@ -846,7 +846,7 @@
       ],
       "liability": {
         "title": "Odgovornost za vsebino",
-        "body": "Vsebine na tej spletni strani so pripravljene z največjo skrbnostjo. Kljub temu MOH d.o.o. ne prevzema odgovornosti za točnost, popolnost ali aktualnost vseh objavljenih informacij. Tehnične specifikacije, tolerance, dobavni pogoji in cene se določajo po vsakem RFQ in so del konkretne ponudbe ali pogodbe."
+        "body": "Vsebine na tej spletni strani so pripravljene z največjo skrbnostjo. Kljub temu MOH d.o.o. ne prevzema odgovornosti za točnost, popolnost ali aktualnost vseh objavljenih informacij. Tehnične specifikacije, tolerance, dobavni pogoji in cene se določijo za vsako povpraševanje posebej in so del konkretne ponudbe ali pogodbe."
       },
       "externalLinks": {
         "title": "Odgovornost za zunanje povezave",

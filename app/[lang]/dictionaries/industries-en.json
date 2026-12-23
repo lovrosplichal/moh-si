@@ -9,7 +9,7 @@
     "galleryEyebrow": "Gallery",
     "materialsEyebrow": "Materials",
     "materialsTitle": "Typical materials",
-    "materialsIntro": "Materials we most often machine for this sector. Specific alloys are determined per RFQ.",
+    "materialsIntro": "Materials we most often machine for this sector. Specific alloys are determined to customer requirements.",
     "specsEyebrow": "Specifications",
     "specsTitle": "Technical characteristics",
     "faqEyebrow": "FAQ",
@@ -87,7 +87,7 @@
         },
         {
           "label": "Tolerances",
-          "value": "IT6–IT9 standard, tight per RFQ"
+          "value": "IT6–IT9 standard, tight to customer requirements"
         },
         {
           "label": "Inspection",
@@ -151,7 +151,7 @@
           "body": "Stainless steels cover almost all our furniture series — for durability, appearance and suitability for further surface treatment."
         },
         {
-          "title": "Ready for polishing",
+          "title": "Ready for surface finishing",
           "body": "Parts prepared for further surface treatment — polishing, grinding, electroplating or PVD coatings."
         }
       ],
@@ -186,7 +186,7 @@
         "Brass",
         "Aluminium",
         "Carbon steels",
-        "Special alloys per RFQ"
+        "Special alloys to customer requirements"
       ],
       "specs": [
         {
@@ -203,7 +203,7 @@
         },
         {
           "label": "Surface finish",
-          "value": "Ra suitable for further polishing"
+          "value": "Ra suitable for further surface treatment"
         },
         {
           "label": "Inspection",
@@ -237,7 +237,7 @@
         },
         {
           "q": "Do you work with customer-supplied material?",
-          "a": "Yes. We machine to customer drawings and can work from customer-supplied material; specific alloys are defined per RFQ."
+          "a": "Yes. We machine to customer drawings and can work from customer-supplied material; specific alloys are defined to customer requirements."
         },
         {
           "q": "What is the minimum order?",
@@ -323,7 +323,7 @@
         },
         {
           "label": "Surface finish",
-          "value": "Ra per specification — critical surfaces per RFQ"
+          "value": "Ra per specification — critical surfaces to customer requirements"
         },
         {
           "label": "Inspection",
@@ -431,7 +431,7 @@
         },
         {
           "label": "Surface finish",
-          "value": "Ra per RFQ — critical sealing surfaces finely machined"
+          "value": "Ra to customer requirements — critical sealing surfaces finely machined"
         },
         {
           "label": "Inspection",

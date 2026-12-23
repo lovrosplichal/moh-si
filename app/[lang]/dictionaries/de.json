@@ -399,7 +399,7 @@
         },
         {
           "label": "Toleranzen",
-          "value": "Enge Toleranzen, spezifische Bereiche per RFQ"
+          "value": "Enge Toleranzen, spezifische Bereiche nach Kundenanforderung"
         },
         {
           "label": "Oberflächenbearbeitung",
@@ -422,7 +422,7 @@
           "value": "Technisch bewertete Antwort innerhalb von 48 Stunden"
         }
       ],
-      "footnote": "Spezifische Parameter (max. Teilelänge, Toleranzbereiche, Ra-Oberflächenwerte) werden pro RFQ bestimmt. Senden Sie uns eine Zeichnung oder ein 3D-Modell und wir bereiten eine technisch bewertete Antwort vor."
+      "footnote": "Spezifische Parameter (max. Teilelänge, Toleranzbereiche, Ra-Oberflächenwerte) werden nach Kundenanforderung bestimmt. Senden Sie uns eine Zeichnung oder ein 3D-Modell und wir bereiten eine technisch bewertete Antwort vor."
     },
     "faq": {
       "eyebrow": "FAQ",
@@ -447,7 +447,7 @@
         },
         {
           "q": "Wie groß ist der maximale Teiledurchmesser?",
-          "a": "Der maximale Drehdurchmesser beträgt ø 220 mm (von der Stange bis ø 82 mm). Spezifische Parameter (Länge, Toleranzen, Ra) werden pro RFQ bestimmt — senden Sie uns eine Zeichnung oder ein 3D-Modell und wir bereiten eine Antwort vor."
+          "a": "Der maximale Drehdurchmesser beträgt ø 220 mm (von der Stange bis ø 82 mm). Spezifische Parameter (Länge, Toleranzen, Ra) werden nach Kundenanforderung bestimmt — senden Sie uns eine Zeichnung oder ein 3D-Modell und wir bereiten eine Antwort vor."
         }
       ]
     }

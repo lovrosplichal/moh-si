@@ -35,7 +35,7 @@ const DEFAULT_LAYOUT: IndustryLayoutDict = {
   galleryEyebrow: "Galerija",
   materialsEyebrow: "Materiali",
   materialsTitle: "Tipični materiali",
-  materialsIntro: "Materiali, ki jih najpogosteje obdelujemo za to panogo. Specifične zlitine se določijo po RFQ.",
+  materialsIntro: "Materiali, ki jih najpogosteje obdelujemo za to panogo. Druge zlitine obdelujemo po potrebah kupca.",
   specsEyebrow: "Specifikacije",
   specsTitle: "Tehnične karakteristike",
   faqEyebrow: "Pogosta vprašanja",

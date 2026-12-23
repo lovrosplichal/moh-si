@@ -9,7 +9,7 @@
     "galleryEyebrow": "Galerija",
     "materialsEyebrow": "Materiali",
     "materialsTitle": "Tipični materiali",
-    "materialsIntro": "Materiali, ki jih najpogosteje obdelujemo za to panogo. Specifične zlitine se določijo po RFQ.",
+    "materialsIntro": "Materiali, ki jih najpogosteje obdelujemo za to panogo. Druge zlitine obdelujemo po potrebah kupca.",
     "specsEyebrow": "Specifikacije",
     "specsTitle": "Tehnične karakteristike",
     "faqEyebrow": "Pogosta vprašanja",
@@ -87,7 +87,7 @@
         },
         {
           "label": "Tolerance",
-          "value": "IT6–IT9 standardno, ozke po RFQ"
+          "value": "IT6–IT9 standardno, ožje po zahtevah kupca"
         },
         {
           "label": "Kontrola",
@@ -102,7 +102,7 @@
           "value": "Slovenija in EU"
         },
         {
-          "label": "Odziv na RFQ",
+          "label": "Odziv na povpraševanje",
           "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],
@@ -117,7 +117,7 @@
         "Industrijska robotska roka v avtomatizirani CNC proizvodnji",
         "Polirani kovinski kosi pripravljeni za dobavo"
       ],
-      "ctaNote": "Imate avtomobilski RFQ — bodisi za kompletno obdelavo iz palic ali finišne operacije na odkovkih? Pošljite nam risbo ali 3D model, pripravimo tehnično ovrednoten odziv s predlogi procesnih izboljšav.",
+      "ctaNote": "Imate povpraševanje za avtomobilski kos — bodisi za kompletno obdelavo iz palic ali finišne operacije na odkovkih? Pošljite nam risbo ali 3D model, pripravimo tehnično ovrednoten odziv s predlogi procesnih izboljšav.",
       "faq": [
         {
           "q": "Ali obdelujete kovane in tlačno lite polizdelke?",
@@ -151,7 +151,7 @@
           "body": "Nerjavna jekla pokrivajo skoraj vse naše pohištvene serije — zaradi vzdržljivosti, videza in primernosti za nadaljnjo površinsko obdelavo."
         },
         {
-          "title": "Pripravljenost za polirno obdelavo",
+          "title": "Pripravljeno za površinsko obdelavo",
           "body": "Kosi pripravljeni za nadaljnjo površinsko obdelavo — poliranje, brušenje, galvanske ali PVD prevleke."
         }
       ],
@@ -186,7 +186,7 @@
         "Medenina",
         "Aluminij",
         "Karbonska jekla",
-        "Posebne zlitine po RFQ"
+        "Posebne zlitine po potrebah kupca"
       ],
       "specs": [
         {
@@ -203,7 +203,7 @@
         },
         {
           "label": "Površinska obdelava",
-          "value": "Ra primerno za nadaljnjo polirno obdelavo"
+          "value": "Ra primerna za nadaljnjo površinsko obdelavo"
         },
         {
           "label": "Kontrola",
@@ -214,7 +214,7 @@
           "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
         },
         {
-          "label": "Odziv na RFQ",
+          "label": "Odziv na povpraševanje",
           "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],
@@ -237,7 +237,7 @@
         },
         {
           "q": "Ali delate iz materiala, ki ga dostavi kupec?",
-          "a": "Da. Obdelujemo po risbah kupca in lahko delamo iz dostavljenega materiala; specifične zlitine se določijo po RFQ."
+          "a": "Da. Obdelujemo po risbah kupca in lahko delamo iz dostavljenega materiala; posebne zlitine obdelujemo po potrebah kupca."
         },
         {
           "q": "Kakšna je najmanjša serija?",
@@ -323,14 +323,14 @@
         },
         {
           "label": "Površinska obdelava",
-          "value": "Ra po specifikaciji — kritične površine po RFQ"
+          "value": "Ra po specifikaciji — kritične površine po zahtevah kupca"
         },
         {
           "label": "Kontrola",
           "value": "Lastna 3D CMM, dokumentirane meritve"
         },
         {
-          "label": "Odziv na RFQ",
+          "label": "Odziv na povpraševanje",
           "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],
@@ -431,7 +431,7 @@
         },
         {
           "label": "Površinska obdelava",
-          "value": "Ra po RFQ — kritične tesnilne površine fino obdelane"
+          "value": "Ra po zahtevah kupca — kritične tesnilne površine fino obdelane"
         },
         {
           "label": "Kontrola",
@@ -442,7 +442,7 @@
           "value": "ISO 9001, ISO 14001 (SIQ, IQNet)"
         },
         {
-          "label": "Odziv na RFQ",
+          "label": "Odziv na povpraševanje",
           "value": "Tehnično ovrednoten odziv v 48 urah"
         }
       ],

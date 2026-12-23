@@ -399,7 +399,7 @@
         },
         {
           "label": "Tolerances",
-          "value": "Tight tolerances, specific ranges per RFQ"
+          "value": "Tight tolerances, specific ranges to customer requirements"
         },
         {
           "label": "Surface finish",
@@ -422,7 +422,7 @@
           "value": "Technically evaluated reply within 48 hours"
         }
       ],
-      "footnote": "Specific parameters (max. part length, tolerance ranges, Ra surface finish) are determined per RFQ. Send us a drawing or 3D model and we'll prepare a technically evaluated response."
+      "footnote": "Specific parameters (max. part length, tolerance ranges, Ra surface finish) are determined to customer requirements. Send us a drawing or 3D model and we'll prepare a technically evaluated response."
     },
     "faq": {
       "eyebrow": "FAQ",
@@ -447,7 +447,7 @@
         },
         {
           "q": "What's the maximum part diameter you can turn?",
-          "a": "Max turning diameter is ø 220 mm (bar-fed up to ø 82 mm). Specific parameters (length, tolerances, Ra) are determined per RFQ — send us a drawing or 3D model and we'll prepare a response."
+          "a": "Max turning diameter is ø 220 mm (bar-fed up to ø 82 mm). Specific parameters (length, tolerances, Ra) are determined to customer requirements — send us a drawing or 3D model and we'll prepare a response."
         }
       ]
     }
@@ -846,7 +846,7 @@
       ],
       "liability": {
         "title": "Content liability",
-        "body": "The content of this website has been prepared with the greatest care. Nevertheless MOH d.o.o. assumes no liability for the accuracy, completeness, or up-to-dateness of all published information. Technical specifications, tolerances, delivery terms, and prices are determined per RFQ and form part of a specific quote or contract."
+        "body": "The content of this website has been prepared with the greatest care. Nevertheless MOH d.o.o. assumes no liability for the accuracy, completeness, or up-to-dateness of all published information. Technical specifications, tolerances, delivery terms, and prices are determined to customer requirements and form part of a specific quote or contract."
       },
       "externalLinks": {
         "title": "External links",

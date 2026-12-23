@@ -9,7 +9,7 @@
     "galleryEyebrow": "Galleria",
     "materialsEyebrow": "Materiali",
     "materialsTitle": "Materiali tipici",
-    "materialsIntro": "Materiali che lavoriamo più spesso per questo settore. Leghe specifiche sono determinate per ogni RFQ.",
+    "materialsIntro": "Materiali che lavoriamo più spesso per questo settore. Altre leghe su richiesta del cliente.",
     "specsEyebrow": "Specifiche",
     "specsTitle": "Caratteristiche tecniche",
     "faqEyebrow": "FAQ",
@@ -87,7 +87,7 @@
         },
         {
           "label": "Tolleranze",
-          "value": "IT6–IT9 standard, strette per RFQ"
+          "value": "IT6–IT9 standard, strette su richiesta del cliente"
         },
         {
           "label": "Controllo",
@@ -151,7 +151,7 @@
           "body": "Gli acciai inox coprono quasi tutte le nostre serie per arredo — per durabilità, aspetto e idoneità a ulteriori trattamenti superficiali."
         },
         {
-          "title": "Pronti per la lucidatura",
+          "title": "Pronti per il trattamento superficiale",
           "body": "Pezzi preparati per ulteriore trattamento superficiale — lucidatura, smerigliatura, galvanica o rivestimenti PVD."
         }
       ],
@@ -186,7 +186,7 @@
         "Ottone",
         "Alluminio",
         "Acciai al carbonio",
-        "Leghe speciali per RFQ"
+        "Leghe speciali su richiesta del cliente"
       ],
       "specs": [
         {
@@ -203,7 +203,7 @@
         },
         {
           "label": "Finitura superficiale",
-          "value": "Ra adatto per ulteriore lucidatura"
+          "value": "Ra adatto a ulteriore trattamento superficiale"
         },
         {
           "label": "Controllo",
@@ -237,7 +237,7 @@
         },
         {
           "q": "Lavorate con materiale fornito dal cliente?",
-          "a": "Sì. Lavoriamo su disegno del cliente e possiamo partire da materiale fornito; le leghe specifiche sono definite per RFQ."
+          "a": "Sì. Lavoriamo su disegno del cliente e possiamo partire da materiale fornito; le leghe specifiche sono definite su richiesta del cliente."
         },
         {
           "q": "Qual è l'ordine minimo?",
@@ -323,7 +323,7 @@
         },
         {
           "label": "Finitura superficiale",
-          "value": "Ra secondo specifica — superfici critiche per RFQ"
+          "value": "Ra secondo specifica — superfici critiche su richiesta del cliente"
         },
         {
           "label": "Controllo",
@@ -431,7 +431,7 @@
         },
         {
           "label": "Finitura superficiale",
-          "value": "Ra per RFQ — superfici di tenuta critiche finemente lavorate"
+          "value": "Ra su richiesta del cliente — superfici di tenuta critiche finemente lavorate"
         },
         {
           "label": "Controllo",

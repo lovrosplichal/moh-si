@@ -9,7 +9,7 @@
     "galleryEyebrow": "Galerie",
     "materialsEyebrow": "Materialien",
     "materialsTitle": "Typische Materialien",
-    "materialsIntro": "Materialien, die wir am häufigsten für diese Branche bearbeiten. Spezifische Legierungen werden pro RFQ festgelegt.",
+    "materialsIntro": "Materialien, die wir am häufigsten für diese Branche bearbeiten. Spezifische Legierungen werden nach Kundenanforderung festgelegt.",
     "specsEyebrow": "Spezifikationen",
     "specsTitle": "Technische Eigenschaften",
     "faqEyebrow": "FAQ",
@@ -87,7 +87,7 @@
         },
         {
           "label": "Toleranzen",
-          "value": "IT6–IT9 Standard, eng pro RFQ"
+          "value": "IT6–IT9 Standard, eng nach Kundenanforderung"
         },
         {
           "label": "Kontrolle",
@@ -151,7 +151,7 @@
           "body": "Edelstähle decken fast alle unsere Möbel-Serien ab — wegen Beständigkeit, Optik und Eignung für weitere Oberflächenbehandlung."
         },
         {
-          "title": "Vorbereitet zum Polieren",
+          "title": "Vorbereitet für die Oberflächenbehandlung",
           "body": "Teile vorbereitet für weitere Oberflächenbehandlung — Polieren, Schleifen, Galvanik oder PVD-Beschichtungen."
         }
       ],
@@ -186,7 +186,7 @@
         "Messing",
         "Aluminium",
         "Kohlenstoffstähle",
-        "Spezielle Legierungen pro RFQ"
+        "Spezielle Legierungen nach Kundenanforderung"
       ],
       "specs": [
         {
@@ -203,7 +203,7 @@
         },
         {
           "label": "Oberflächenbearbeitung",
-          "value": "Ra geeignet für weiteres Polieren"
+          "value": "Ra geeignet für weitere Oberflächenbehandlung"
         },
         {
           "label": "Kontrolle",
@@ -237,7 +237,7 @@
         },
         {
           "q": "Arbeiten Sie mit kundenseitig geliefertem Material?",
-          "a": "Ja. Wir fertigen nach Kundenzeichnung und können aus geliefertem Material arbeiten; spezifische Legierungen werden pro RFQ festgelegt."
+          "a": "Ja. Wir fertigen nach Kundenzeichnung und können aus geliefertem Material arbeiten; spezifische Legierungen werden nach Kundenanforderung festgelegt."
         },
         {
           "q": "Wie hoch ist die Mindestbestellmenge?",
@@ -323,7 +323,7 @@
         },
         {
           "label": "Oberflächenbearbeitung",
-          "value": "Ra nach Spezifikation — kritische Oberflächen pro RFQ"
+          "value": "Ra nach Spezifikation — kritische Oberflächen nach Kundenanforderung"
         },
         {
           "label": "Kontrolle",
@@ -431,7 +431,7 @@
         },
         {
           "label": "Oberflächenbearbeitung",
-          "value": "Ra pro RFQ — kritische Dichtflächen fein bearbeitet"
+          "value": "Ra nach Kundenanforderung — kritische Dichtflächen fein bearbeitet"
         },
         {
           "label": "Kontrolle",
