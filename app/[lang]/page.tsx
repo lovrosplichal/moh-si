@@ -32,9 +32,9 @@ const MACHINE_TEASER = [
 
 // Only photos taken in our own shop.
 const GALLERY = [
-  { src: "/img/hala/hala-zgoraj-5.webp", className: "col-span-2 row-span-2" },
+  { src: "/img/galerija/galerija_12.webp", className: "col-span-2 row-span-2" },
   { src: "/img/galerija/galerija_9.webp", className: "" },
-  { src: "/img/galerija/galerija_12.webp", className: "" },
+  { src: "/img/galerija/galerija_7.webp", className: "" },
   { src: "/img/galerija/galerija_16.webp", className: "" },
   { src: "/img/stroji/notranjost-struznice.webp", className: "" },
   { src: "/img/galerija/galerija_11.webp", className: "col-span-2" },
