@@ -32,7 +32,7 @@ const MACHINE_TEASER = [
 
 // Only photos taken in our own shop.
 const GALLERY = [
-  { src: "/img/galerija/galerija_14.webp", className: "col-span-2 row-span-2" },
+  { src: "/img/galerija/galerija_8.webp", className: "col-span-2 row-span-2" },
   { src: "/img/galerija/galerija_9.webp", className: "" },
   { src: "/img/galerija/galerija_7.webp", className: "" },
   { src: "/img/galerija/galerija_16.webp", className: "" },
@@ -206,12 +206,12 @@ export default async function HomePage({
       {/* Full-bleed shop photo */}
       <section className="relative h-[42vh] min-h-[260px] overflow-hidden bg-slate-900 sm:h-[72vh] sm:min-h-[420px]">
         <Image
-          src="/img/hala/hala-zgoraj-v6.webp"
-          alt={imgAlt("/img/hala/hala-zgoraj-v6.webp", imgDict)}
+          src="/img/galerija/galerija_14.webp"
+          alt={imgAlt("/img/galerija/galerija_14.webp", imgDict)}
           fill
           quality={85}
           sizes="100vw"
-          className="object-cover object-[center_60%]"
+          className="object-cover object-center"
         />
       </section>
 
