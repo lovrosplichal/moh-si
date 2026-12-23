@@ -596,7 +596,7 @@
         {
           "step": "01",
           "title": "Technische Bewertung",
-          "body": "Jede Anfrage wird mit DFM-Logik geprüft. Wir erkennen riskante Geometrien und schlagen Verbesserungen vor, noch bevor die Serie startet."
+          "body": "Wir prüfen jede Zeichnung auch aus Fertigungssicht (DFM). Wir weisen auf kritische Stellen hin — enge Toleranzen, dünne Wände, tiefe Bohrungen — und schlagen Änderungen vor, die das Teil günstiger oder prozesssicherer machen, noch bevor die Serie startet."
         },
         {
           "step": "02",

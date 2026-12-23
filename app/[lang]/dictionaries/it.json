@@ -596,7 +596,7 @@
         {
           "step": "01",
           "title": "Valutazione tecnica",
-          "body": "Ogni RFQ viene esaminata con logica DFM. Identifichiamo geometrie a rischio e proponiamo miglioramenti prima dell'avvio della serie."
+          "body": "Esaminiamo ogni disegno anche dal punto di vista della produzione (DFM). Segnaliamo i punti critici — tolleranze strette, pareti sottili, fori profondi — e proponiamo modifiche che rendono il pezzo più economico o più affidabile, prima dell'avvio della serie."
         },
         {
           "step": "02",

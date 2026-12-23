@@ -596,7 +596,7 @@
         {
           "step": "01",
           "title": "Technical evaluation",
-          "body": "Every RFQ is reviewed with DFM thinking. We identify risky geometries and propose improvements before the batch is launched."
+          "body": "We review every drawing from a manufacturing point of view (DFM). We flag features that could cause trouble — tight tolerances, thin walls, deep bores — and suggest changes that make the part cheaper or more robust before the batch is launched."
         },
         {
           "step": "02",

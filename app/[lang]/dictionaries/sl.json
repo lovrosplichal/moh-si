@@ -338,7 +338,7 @@
         "title": "Procesna in kakovostna podpora",
         "body": "Tehnično ovrednotenje vsakega povpraševanja, izbira tehnologije in dokumentirana kontrola — od zagona serije do dobave.",
         "points": [
-          "DFM povratne informacije",
+          "Predlogi za lažjo izdelavo",
           "Lastna CMM kontrola na 3D merilnem stroju DEA",
           "Dokumentacija sledljivosti"
         ]
@@ -596,7 +596,7 @@
         {
           "step": "01",
           "title": "Tehnično ovrednotenje",
-          "body": "Vsako povpraševanje pregledamo z DFM logiko. Prepoznamo tvegane geometrije in predlagamo izboljšave še pred zagonom serije."
+          "body": "Vsako risbo pregledamo tudi s strani izdelave. Opozorimo na mesta, ki bi lahko delala težave — ozke tolerance, tanke stene, globoke izvrtine — in predlagamo spremembe, ki kos pocenijo ali naredijo zanesljivejšega, še preden zaženemo serijo."
         },
         {
           "step": "02",
