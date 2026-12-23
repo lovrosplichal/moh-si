@@ -165,7 +165,7 @@ export async function generateMetadata({
     openGraph: {
       title: t.title,
       description: t.meta,
-      images: [{ url: "/img/hala/hala-zgoraj-v5.webp", width: 2400, height: 1150 }],
+      images: [{ url: "/img/hala/hala-zgoraj-v6.webp", width: 2400, height: 1150 }],
     },
   };
 }
@@ -194,7 +194,7 @@ export default async function StrojniParkPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema(lang, crumbs)) }}
       />
       <Breadcrumbs lang={lang} items={crumbs} />
-      <PageHero title={t.title} intro={t.intro} image="/img/hala/hala-zgoraj-v5.webp" />
+      <PageHero title={t.title} intro={t.intro} image="/img/hala/hala-zgoraj-v6.webp" />
 
       <section>
         <Container className="py-20 sm:py-24">

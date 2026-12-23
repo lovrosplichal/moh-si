@@ -120,7 +120,7 @@ const T = {
   },
 } as const;
 
-const HALL = ["/img/hala/hala-zgoraj-v5.webp", "/img/galerija/galerija_15.webp", "/img/hala/operater-m.webp"];
+const HALL = ["/img/hala/hala-zgoraj-v6.webp", "/img/galerija/galerija_15.webp", "/img/hala/operater-m.webp"];
 
 export async function generateMetadata({
   params,

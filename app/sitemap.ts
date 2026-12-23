@@ -22,7 +22,7 @@ const ROUTES: Entry[] = [
     priority: 1,
     freq: "monthly",
     images: [
-      `${BASE_URL}/img/hala/hala-zgoraj-v5.webp`,
+      `${BASE_URL}/img/hala/hala-zgoraj-v6.webp`,
       ...["galerija_2", "galerija_12", "galerija_11", "galerija_3", "galerija_8"].map(G),
     ],
   },
@@ -45,7 +45,7 @@ const ROUTES: Entry[] = [
     key: "about",
     priority: 0.7,
     freq: "monthly",
-    images: [`${BASE_URL}/img/team/direktor.webp`, `${BASE_URL}/img/hala/hala-zgoraj-v5.webp`],
+    images: [`${BASE_URL}/img/team/direktor.webp`, `${BASE_URL}/img/hala/hala-zgoraj-v6.webp`],
   },
   { key: "contact", priority: 0.9, freq: "yearly", images: [G("galerija_2")] },
   { key: "privacy", priority: 0.3, freq: "yearly", images: [] },
