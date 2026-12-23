@@ -33,7 +33,7 @@ const T = {
     how: [
       ["Ista kakovost pri vsaki dobavi", "Najbolje se znajdemo pri kosih, ki jih stranka naroča vsak mesec. Program, orodja in kontrolo pripravimo enkrat, zato je vsaka naslednja dobava enaka prvi."],
       ["Od vzorca do serije", "Preden steče serija, izdelamo prototipe in vzorce, da kos preverite in potrdite. Ko je potrjen, ga dobavljamo v serijah. Če kos ni za nas, vam to povemo takoj."],
-      ["Merilni protokol ob vsaki dobavi", "Kose merimo v lastni merilnici, tudi na 3D koordinatnem merilnem stroju DEA, in jih dobavimo z merilnim protokolom. Sistem vodenja je certificiran po ISO 9001 in ISO 14001."],
+      ["Lastna merilnica", "Kose merimo v svoji merilnici, tudi na 3D koordinatnem merilnem stroju DEA. Merilni protokol priložimo, kadar je tako dogovorjeno. Sistem vodenja je certificiran po ISO 9001 in ISO 14001."],
     ],
     hallTitle: "Naša hala",
   },

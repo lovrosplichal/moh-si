@@ -425,11 +425,11 @@ const HOME_FAQ: Record<string, { title: string; items: { q: string; a: string }[
   sl: {
     title: "Pogosta vprašanja",
     items: [
-      { q: "Kaj izdeluje MOH?", a: "MOH d.o.o. iz Škofje Loke je specializiran za serijsko CNC struženje. Izdelujemo CNC stružene kose po risbi kupca — puše, gredi, zatiče, osi, distančnike, priključke in matice — v serijah od 500 do 300.000 kosov na leto. Smo dobavitelj za serijsko struženje po naročilu za stranke v Sloveniji in po EU." },
+      { q: "Kaj izdeluje MOH?", a: "Smo MOH d.o.o. iz Škofje Loke. Po risbi kupca stružimo kose v serijah od 500 do 300.000 kosov na leto: puše, gredi, zatiče, osi, distančnike, priključke in matice. Kupci so iz Slovenije in drugih držav EU." },
       { q: "Iz katerih materialov stružite?", a: "Jeklo, nerjavno jeklo (inox), medenina, aluminij in titan. S palice obdelamo kose do Ø82 mm, v vpenjalni glavi do Ø220 mm. Dvovretenske stružnice z Y-osjo in gnanimi orodji kos dokončajo v eni vpetosti." },
       { q: "Kako hitro dobim ponudbo za CNC struženje?", a: "Pošljite risbo (PDF ali STEP) in pričakovano letno količino na info@moh.si ali prek obrazca na strani Kontakt. Ceno in rok dobite v 48 urah." },
       { q: "Ali izdelate tudi prototipe in vzorce?", a: "Da. Pred serijo izdelamo prototipe in vzorce, da kos preverite in potrdite, potem ga dobavljamo v serijah. Pri posameznih kosih brez nadaljnje serije cenovno nismo konkurenčni." },
-      { q: "Ali ste certificirani?", a: "Da, po ISO 9001 in ISO 14001 (SIQ). Kose merimo v lastni merilnici in jih dobavimo z merilnim protokolom in certifikatom materiala." },
+      { q: "Ali ste certificirani?", a: "Da, po ISO 9001 in ISO 14001 (SIQ). Kose merimo v lastni merilnici. Merilni protokol in certifikat materiala priložimo, kadar je tako dogovorjeno." },
     ],
   },
   en: {

@@ -21,8 +21,8 @@
     "sendInquiry": "Pošljite povpraševanje"
   },
   "ctaSection": {
-    "title": "Imate načrt ali tehnično dokumentacijo?",
-    "body": "Pošljite nam povpraševanje in v kratkem času vam pripravimo ponudbo s tehničnim odzivom.",
+    "title": "Imate risbo?",
+    "body": "Pošljite jo z letno količino. V 48 urah dobite ceno in rok, in če vidimo, kako bi se kos dalo narediti ceneje, vam to tudi povemo.",
     "buttonPrimary": "Pošljite povpraševanje"
   },
   "footer": {
@@ -230,7 +230,7 @@
   "panogeIndex": {
     "meta": {
       "title": "Panoge — avtomobilska, motošport, hidravlika, pohištvo",
-      "description": "Precizna CNC obdelava za avtomobilsko industrijo, motošport, hidravliko in pohištveno opremo. Tier 2 dobavitelj, serije od 500 kosov, ISO 9001/14001."
+      "description": "CNC struženi kosi za avtomobilsko industrijo, motošport, hidravliko in pohištveno okovje. Serije od 500 kosov, ISO 9001 in 14001."
     },
     "hero": {
       "eyebrow": "Panoge",
@@ -241,11 +241,11 @@
       "eyebrow": "Naš osrednji segment",
       "title": "Avtomobilska industrija",
       "tag": "Glavna panoga",
-      "intro": "Naš osrednji segment. Kot Tier 2 dobavitelj Tier 1 partnerjem izdelujemo kose v dveh proizvodnih tokovih — kompletna serijska obdelava iz okroglih palic in finišne CNC operacije na odkovkih ter tlačno litih kosih.",
+      "intro": "Največ kosov naredimo za dobavitelje avtomobilske industrije. Delamo na dva načina: kos v celoti izdelamo iz palice ali pa dokončamo odkovek oziroma tlačno lit kos, ki nam ga pošlje kupec.",
       "bullets": [
-        "Od palice do gotovega kosa — struženje, Y-os, gnana orodja, subspindle",
-        "Finišne operacije na odkovkih — vrtanje, honanje, površinska obdelava",
-        "Dokumentirana sledljivost in lastna CMM kontrola na vsaki seriji"
+        "Od palice do gotovega kosa na stružnicah z Y-osjo in dvema vretenoma",
+        "Obdelava odkovkov: vrtanje, honanje in struženje izvrtin",
+        "Meritve v lastni merilnici in sledljivost za vsako serijo"
       ],
       "cta": "Spoznaj zmogljivosti"
     },
@@ -258,26 +258,26 @@
           "key": "furniture",
           "title": "Pohištveni elementi",
           "tag": "Inox",
-          "body": "Rozete, distančniki, vijaki, inserti in komponente vratnih kljuk — pretežno iz nerjavnih jekel. Konsistentne serije, čista končna obdelava."
+          "body": "Rozete, distančniki, vijaki, inserti in deli vratnih kljuk, večinoma iz nerjavnega jekla. Ti kosi se vidijo, zato morajo biti vsi enaki in čisto obdelani."
         },
         {
           "key": "motorsport",
           "title": "Motorsport",
           "tag": "Performance",
-          "body": "Precizni struženi kosi — puše, gredi, aluminijasta ohišja, distančniki in funkcionalni kosi za motorsport in performance aplikacije. Po dogovoru obdelamo tudi material, ki nam ga dobavi stranka."
+          "body": "Puše, gredi, aluminijasta ohišja in distančniki za dirkalna vozila in motorje. Če želite, obdelamo tudi material, ki ga pošljete sami."
         },
         {
           "key": "hydraulics",
           "title": "Hidravlika",
           "tag": "Sklopi",
-          "body": "Struženi kosi za hidravlične sklope — inox spojke, ohišja cilindrov, batnice in glend matice. Tesna geometrija, kontrolirane površine in zanesljiva materialna sledljivost po seriji."
+          "body": "Struženi kosi za hidravliko: spojke iz nerjavnega jekla, ohišja cilindrov, batnice in glend matice. Mere in površine morajo držati, material pa mora biti sledljiv."
         }
       ]
     },
     "shared": {
       "eyebrow": "Skupne zmogljivosti",
       "title": "Kar drži za vse panoge",
-      "intro": "Ne glede na sektor — naš proces, certifikati in odzivni časi so isti.",
+      "intro": "Ne glede na panogo delamo enako: isti postopki, isti certifikati in isti odzivni časi.",
       "items": [
         "Od 500 kosov navzgor",
         "Lastna 3D CMM",
@@ -290,17 +290,17 @@
   "storitve": {
     "meta": {
       "title": "Storitve — CNC struženje in serijska proizvodnja",
-      "description": "Precizno CNC struženje do ø 220 mm, millturn z Y-osjo, subspindle obdelava in serijska proizvodnja kompleksnih kosov. Specializirani za serije od 500 kosov."
+      "description": "CNC struženje do ø 220 mm, stružnice z Y-osjo in gnanimi orodji, obdelava v eni vpetosti. Serije od 500 kosov, prototipi in vzorci pred serijo."
     },
     "hero": {
       "eyebrow": "Storitve",
       "title": "CNC struženje in serijska proizvodnja",
-      "intro": "Specializirani smo za precizno CNC struženje kompleksnih kosov in serijsko proizvodnjo od 500 kosov naprej. Pred serijo izdelamo tudi prototipe in vzorce, da kos preverite in potrdite."
+      "intro": "Stružimo kose v serijah od 500 kosov naprej, tudi zahtevnejše oblike. Pred serijo naredimo prototipe in vzorce, da kos preverite in potrdite."
     },
     "capabilities": [
       {
         "title": "CNC struženje",
-        "body": "Precizni struženi kosi do premera 220 mm (s palice do 82 mm). Stabilna kakovost površin in ozke tolerance za zahtevne aplikacije.",
+        "body": "Struženi kosi do premera 220 mm, s palice do 82 mm. Ozke tolerance in lepe površine.",
         "points": [
           "Notranji in zunanji navoji",
           "Stožci in radiji",
@@ -308,26 +308,26 @@
         ]
       },
       {
-        "title": "Millturn z Y-osjo in gnanimi orodji",
-        "body": "Kombinirana obdelava na stružnici z Y-osjo in gnanimi orodji. Subspindle obdelava omogoča dokončanje kosov v eni vpetosti.",
+        "title": "Struženje z Y-osjo in gnanimi orodji",
+        "body": "Na stružnici z Y-osjo in gnanimi orodji naredimo tudi izvrtine, utore in ploskve. Drugo vreteno kos prevzame in ga dokonča, zato ga ni treba še enkrat vpenjati.",
         "points": [
-          "Obdelava iz palice ali surovca",
+          "Iz palice ali iz surovca",
           "Subspindle prevzem",
-          "Stranske izvrtine in funkcionalni detajli"
+          "Stranske izvrtine in ploskve"
         ]
       },
       {
-        "title": "Serijska proizvodnja kompleksnih geometrij",
-        "body": "Naš fokus — specializirani smo za serije od 500 kosov naprej, kjer kompleksnost geometrije zahteva premišljen procesni pristop in stabilno pretočnost.",
+        "title": "Serije zahtevnejših kosov",
+        "body": "To delamo največ: serije od 500 kosov naprej, tudi pri kosih, kjer je treba postopek dobro premisliti, da serija potem teče brez težav.",
         "points": [
           "Stabilna pretočnost serij",
-          "Konsistentna kakovost od prvega do zadnjega kosa",
+          "Prvi in zadnji kos v seriji sta enaka",
           "Sledljiva dokumentacija"
         ]
       },
       {
         "title": "Kovinski inserti",
-        "body": "Inserti za ležajna mesta, navojne puše in funkcionalne sklope, ki morajo brez napake delovati v končni aplikaciji.",
+        "body": "Inserti za ležajna mesta, navojne puše in deli sklopov, ki morajo pri kupcu delovati brez napak.",
         "points": [
           "Ležajne in navojne puše",
           "Strogi tolerančni razponi",
@@ -335,28 +335,28 @@
         ]
       },
       {
-        "title": "Procesna in kakovostna podpora",
-        "body": "Tehnično ovrednotenje vsakega povpraševanja, izbira tehnologije in dokumentirana kontrola — od zagona serije do dobave.",
+        "title": "Pomoč pri tehnologiji in kontroli",
+        "body": "Vsako povpraševanje tehnično pregledamo, izberemo postopek in dogovorimo kontrolo, ki velja od prve serije do zadnje dobave.",
         "points": [
           "Predlogi za lažjo izdelavo",
-          "Lastna CMM kontrola na 3D merilnem stroju DEA",
-          "Dokumentacija sledljivosti"
+          "Meritve na 3D merilnem stroju DEA",
+          "Sledljivost materiala in meritev"
         ]
       },
       {
         "title": "PPAP dokumentacija in embalaža",
-        "body": "Izkušnje s PPAP dokumentacijo za Tier 1 dobavno verigo. Kosi pakirani po specifikaciji kupca — standardna ali namenska embalaža za varno dobavo.",
+        "body": "Za dobavitelje avtomobilske industrije pripravljamo PPAP dokumentacijo. Kose zapakiramo tako, kot želi kupec, v standardno ali posebno embalažo.",
         "points": [
-          "Izkušnje s PPAP procesi (Tier 1)",
-          "FAIR, materialni certifikati, meritveni protokoli",
-          "Ustrezna embalaža po specifikaciji"
+          "Izkušnje s PPAP",
+          "Poročilo prvega kosa (FAIR), certifikati materiala, merilni protokoli",
+          "Embalaža po zahtevah kupca"
         ]
       }
     ],
     "machinePark": {
       "eyebrow": "Zmogljivosti",
-      "title": "Fleksibilen, sodoben strojni park",
-      "intro": "Naš pristop temelji na pravi izbiri tehnologije za vsak kos — od stružnice z Y-osjo do subspindle obdelave v eni vpetosti — vse podprto s certificiranimi procesi in lastno CMM kontrolo.",
+      "title": "Strojni park",
+      "intro": "Za vsak kos izberemo stroj, ki mu najbolj ustreza: stružnico z Y-osjo, z dvema vretenoma ali robotsko celico. Kose izmerimo v lastni merilnici.",
       "specs": [
         {
           "label": "Maks. premer struženja",
@@ -372,14 +372,14 @@
         },
         {
           "label": "Kontrola",
-          "value": "Lastna CMM + sledljiva dokumentacija"
+          "value": "Lastna merilnica in sledljiva dokumentacija"
         }
       ]
     },
     "specs": {
       "eyebrow": "Tehnične specifikacije",
       "title": "Specifikacije v kratkem",
-      "intro": "Tehnične karakteristike, ki vam pomagajo hitro oceniti, ali smo pravi partner za vaše povpraševanje.",
+      "intro": "Osnovni podatki, da hitro vidite, ali je vaš kos za nas.",
       "rows": [
         {
           "label": "Maks. premer struženja",
@@ -395,7 +395,7 @@
         },
         {
           "label": "Velikost serij",
-          "value": "Od 500 kosov navzgor — fleksibilnost za večje serijske dobave"
+          "value": "Od 500 kosov naprej, tudi več deset tisoč na leto"
         },
         {
           "label": "Tolerance",
@@ -407,7 +407,7 @@
         },
         {
           "label": "Kontrola kakovosti",
-          "value": "Lastna CMM · 100 % sledljiva dokumentacija"
+          "value": "Lastna merilnica (3D CMM), sledljiva dokumentacija"
         },
         {
           "label": "Certifikati sistema",
@@ -419,35 +419,35 @@
         },
         {
           "label": "Odziv na povpraševanje",
-          "value": "Tehnično ovrednoten odziv v 48 urah"
+          "value": "Ponudba v 48 urah"
         }
       ],
-      "footnote": "Specifični parametri (maks. dolžina kosa, tolerančni razponi, Ra površinske obdelave) se določijo za vsako povpraševanje posebej. Pošljite nam risbo ali 3D model in pripravimo tehnično ovrednoten odziv."
+      "footnote": "Največjo dolžino kosa, tolerance in hrapavost preverimo za vsak kos posebej. Pošljite risbo ali 3D model in povemo, kaj je izvedljivo."
     },
     "faq": {
       "eyebrow": "Pogosta vprašanja",
       "title": "Kaj nas najpogosteje vprašate",
-      "intro": "Hitri odgovori na najpogostejša vprašanja iz povpraševanj.",
+      "intro": "Kratki odgovori na vprašanja, ki jih dobimo največkrat.",
       "items": [
         {
           "q": "Kakšna je najmanjša velikost serije, ki jo izdelujete?",
-          "a": "Specializirani smo za serije od 500 kosov navzgor. Pred serijo izdelamo tudi prototipe in vzorce za potrditev. Pri posameznih kosih brez nadaljnje serije cenovno nismo konkurenčni, ker je naša proizvodnja postavljena za serije."
+          "a": "Serije od 500 kosov naprej. Pred serijo naredimo tudi prototipe in vzorce za potrditev. Pri posameznih kosih brez serije cenovno nismo konkurenčni, ker je naša proizvodnja postavljena za serije."
         },
         {
           "q": "Imate izkušnje s PPAP dokumentacijo?",
-          "a": "Da. Kot Tier 2 dobavitelj Tier 1 partnerjem rutinsko pripravljamo PPAP elemente — FAIR, materialne certifikate, meritvene protokole, procesno dokumentacijo. Vodimo ISO 9001 in 14001 certificiran sistem vodenja."
+          "a": "Da. Dobaviteljem avtomobilske industrije pripravljamo PPAP: poročilo prvega kosa, certifikate materiala, merilne protokole in opis postopka. Imamo certifikata ISO 9001 in ISO 14001."
         },
         {
           "q": "Katere materiale obdelujete?",
           "a": "Avtomatna jekla (npr. 11SMn30, 11SMnPb30), konstrukcijska in poboljšana jekla (npr. C45, 42CrMo4), nerjavna jekla, aluminij in aluminijaste zlitine, medenina, titan. Po dogovoru obdelamo tudi posebne materiale ali odkovke, ki nam jih dobavi naročnik."
         },
         {
-          "q": "Kako hiter je vaš odziv na povpraševanje?",
-          "a": "Trudimo se odgovoriti na vsako povpraševanje s tehnično ovrednotenim odzivom v 48 urah. Če potrebujete hitrejši odgovor, nam to označite v povpraševanju."
+          "q": "V kolikšnem času odgovorite na povpraševanje?",
+          "a": "Na večino povpraševanj odgovorimo v 48 urah. Če se vam mudi, to napišite v povpraševanje."
         },
         {
           "q": "Kakšen je največji premer kosa, ki ga lahko izdelate?",
-          "a": "Maksimalni premer struženja je ø 220 mm (s palice do ø 82 mm). Specifični parametri (dolžina, tolerance, Ra) se določijo za vsako povpraševanje posebej — pošljite nam risbo ali 3D model in pripravimo odziv."
+          "a": "Stružimo do premera 220 mm, s palice do 82 mm. Dolžino, tolerance in hrapavost preverimo za vsak kos posebej. Pošljite risbo ali 3D model in povemo, kaj je izvedljivo."
         }
       ]
     }
@@ -533,15 +533,15 @@
     "faq": {
       "eyebrow": "Pogosta vprašanja",
       "title": "Pogosta vprašanja o kakovosti",
-      "intro": "Hitri odgovori na vprašanja o certifikatih, meritvah in sledljivosti.",
+      "intro": "Kratki odgovori o certifikatih, meritvah in sledljivosti.",
       "items": [
         {
           "q": "Ali ste certificirani?",
-          "a": "Da — ISO 9001 in ISO 14001, izdana s strani SIQ (Q-2272 / E-645). Oba sistema vodenja se presojata letno."
+          "a": "Da, ISO 9001 in ISO 14001, oba je izdal SIQ (Q-2272 / E-645). Presoja je vsako leto."
         },
         {
-          "q": "Kakšne meritve in dokumentacijo zagotavljate?",
-          "a": "Dimenzijska kontrola na 3D koordinatnem merilnem stroju DEA, z meritvenimi protokoli, materialnimi certifikati in dokumentacijo na nivoju PPAP po seriji na zahtevo."
+          "q": "Kakšne meritve in dokumentacijo dobim?",
+          "a": "Kose merimo tudi na 3D koordinatnem merilnem stroju DEA. Na zahtevo dobite merilne protokole, certifikate materiala in dokumentacijo po PPAP."
         },
         {
           "q": "Ali je možna 100-odstotna kontrola?",
@@ -549,33 +549,33 @@
         },
         {
           "q": "Kako zagotavljate sledljivost skozi serijo?",
-          "a": "Dokumentirana meritvena sledljivost po seriji, s kontrolo prvega kosa in medprocesno kontrolo na vsaki seriji — temelj, ki ga Tier 1 partnerji pričakujejo."
+          "a": "Pri vsaki seriji izmerimo prvi kos in kose med proizvodnjo. Meritve shranimo in jih vežemo na serijo, zato vemo, kako je bil vsak kos izdelan."
         }
       ]
     },
     "meta": {
       "title": "Kakovost — ISO 9001 in ISO 14001",
-      "description": "Kakovost brez kompromisov. Certifikati ISO 9001 in ISO 14001, lastna CMM kontrola, dokumentirana sledljivost in zrel kontrolni proces."
+      "description": "Certifikata ISO 9001 in ISO 14001, lastna merilnica s 3D merilnim strojem DEA in shranjene meritve za vsako serijo."
     },
     "hero": {
       "eyebrow": "Kakovost",
-      "title": "Kakovost brez kompromisov",
-      "intro": "Naše stranke se zanašajo na to, da bo vsak dobavljen kos ustrezal specifikaciji. Certificirani sistem vodenja, lastna CMM kontrola in dokumentirana sledljivost so temelj, ne dodatek."
+      "title": "Kako skrbimo za kakovost",
+      "intro": "Stranka pričakuje, da bo vsak dobavljen kos tak, kot je na risbi. Zato kose merimo v lastni merilnici, meritve shranjujemo, sistem vodenja pa imamo certificiran."
     },
     "certificates": {
       "eyebrow": "Certifikati",
       "title": "ISO 9001 in ISO 14001",
-      "intro": "Naši procesi so usklajeni z mednarodnimi standardi za vodenje kakovosti in ravnanje z okoljem. Certificirani smo pri Slovenskem institutu za kakovost in meroslovje (SIQ) ter vključeni v mednarodno mrežo IQNet.",
+      "intro": "Certifikata ISO 9001 (kakovost) in ISO 14001 (okolje) nam je izdal Slovenski institut za kakovost in meroslovje (SIQ), ki je član mednarodne mreže IQNet.",
       "items": [
         {
           "label": "ISO 9001",
           "name": "Sistem vodenja kakovosti",
-          "body": "Certificirani procesi za zagotavljanje stabilne kakovosti, sledljivosti in nenehnega izboljševanja."
+          "body": "Postopki so zapisani, zunanji presojevalec pa jih preveri vsako leto."
         },
         {
           "label": "ISO 14001",
           "name": "Sistem ravnanja z okoljem",
-          "body": "Odgovornost do okolja je vgrajena v naše procese — od izbire materialov do gospodarjenja z odpadki."
+          "body": "Pazimo, kako ravnamo z materialom, energijo in odpadki."
         }
       ],
       "badgeTitle": "Certifikacijska znaka",
@@ -583,40 +583,40 @@
     },
     "cmm": {
       "eyebrow": "Meritvena soba",
-      "title": "Lastna CMM kontrola",
-      "intro": "Koordinatne meritvene naprave nam omogočajo objektivno dimenzionalno verifikacijo zahtevnih kosov. Vsak meritveni protokol je arhiviran in vezan na konkretno serijo.",
+      "title": "Lastna merilnica",
+      "intro": "Zahtevnejše kose izmerimo na 3D koordinatnem merilnem stroju. Vsak merilni protokol shranimo in ga vežemo na serijo.",
       "points": [
-        "Dimenzionalni protokoli prve, tekoče in končne kontrole",
-        "Verifikacija geometrijskih in tolerančnih zahtev (GD&T)",
-        "Sledljivost meritev na konkretno serijo in operacijo",
-        "Statistična kontrola procesa za serijsko proizvodnjo",
+        "Meritve prvega kosa, med serijo in na koncu",
+        "Kontrola oblike in lege (GD&T)",
+        "Vsaka meritev je vezana na serijo in operacijo",
+        "Spremljanje ključnih mer skozi celo serijo",
         "Če se tako dogovorimo s kupcem, tudi 100-odstotna kontrola izbranih kritičnih mer"
       ]
     },
     "process": {
       "eyebrow": "Filozofija kakovosti",
-      "title": "Štirje koraki — vsakič enako",
-      "intro": "Kakovost ni naključje. Vsak kos je rezultat strukturiranega procesa, ki ga sledimo dosledno, ne glede na velikost serije.",
+      "title": "Kako poteka pri vsakem kosu",
+      "intro": "Pri vsakem kosu gremo skozi iste štiri korake, ne glede na to, ali gre za 500 ali 50.000 kosov.",
       "items": [
         {
           "step": "01",
-          "title": "Tehnično ovrednotenje",
+          "title": "Pregled risbe",
           "body": "Vsako risbo pregledamo tudi s strani izdelave. Opozorimo na mesta, ki bi lahko delala težave — ozke tolerance, tanke stene, globoke izvrtine — in predlagamo spremembe, ki kos pocenijo ali naredijo zanesljivejšega, še preden zaženemo serijo."
         },
         {
           "step": "02",
-          "title": "Lastna CMM kontrola",
-          "body": "Dimenzionalne kontrole opravimo v lastni meritveni sobi. CMM zagotavlja objektivno verifikacijo tolerančnih razponov."
+          "title": "Meritve v lastni merilnici",
+          "body": "Kose izmerimo v svoji merilnici, zahtevnejše mere na 3D merilnem stroju."
         },
         {
           "step": "03",
-          "title": "Dokumentacija sledljivosti",
-          "body": "Vsako serijo spremlja sledljiva dokumentacija — od materiala in toplotne obdelave do končnega meritvenega protokola."
+          "title": "Sledljivost",
+          "body": "Za vsako serijo vemo, iz katerega materiala je narejena in kakšne so bile meritve, od prvega do zadnjega kosa."
         },
         {
           "step": "04",
-          "title": "Stabilnost serije",
-          "body": "Procesna kontrola zagotavlja, da so vsi kosi v seriji enaki. Nenehno spremljamo ključne parametre proizvodnje."
+          "title": "Enaki kosi skozi celo serijo",
+          "body": "Med serijo sproti preverjamo ključne mere, da so vsi kosi enaki."
         }
       ]
     }
@@ -629,11 +629,11 @@
     "hero": {
       "eyebrow": "Kontakt",
       "title": "Pošljite nam povpraševanje",
-      "intro": "Smo le en email oddaljeni. Pošljite nam dokumentacijo ali kratek opis kosa, in v kratkem času vam pripravimo tehnično ovrednoten odziv."
+      "intro": "Pošljite risbo ali kratek opis kosa in letno količino. Odgovorimo v 48 urah."
     },
     "contact": {
       "title": "Kontakt",
-      "intro": "Za povpraševanja in tehnična vprašanja smo dosegljivi prek vseh spodnjih kanalov.",
+      "intro": "Pokličite, pišite ali pošljite risbo prek obrazca.",
       "emailLabel": "Email",
       "phoneLabel": "Telefon",
       "whatsappLabel": "WhatsApp",

@@ -41,8 +41,8 @@
   ],
   "work": {
     "label": "Kaj delamo",
-    "title": "Struženi kosi v serijah, ki se ponavljajo.",
-    "body": "Kos začnemo s prototipom ali vzorcem, potem pa ga izdelujemo v serijah. Proizvodnja je postavljena za kose, ki jih stranka naroča vsak mesec ali vsak teden — z istim programom, istimi orodji in isto kontrolo, da je vsaka serija enaka prejšnji.",
+    "title": "Struženi kosi, ki jih naročate vedno znova.",
+    "body": "Pred serijo naredimo prototip ali vzorce, potem kos izdelujemo v serijah. Najbolje nam gre pri kosih, ki jih stranka naroča vsak mesec ali vsak teden. Program, orodja in kontrolo pripravimo enkrat, zato je vsaka serija enaka prejšnji.",
     "rows": [
       {
         "k": "Tipični kosi",
@@ -73,7 +73,7 @@
   "machines": {
     "label": "Strojni park",
     "title": "Trinajst CNC strojev.",
-    "body": "Več dvovretenskih stružnic in stružnic z Y-osjo dela iste družine kosov, zato lahko isti kos teče na več strojih hkrati.",
+    "body": "Več stružnic z dvema vretenoma in Y-osjo dela podobne kose, zato lahko isti kos teče na več strojih hkrati.",
     "cols": {
       "code": "Oznaka",
       "machine": "Stroj",
@@ -101,7 +101,7 @@
       },
       {
         "t": "Cena in rok v 48 h",
-        "b": "Izračunamo čas na stroju in material ter vam pošljemo ponudbo."
+        "b": "Izračunamo čas na stroju in material, nato vam pošljemo ponudbo."
       },
       {
         "t": "Vzorci",
@@ -127,12 +127,12 @@
       {
         "slug": "avtomobilska",
         "t": "Avtomobilska industrija",
-        "b": "Serijski kosi za Tier 1 dobavitelje — iz palic in finišne operacije na odkovkih."
+        "b": "Kosi za dobavitelje avtomobilske industrije, iz palice ali obdelava odkovkov."
       },
       {
         "slug": "motorsport",
         "t": "Motorsport",
-        "b": "Puše, gredi in aluminijasti kosi za zahtevne performance aplikacije."
+        "b": "Puše, gredi in aluminijasti kosi za dirkalna vozila in motorje."
       },
       {
         "slug": "hidravlika",
