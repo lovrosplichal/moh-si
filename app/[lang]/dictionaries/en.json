@@ -476,7 +476,7 @@
     "team": {
       "eyebrow": "Our team",
       "title": "The people who make the difference",
-      "intro": "Behind every precise part stand experienced people. Our team brings together operators, programmers and inspectors with a decade of practice — each individual contributes to making the thousandth piece equal to the first."
+      "intro": "Behind every precise part stand experienced people. Our team brings together operators, programmers and inspectors with a decade of practice — each individual contributes to keeping every piece in a batch the same."
     },
     "pillars": {
       "eyebrow": "What we stand on",
@@ -611,7 +611,7 @@
         {
           "step": "04",
           "title": "Batch stability",
-          "body": "Process control ensures the thousandth piece equals the first. We continuously monitor the key production parameters."
+          "body": "Process control keeps every piece in a batch the same. We continuously monitor the key production parameters."
         }
       ]
     }

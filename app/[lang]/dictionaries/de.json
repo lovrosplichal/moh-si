@@ -476,7 +476,7 @@
     "team": {
       "eyebrow": "Unser Team",
       "title": "Menschen, die den Unterschied machen",
-      "intro": "Hinter jedem präzisen Teil stehen erfahrene Menschen. Unser Team vereint Bediener, Programmierer und Prüfer mit einem Jahrzehnt Praxis — jeder Einzelne trägt dazu bei, dass das tausendste Stück dem ersten gleicht."
+      "intro": "Hinter jedem präzisen Teil stehen erfahrene Menschen. Unser Team vereint Bediener, Programmierer und Prüfer mit einem Jahrzehnt Praxis — jeder Einzelne trägt dazu bei, dass alle Teile einer Serie gleich sind."
     },
     "pillars": {
       "eyebrow": "Worauf wir setzen",
@@ -611,7 +611,7 @@
         {
           "step": "04",
           "title": "Chargenstabilität",
-          "body": "Prozesskontrolle sichert, dass das tausendste Teil dem ersten gleicht. Wir überwachen kontinuierlich die wichtigsten Produktionsparameter."
+          "body": "Prozesskontrolle sichert, dass alle Teile einer Serie gleich sind. Wir überwachen kontinuierlich die wichtigsten Produktionsparameter."
         }
       ]
     }

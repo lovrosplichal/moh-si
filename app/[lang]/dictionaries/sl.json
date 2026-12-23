@@ -476,7 +476,7 @@
     "team": {
       "eyebrow": "Naša ekipa",
       "title": "Ljudje, ki delajo razliko",
-      "intro": "Za vsakim natančnim kosom stojijo izkušeni ljudje. Naša ekipa združuje operaterje, programerje in kontrolorje z desetletjem prakse — vsak posameznik prispeva k temu, da je tisočti kos enak prvemu."
+      "intro": "Za vsakim natančnim kosom stojijo izkušeni ljudje. Naša ekipa združuje operaterje, programerje in kontrolorje z desetletjem prakse — vsak posameznik prispeva k temu, da so vsi kosi v seriji enaki."
     },
     "pillars": {
       "eyebrow": "Na kaj stavimo",
@@ -611,7 +611,7 @@
         {
           "step": "04",
           "title": "Stabilnost serije",
-          "body": "Procesna kontrola zagotavlja, da je tisočti kos enak prvemu. Nenehno spremljamo ključne parametre proizvodnje."
+          "body": "Procesna kontrola zagotavlja, da so vsi kosi v seriji enaki. Nenehno spremljamo ključne parametre proizvodnje."
         }
       ]
     }

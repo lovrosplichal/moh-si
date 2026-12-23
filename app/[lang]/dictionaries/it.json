@@ -476,7 +476,7 @@
     "team": {
       "eyebrow": "Il nostro team",
       "title": "Le persone che fanno la differenza",
-      "intro": "Dietro ogni pezzo preciso ci sono persone esperte. Il nostro team riunisce operatori, programmatori e controllori con un decennio di esperienza pratica — ciascuno contribuisce affinché il millesimo pezzo sia uguale al primo."
+      "intro": "Dietro ogni pezzo preciso ci sono persone esperte. Il nostro team riunisce operatori, programmatori e controllori con un decennio di esperienza pratica — ciascuno contribuisce affinché tutti i pezzi del lotto siano uguali."
     },
     "pillars": {
       "eyebrow": "Su cosa puntiamo",
@@ -611,7 +611,7 @@
         {
           "step": "04",
           "title": "Stabilità del lotto",
-          "body": "Il controllo di processo garantisce che il millesimo pezzo sia uguale al primo. Monitoriamo costantemente i parametri produttivi chiave."
+          "body": "Il controllo di processo garantisce che tutti i pezzi del lotto siano uguali. Monitoriamo costantemente i parametri produttivi chiave."
         }
       ]
     }
