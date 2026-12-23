@@ -368,7 +368,7 @@
         },
         {
           "label": "Materiali",
-          "value": "Acciai, acciai inox, alluminio, ottone, titanio"
+          "value": "Acciai automatici e da costruzione, acciai inox, alluminio, ottone, titanio"
         },
         {
           "label": "Controllo",
@@ -391,7 +391,7 @@
         },
         {
           "label": "Materiali",
-          "value": "Acciai · acciai inox · alluminio · ottone · titanio"
+          "value": "Acciai automatici e da costruzione · acciai inox · alluminio · ottone · titanio"
         },
         {
           "label": "Dimensione serie",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Quali materiali lavorate?",
-          "a": "Acciai al carbonio e inox, alluminio e leghe di alluminio, acciai al cromo-molibdeno, ottone, titanio. Su richiesta lavoriamo anche materiali speciali o forgiati forniti dal cliente."
+          "a": "Acciai automatici (es. 11SMn30, 11SMnPb30), acciai da costruzione e da bonifica (es. C45, 42CrMo4), acciai inox, alluminio e leghe di alluminio, ottone, titanio. Su richiesta lavoriamo anche materiali speciali o forgiati forniti dal cliente."
         },
         {
           "q": "Quanto è rapida la risposta alle RFQ?",

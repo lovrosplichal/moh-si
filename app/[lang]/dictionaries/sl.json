@@ -368,7 +368,7 @@
         },
         {
           "label": "Materiali",
-          "value": "Jekla, nerjavna jekla, aluminij, medenina, titan"
+          "value": "Avtomatna in konstrukcijska jekla, nerjavna jekla, aluminij, medenina, titan"
         },
         {
           "label": "Kontrola",
@@ -391,7 +391,7 @@
         },
         {
           "label": "Materiali",
-          "value": "Jekla · nerjavna jekla · aluminij · medenina · titan"
+          "value": "Avtomatna in konstrukcijska jekla · nerjavna jekla · aluminij · medenina · titan"
         },
         {
           "label": "Velikost serij",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Katere materiale obdelujete?",
-          "a": "Karbonska in nerjavna jekla, aluminij in aluminijaste zlitine, hrome-molibdenska jekla, medenina, titan. Po dogovoru obdelamo tudi posebne materiale ali odkovke, ki nam jih dobavi naročnik."
+          "a": "Avtomatna jekla (npr. 11SMn30, 11SMnPb30), konstrukcijska in poboljšana jekla (npr. C45, 42CrMo4), nerjavna jekla, aluminij in aluminijaste zlitine, medenina, titan. Po dogovoru obdelamo tudi posebne materiale ali odkovke, ki nam jih dobavi naročnik."
         },
         {
           "q": "Kako hiter je vaš odziv na povpraševanje?",

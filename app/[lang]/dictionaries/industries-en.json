@@ -66,10 +66,10 @@
         }
       ],
       "materials": [
-        "Carbon steels",
+        "Free-cutting and structural steels",
         "Stainless steels",
         "Aluminium and aluminium alloys",
-        "Chrome-molybdenum steels",
+        "Quenched and tempered steels (e.g. 42CrMo4)",
         "Brass"
       ],
       "specs": [
@@ -185,7 +185,7 @@
         "Stainless steels",
         "Brass",
         "Aluminium",
-        "Carbon steels",
+        "Free-cutting and structural steels",
         "Special alloys to customer requirements"
       ],
       "specs": [
@@ -410,9 +410,9 @@
         }
       ],
       "materials": [
-        "Carbon steels",
+        "Free-cutting and structural steels",
         "Stainless steels",
-        "Hydraulic steels (C45, 42CrMo etc.)",
+        "Hydraulic steels (C45, 42CrMo4 etc.)",
         "Brass",
         "Aluminium"
       ],

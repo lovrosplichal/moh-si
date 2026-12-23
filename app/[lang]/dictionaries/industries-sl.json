@@ -66,10 +66,10 @@
         }
       ],
       "materials": [
-        "Karbonska jekla",
+        "Avtomatna in konstrukcijska jekla",
         "Nerjavna jekla",
         "Aluminij in aluminijaste zlitine",
-        "Hrome-molibdenska jekla",
+        "Poboljšana jekla (npr. 42CrMo4)",
         "Medenina"
       ],
       "specs": [
@@ -185,7 +185,7 @@
         "Nerjavna jekla (inox)",
         "Medenina",
         "Aluminij",
-        "Karbonska jekla",
+        "Avtomatna in konstrukcijska jekla",
         "Posebne zlitine po potrebah kupca"
       ],
       "specs": [
@@ -410,9 +410,9 @@
         }
       ],
       "materials": [
-        "Karbonska jekla",
+        "Avtomatna in konstrukcijska jekla",
         "Nerjavna jekla",
-        "Hidravlična jekla (C45, 42CrMo ipd.)",
+        "Hidravlična jekla (C45, 42CrMo4 ipd.)",
         "Medenina",
         "Aluminij"
       ],

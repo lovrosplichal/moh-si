@@ -66,10 +66,10 @@
         }
       ],
       "materials": [
-        "Acciai al carbonio",
+        "Acciai automatici e da costruzione",
         "Acciai inox",
         "Alluminio e leghe di alluminio",
-        "Acciai al cromo-molibdeno",
+        "Acciai da bonifica (es. 42CrMo4)",
         "Ottone"
       ],
       "specs": [
@@ -185,7 +185,7 @@
         "Acciai inox",
         "Ottone",
         "Alluminio",
-        "Acciai al carbonio",
+        "Acciai automatici e da costruzione",
         "Leghe speciali su richiesta del cliente"
       ],
       "specs": [
@@ -410,9 +410,9 @@
         }
       ],
       "materials": [
-        "Acciai al carbonio",
+        "Acciai automatici e da costruzione",
         "Acciai inox",
-        "Acciai idraulici (C45, 42CrMo ecc.)",
+        "Acciai idraulici (C45, 42CrMo4 ecc.)",
         "Ottone",
         "Alluminio"
       ],

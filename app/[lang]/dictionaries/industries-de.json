@@ -66,10 +66,10 @@
         }
       ],
       "materials": [
-        "Kohlenstoffstähle",
+        "Automaten- und Baustähle",
         "Edelstähle",
         "Aluminium und Aluminiumlegierungen",
-        "Chrom-Molybdän-Stähle",
+        "Vergütungsstähle (z. B. 42CrMo4)",
         "Messing"
       ],
       "specs": [
@@ -185,7 +185,7 @@
         "Edelstähle",
         "Messing",
         "Aluminium",
-        "Kohlenstoffstähle",
+        "Automaten- und Baustähle",
         "Spezielle Legierungen nach Kundenanforderung"
       ],
       "specs": [
@@ -410,9 +410,9 @@
         }
       ],
       "materials": [
-        "Kohlenstoffstähle",
+        "Automaten- und Baustähle",
         "Edelstähle",
-        "Hydraulikstähle (C45, 42CrMo etc.)",
+        "Hydraulikstähle (C45, 42CrMo4 etc.)",
         "Messing",
         "Aluminium"
       ],
