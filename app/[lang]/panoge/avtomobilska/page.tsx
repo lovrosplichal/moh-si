@@ -8,7 +8,7 @@ import { Breadcrumbs } from "../../../components/Breadcrumbs";
 import { localizedPath } from "../../../i18n";
 
 const REASON_ICONS = [CircleDot, Drill, ShieldCheck];
-const IMAGE_SRC = "/img/galerija/galerija_4.webp";
+const IMAGE_SRC = "/img/panoge/avtomobilska-karoserija.webp";
 
 export async function generateMetadata({
   params,

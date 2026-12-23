@@ -35,11 +35,11 @@ const ROUTES: Entry[] = [
       (n) => `${BASE_URL}/img/stroji/${n}.webp`
     ),
   },
-  { key: "industries", priority: 0.8, freq: "monthly", images: [G("galerija_4")] },
-  { key: "industries", child: "avtomobilska", priority: 0.7, freq: "monthly", images: [G("galerija_4")] },
-  { key: "industries", child: "dekorativni", priority: 0.7, freq: "monthly", images: [G("galerija_14")] },
-  { key: "industries", child: "motorsport", priority: 0.7, freq: "monthly", images: [G("galerija_5")] },
-  { key: "industries", child: "hidravlika", priority: 0.7, freq: "monthly", images: [G("galerija_8")] },
+  { key: "industries", priority: 0.8, freq: "monthly", images: [`${BASE_URL}/img/panoge/avtomobilska-karoserija.webp`] },
+  { key: "industries", child: "avtomobilska", priority: 0.7, freq: "monthly", images: [`${BASE_URL}/img/panoge/avtomobilska-karoserija.webp`] },
+  { key: "industries", child: "dekorativni", priority: 0.7, freq: "monthly", images: [`${BASE_URL}/img/panoge/pohistvo-kljuka.webp`] },
+  { key: "industries", child: "motorsport", priority: 0.7, freq: "monthly", images: [`${BASE_URL}/img/panoge/motorsport-motor.webp`] },
+  { key: "industries", child: "hidravlika", priority: 0.7, freq: "monthly", images: [`${BASE_URL}/img/panoge/hidravlika-cilinder.webp`] },
   { key: "quality", priority: 0.8, freq: "monthly", images: [G("galerija_16"), G("galerija_15")] },
   {
     key: "about",

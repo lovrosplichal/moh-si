@@ -8,7 +8,7 @@ import { Breadcrumbs } from "../../../components/Breadcrumbs";
 import { localizedPath } from "../../../i18n";
 
 const REASON_ICONS = [Repeat, Sparkles, Layers];
-const IMAGE_SRC = "/img/galerija/galerija_14.webp";
+const IMAGE_SRC = "/img/panoge/pohistvo-kljuka.webp";
 
 export async function generateMetadata({
   params,

@@ -49,5 +49,9 @@
   "puma-tt1300syy": "Doosan Puma TT1300SYY v proizvodnji MOH",
   "puma-tt1500sy": "Doosan Puma TT1500SY v proizvodnji MOH",
   "lynx-2600sy": "Doosan Lynx 2600SY v proizvodnji MOH",
-  "vrsta-strojev-m": "Vrsta Doosanovih CNC stružnic v hali MOH v Škofji Loki"
+  "vrsta-strojev-m": "Vrsta Doosanovih CNC stružnic v hali MOH v Škofji Loki",
+  "pohistvo-kljuka": "Kljuka iz nerjavnega jekla z rozeto na vratih — primer pohištvenega okovja",
+  "motorsport-motor": "Polirani izpušni kolektorji in pokrov dirkalnega motorja",
+  "hidravlika-cilinder": "Hidravlični cilinder s cevmi in priključki na delovnem stroju",
+  "avtomobilska-karoserija": "Karoserija avtomobila na proizvodni liniji"
 }

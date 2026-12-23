@@ -21,14 +21,6 @@ type FooterDict = {
   legal: { privacyLink: string; termsLink: string; imprintLink: string };
 };
 
-// The old moh.si was co-financed (SPS, ERDF); the publicity notice stays.
-const COFINANCED: Record<string, string> = {
-  sl: "Izdelavo spletne strani sofinancirata Republika Slovenija in Evropska unija iz Evropskega sklada za regionalni razvoj.",
-  en: "The website is co-financed by the Republic of Slovenia and the European Union from the European Regional Development Fund.",
-  de: "Die Website wird von der Republik Slowenien und der Europäischen Union aus dem Europäischen Fonds für regionale Entwicklung kofinanziert.",
-  it: "Il sito web è cofinanziato dalla Repubblica di Slovenia e dall’Unione europea attraverso il Fondo europeo di sviluppo regionale.",
-};
-
 const EU_PROJECTS_LABEL: Record<string, string> = {
   sl: "EU projekti",
   en: "EU projects",
@@ -102,17 +94,6 @@ export function Footer({ lang, dict }: { lang: string; dict: FooterDict }) {
               <span>{dict.footer.hours}</span>
             </li>
           </ul>
-        </div>
-      </div>
-
-      <div className="border-t border-border">
-        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-6 md:flex-row md:items-center md:gap-8">
-          <div className="flex shrink-0 flex-wrap items-center gap-6">
-            <Image src="/img/eu/sofinanciranje/esrr.svg" alt="Evropska unija — Evropski sklad za regionalni razvoj" width={118} height={50} className="h-10 w-auto" />
-            <Image src="/img/eu/sofinanciranje/ministrstvo.svg" alt="Republika Slovenija — Ministrstvo za gospodarski razvoj in tehnologijo" width={252} height={50} className="h-10 w-auto" />
-            <Image src="/img/eu/sofinanciranje/sps.png" alt="Slovenski podjetniški sklad" width={375} height={138} className="h-10 w-auto" />
-          </div>
-          <p className="text-xs text-muted">{COFINANCED[lang] ?? COFINANCED.sl}</p>
         </div>
       </div>
 

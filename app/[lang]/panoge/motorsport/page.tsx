@@ -8,7 +8,7 @@ import { Breadcrumbs } from "../../../components/Breadcrumbs";
 import { localizedPath } from "../../../i18n";
 
 const REASON_ICONS = [Layers, Cog, Target];
-const IMAGE_SRC = "/img/galerija/galerija_5.webp";
+const IMAGE_SRC = "/img/panoge/motorsport-motor.webp";
 
 export async function generateMetadata({
   params,

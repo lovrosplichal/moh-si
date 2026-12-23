@@ -8,7 +8,7 @@ import { Breadcrumbs } from "../../../components/Breadcrumbs";
 import { localizedPath } from "../../../i18n";
 
 const REASON_ICONS = [Droplets, Gauge, ShieldCheck];
-const IMAGE_SRC = "/img/galerija/galerija_8.webp";
+const IMAGE_SRC = "/img/panoge/hidravlika-cilinder.webp";
 
 export async function generateMetadata({
   params,

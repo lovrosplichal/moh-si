@@ -9,12 +9,13 @@ import { localizedPath } from "../../i18n";
 import { alternatesFor, breadcrumbSchema } from "../seo";
 import { Breadcrumbs } from "../../components/Breadcrumbs";
 
-const FEATURED_IMAGE = "/img/galerija/galerija_4.webp";
+// Slike panog: Unsplash (brezplačna licenca, komercialna raba dovoljena, brez navedbe avtorja)
+const FEATURED_IMAGE = "/img/panoge/avtomobilska-karoserija.webp";
 
 const OTHER_LAYOUT = [
-  { key: "furniture", href: "dekorativni", image: "/img/galerija/galerija_14.webp" },
-  { key: "motorsport", href: "motorsport", image: "/img/galerija/galerija_5.webp" },
-  { key: "hydraulics", href: "hidravlika", image: "/img/galerija/galerija_8.webp" },
+  { key: "furniture", href: "dekorativni", image: "/img/panoge/pohistvo-kljuka.webp" },
+  { key: "motorsport", href: "motorsport", image: "/img/panoge/motorsport-motor.webp" },
+  { key: "hydraulics", href: "hidravlika", image: "/img/panoge/hidravlika-cilinder.webp" },
 ] as const;
 
 export async function generateMetadata({
