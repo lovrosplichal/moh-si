@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "MOH — Precizno CNC struženje in serijska proizvodnja. Tier 2 partner v Tier 1 dobavni verigi.";
+  "MOH — serijsko CNC struženje v Škofji Loki, od 500 do 300.000 kosov na leto.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -58,7 +58,7 @@ export default async function OpengraphImage() {
               boxShadow: "0 0 24px #1aa8b2",
             }}
           />
-          Precizno CNC struženje &middot; Tier 2 partner
+          Serijsko CNC struženje &middot; Škofja Loka
         </div>
 
         {/* spacer */}

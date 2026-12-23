@@ -312,7 +312,7 @@
         "body": "Na stružnici z Y-osjo in gnanimi orodji naredimo tudi izvrtine, utore in ploskve. Drugo vreteno kos prevzame in ga dokonča, zato ga ni treba še enkrat vpenjati.",
         "points": [
           "Iz palice ali iz surovca",
-          "Subspindle prevzem",
+          "Drugo vreteno kos dokonča",
           "Stranske izvrtine in ploskve"
         ]
       },
@@ -387,7 +387,7 @@
         },
         {
           "label": "Tehnologije",
-          "value": "Y-os · gnana orodja · subspindle (obdelava v eni vpetosti)"
+          "value": "Y-os · gnana orodja · drugo vreteno (obdelava v eni vpetosti)"
         },
         {
           "label": "Materiali",
