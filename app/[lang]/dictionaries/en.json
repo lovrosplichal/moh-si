@@ -544,8 +544,8 @@
           "a": "Dimensional inspection on a DEA 3D CMM, with measurement protocols, material certificates and PPAP-level documentation per batch on request."
         },
         {
-          "q": "Can you inspect every part in a batch?",
-          "a": "Yes. On request we carry out 100% inspection of specific, critical tolerances — every part in the batch is measured, not just a sample. Which dimensions are checked on every part is agreed at the quotation stage."
+          "q": "Is 100% inspection possible?",
+          "a": "Yes, if agreed with the customer. Normally parts are inspected according to the control plan — first part, in-process and final inspection. Where the customer requires it, we agree 100% inspection of selected critical dimensions and measure them on every part in the batch. This is settled at the quotation stage."
         },
         {
           "q": "How do you ensure traceability across a series?",
@@ -590,7 +590,7 @@
         "Verification of geometric and tolerance requirements (GD&T)",
         "Traceability of measurements to a specific batch and operation",
         "Statistical process control for serial production",
-        "100% inspection of critical tolerances on request — every part checked, not just a sample"
+        "If agreed with the customer, 100% inspection of selected critical dimensions"
       ]
     },
     "process": {

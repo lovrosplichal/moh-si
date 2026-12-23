@@ -544,8 +544,8 @@
           "a": "Controllo dimensionale su CMM 3D, con protocolli di misura, certificati di materiale e documentazione a livello PPAP per lotto su richiesta."
         },
         {
-          "q": "Potete controllare ogni pezzo della serie?",
-          "a": "Sì. Su richiesta eseguiamo il controllo al 100% di tolleranze specifiche e critiche — misuriamo ogni pezzo della serie, non solo un campione. Quali quote controllare su ogni pezzo lo concordiamo già in fase di offerta."
+          "q": "È possibile un controllo al 100%?",
+          "a": "Sì, se concordato con il cliente. Normalmente controlliamo i pezzi secondo il piano di controllo — primo pezzo, controllo in processo e finale. Quando il cliente lo richiede, concordiamo il controllo al 100% di quote critiche selezionate e le misuriamo su ogni pezzo della serie. Lo definiamo già in fase di offerta."
         },
         {
           "q": "Come garantite la tracciabilità lungo una serie?",
@@ -590,7 +590,7 @@
         "Verifica dei requisiti geometrici e di tolleranza (GD&T)",
         "Tracciabilità delle misure su lotto e operazione specifici",
         "Controllo statistico di processo per la produzione in serie",
-        "Su richiesta controllo al 100% delle tolleranze critiche — ogni pezzo, non solo a campione"
+        "Se concordato con il cliente, anche controllo al 100% di quote critiche selezionate"
       ]
     },
     "process": {

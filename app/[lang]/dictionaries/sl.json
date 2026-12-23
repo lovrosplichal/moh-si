@@ -544,8 +544,8 @@
           "a": "Dimenzijska kontrola na 3D koordinatnem merilnem stroju DEA, z meritvenimi protokoli, materialnimi certifikati in dokumentacijo na nivoju PPAP po seriji na zahtevo."
         },
         {
-          "q": "Ali lahko preverite vsak kos v seriji?",
-          "a": "Da. Po dogovoru izvajamo 100-odstotno kontrolo določenih, kritičnih toleranc — izmerimo vsak kos v seriji, ne le vzorca. Katere mere preverjamo na vsakem kosu, se dogovorimo že pri ponudbi."
+          "q": "Ali je možna 100-odstotna kontrola?",
+          "a": "Da, če se tako dogovorimo s kupcem. Običajno kose kontroliramo po kontrolnem planu — prvi kos, medprocesna in končna kontrola. Kadar kupec to želi, za izbrane kritične mere dogovorimo 100-odstotno kontrolo in te mere izmerimo na vsakem kosu v seriji. To uskladimo že pri ponudbi."
         },
         {
           "q": "Kako zagotavljate sledljivost skozi serijo?",
@@ -590,7 +590,7 @@
         "Verifikacija geometrijskih in tolerančnih zahtev (GD&T)",
         "Sledljivost meritev na konkretno serijo in operacijo",
         "Statistična kontrola procesa za serijsko proizvodnjo",
-        "Po dogovoru 100-odstotna kontrola kritičnih toleranc — preverimo vsak kos, ne le vzorca"
+        "Če se tako dogovorimo s kupcem, tudi 100-odstotna kontrola izbranih kritičnih mer"
       ]
     },
     "process": {

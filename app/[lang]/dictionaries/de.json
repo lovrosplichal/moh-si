@@ -544,8 +544,8 @@
           "a": "Dimensionsprüfung auf einer DEA-3D-KMG, mit Messprotokollen, Materialzertifikaten und Dokumentation auf PPAP-Niveau pro Charge auf Anfrage."
         },
         {
-          "q": "Können Sie jedes Teil einer Serie prüfen?",
-          "a": "Ja. Auf Wunsch führen wir eine 100-%-Prüfung bestimmter, kritischer Toleranzen durch — jedes Teil der Serie wird gemessen, nicht nur Stichproben. Welche Maße an jedem Teil geprüft werden, vereinbaren wir bereits beim Angebot."
+          "q": "Ist eine 100-%-Prüfung möglich?",
+          "a": "Ja, nach Vereinbarung mit dem Kunden. Normalerweise prüfen wir nach Prüfplan — Erstteil, prozessbegleitende und Endprüfung. Wenn der Kunde es wünscht, vereinbaren wir für ausgewählte kritische Maße eine 100-%-Prüfung und messen diese an jedem Teil der Serie. Das klären wir bereits beim Angebot."
         },
         {
           "q": "Wie gewährleisten Sie die Rückverfolgbarkeit über eine Serie?",
@@ -590,7 +590,7 @@
         "Verifizierung geometrischer und tolerierter Anforderungen (GD&T)",
         "Rückverfolgbarkeit der Messungen auf eine bestimmte Charge und Operation",
         "Statistische Prozesskontrolle für die Serienfertigung",
-        "Auf Wunsch 100-%-Prüfung kritischer Toleranzen — jedes Teil, nicht nur Stichproben"
+        "Nach Vereinbarung mit dem Kunden auch 100-%-Prüfung ausgewählter kritischer Maße"
       ]
     },
     "process": {
