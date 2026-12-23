@@ -62,7 +62,7 @@ const T = {
     leadTitle: "Stroji, na katerih nastajajo vaši kosi",
     lead: [
       "Struženje je naše glavno delo, zato je večina strojev stružnic. Dvovretenske stružnice kos obdelajo z obeh strani v eni vpetosti, Y-os in gnana orodja pa dodajo izvrtine, utore in ploskve brez prestavljanja na drug stroj.",
-      "Stružnice so opremljene z avtomatskimi podajalci palic, zato serije tečejo tudi brez stalnega nadzora.",
+      "Stružnice so opremljene z avtomatskimi podajalci palic, zato lahko en operater hkrati skrbi za več strojev. Brez nadzora stroj ne dela nikoli.",
     ],
     facts: [
       ["Ø82 mm", "s palice, avtomatsko"],
@@ -71,7 +71,7 @@ const T = {
     ],
     listTitle: "Seznam strojev",
     feedTitle: "Podajalci palic",
-    feed: "Palice do Ø82 mm se v stroj podajajo samodejno. Tako lahko stroj dela tudi ponoči in čez vikend, kos za kosom z istim programom.",
+    feed: "Palice do Ø82 mm se v stroj podajajo samodejno, kos za kosom z istim programom. Operater zato ne stoji ob enem stroju, ampak hkrati nadzoruje več strojev.",
     measureTitle: "Merilna oprema",
     measure: "Kose merimo v lastni merilnici. Prve kose in vzorce iz serije preverimo po kontrolnem planu, rezultate zapišemo v merilni protokol.",
     measureItems: { cmm: "3D koordinatni merilni stroj", rough: "merilec hrapavosti", proj: "profilni projektor" },
@@ -86,7 +86,7 @@ const T = {
     leadTitle: "The machines your parts are made on",
     lead: [
       "Turning is our main work, so most of our machines are lathes. Twin-spindle lathes machine a part from both sides in one setup, while the Y-axis and live tools add holes, slots and flats without moving the part to another machine.",
-      "The lathes have automatic bar feeders, so series keep running without an operator standing by.",
+      "The lathes have automatic bar feeders, so one operator can look after several machines at once. A machine never runs unsupervised.",
     ],
     facts: [
       ["Ø82 mm", "bar-fed, automatic"],
@@ -95,7 +95,7 @@ const T = {
     ],
     listTitle: "Machine list",
     feedTitle: "Bar feeders",
-    feed: "Bars up to Ø82 mm are fed into the machine automatically, so it can keep working overnight and at weekends, part after part with the same program.",
+    feed: "Bars up to Ø82 mm are fed into the machine automatically, part after part with the same program. Instead of standing at one machine, the operator supervises several at once.",
     measureTitle: "Measuring equipment",
     measure: "Parts are measured in our own inspection room. First-off parts and samples from the series are checked against the control plan and recorded in a measurement report.",
     measureItems: { cmm: "3D coordinate measuring machine", rough: "surface roughness tester", proj: "profile projector" },
@@ -110,7 +110,7 @@ const T = {
     leadTitle: "Die Maschinen, auf denen Ihre Teile entstehen",
     lead: [
       "Drehen ist unsere Hauptarbeit, deshalb sind die meisten Maschinen Drehmaschinen. Doppelspindler bearbeiten ein Teil in einer Aufspannung von beiden Seiten, Y-Achse und angetriebene Werkzeuge ergänzen Bohrungen, Nuten und Flächen ohne Umspannen.",
-      "Die Drehmaschinen haben automatische Stangenlader, so laufen Serien auch ohne ständige Aufsicht.",
+      "Die Drehmaschinen haben automatische Stangenlader, so betreut ein Bediener mehrere Maschinen gleichzeitig. Unbeaufsichtigt läuft keine Maschine.",
     ],
     facts: [
       ["Ø82 mm", "von der Stange, automatisch"],
@@ -119,7 +119,7 @@ const T = {
     ],
     listTitle: "Maschinenliste",
     feedTitle: "Stangenlader",
-    feed: "Stangen bis Ø82 mm werden automatisch zugeführt. So kann die Maschine auch nachts und am Wochenende arbeiten, Teil für Teil mit demselben Programm.",
+    feed: "Stangen bis Ø82 mm werden automatisch zugeführt, Teil für Teil mit demselben Programm. Der Bediener steht nicht an einer Maschine, sondern überwacht mehrere gleichzeitig.",
     measureTitle: "Messtechnik",
     measure: "Die Teile werden in unserem eigenen Messraum geprüft. Erstteile und Muster aus der Serie prüfen wir nach Prüfplan und halten das Ergebnis im Messprotokoll fest.",
     measureItems: { cmm: "3D-Koordinatenmessgerät", rough: "Rauheitsmessgerät", proj: "Profilprojektor" },
@@ -134,7 +134,7 @@ const T = {
     leadTitle: "Le macchine su cui nascono i vostri pezzi",
     lead: [
       "La tornitura è il nostro lavoro principale, per questo la maggior parte delle macchine sono torni. I bimandrino lavorano il pezzo da entrambi i lati in un solo piazzamento; asse Y e utensili motorizzati aggiungono fori, cave e piani senza spostarlo su un'altra macchina.",
-      "I torni hanno caricatori di barre automatici, così le serie proseguono anche senza presidio continuo.",
+      "I torni hanno caricatori di barre automatici, così un operatore può seguire più macchine contemporaneamente. Nessuna macchina lavora mai senza supervisione.",
     ],
     facts: [
       ["Ø82 mm", "da barra, automatico"],
@@ -143,7 +143,7 @@ const T = {
     ],
     listTitle: "Elenco macchine",
     feedTitle: "Caricatori di barre",
-    feed: "Le barre fino a Ø82 mm vengono caricate automaticamente, così la macchina può lavorare anche di notte e nel fine settimana, pezzo dopo pezzo con lo stesso programma.",
+    feed: "Le barre fino a Ø82 mm vengono caricate automaticamente, pezzo dopo pezzo con lo stesso programma. L'operatore non resta fermo a una macchina, ma ne supervisiona diverse contemporaneamente.",
     measureTitle: "Strumenti di misura",
     measure: "I pezzi vengono misurati nella nostra sala metrologica. Primi pezzi e campioni della serie sono controllati secondo il piano di controllo e registrati nel rapporto di misura.",
     measureItems: { cmm: "macchina di misura a coordinate 3D", rough: "rugosimetro", proj: "proiettore di profili" },
