@@ -62,7 +62,7 @@
       {
         "eyebrow": "Unser Fokus",
         "value": "Serien ab 500",
-        "body": "Spezialisiert auf Serienfertigung, nicht auf Einzelstücke."
+        "body": "Fertigung ausgelegt auf wiederkehrende Serien."
       },
       {
         "eyebrow": "Erfahrung",
@@ -295,7 +295,7 @@
     "hero": {
       "eyebrow": "Leistungen",
       "title": "CNC-Drehen und Serienfertigung",
-      "intro": "Wir sind spezialisiert auf Präzisions-CNC-Drehen komplexer Bauteile und Serienfertigung ab 500 Stück. Prototypen und Muster fertigen wir vor der Serie, Einzelstücke ohne Serie jedoch nicht."
+      "intro": "Wir sind spezialisiert auf Präzisions-CNC-Drehen komplexer Bauteile und Serienfertigung ab 500 Stück. Vor der Serie fertigen wir auch Prototypen und Muster zur Prüfung und Freigabe."
     },
     "capabilities": [
       {
@@ -431,7 +431,7 @@
       "items": [
         {
           "q": "Wie groß ist die Mindestseriengröße?",
-          "a": "Wir sind auf Serien ab 500 Stück spezialisiert. Vor der Serie fertigen wir auch Prototypen und Muster zur Freigabe. Einzelstücke ohne Serie fertigen wir nicht, damit wir einen stabilen Chargen-Durchsatz und wettbewerbsfähige Preise halten können."
+          "a": "Wir sind auf Serien ab 500 Stück spezialisiert. Vor der Serie fertigen wir auch Prototypen und Muster zur Freigabe. Bei Einzelstücken ohne Folgeserie sind wir preislich nicht wettbewerbsfähig, da unsere Fertigung auf Serien ausgelegt ist."
         },
         {
           "q": "Haben Sie Erfahrung mit PPAP-Dokumentation?",

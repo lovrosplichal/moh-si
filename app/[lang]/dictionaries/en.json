@@ -62,7 +62,7 @@
       {
         "eyebrow": "Our focus",
         "value": "Batches of 500+",
-        "body": "Specialised in serial production, not single pieces."
+        "body": "Production set up for repeat series."
       },
       {
         "eyebrow": "Experience",
@@ -295,7 +295,7 @@
     "hero": {
       "eyebrow": "Services",
       "title": "CNC turning and serial production",
-      "intro": "We specialise in precision CNC turning of complex parts and serial production from 500 pieces and up. We make prototypes and samples before the series, but not one-off parts without a series."
+      "intro": "We specialise in precision CNC turning of complex parts and serial production from 500 pieces and up. Before the series we also make prototypes and samples for you to check and approve."
     },
     "capabilities": [
       {
@@ -431,7 +431,7 @@
       "items": [
         {
           "q": "What's the minimum batch size you accept?",
-          "a": "We're specialised in batches of 500 pieces and up. Before the series we also make prototypes and samples for approval. We don't make one-off parts without a series, so we can keep batch throughput stable and prices competitive."
+          "a": "We're specialised in batches of 500 pieces and up. Before the series we also make prototypes and samples for approval. For one-off parts with no series to follow we are not price-competitive, because our production is set up for series."
         },
         {
           "q": "Do you handle PPAP documentation?",

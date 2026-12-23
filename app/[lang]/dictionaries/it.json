@@ -62,7 +62,7 @@
       {
         "eyebrow": "Il nostro focus",
         "value": "Serie da 500+",
-        "body": "Specializzati nella produzione in serie, non nei pezzi singoli."
+        "body": "Produzione organizzata per serie ripetitive."
       },
       {
         "eyebrow": "Esperienza",
@@ -295,7 +295,7 @@
     "hero": {
       "eyebrow": "Servizi",
       "title": "Tornitura CNC e produzione in serie",
-      "intro": "Siamo specializzati nella tornitura CNC di precisione di pezzi complessi e nella produzione in serie da 500 pezzi in su. Prototipi e campioni li realizziamo prima della serie, pezzi singoli senza serie no."
+      "intro": "Siamo specializzati nella tornitura CNC di precisione di pezzi complessi e nella produzione in serie da 500 pezzi in su. Prima della serie realizziamo anche prototipi e campioni da verificare e approvare."
     },
     "capabilities": [
       {
@@ -431,7 +431,7 @@
       "items": [
         {
           "q": "Qual è la dimensione minima della serie?",
-          "a": "Siamo specializzati in serie da 500 pezzi in su. Prima della serie realizziamo anche prototipi e campioni da approvare. Pezzi singoli senza serie non li facciamo, per mantenere flusso stabile e prezzi competitivi."
+          "a": "Siamo specializzati in serie da 500 pezzi in su. Prima della serie realizziamo anche prototipi e campioni da approvare. Sui pezzi singoli senza una serie successiva non siamo competitivi nel prezzo, perché la nostra produzione è organizzata per le serie."
         },
         {
           "q": "Gestite la documentazione PPAP?",

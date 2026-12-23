@@ -62,7 +62,7 @@
       {
         "eyebrow": "Naš fokus",
         "value": "Serije 500+",
-        "body": "Specializirani za serijsko proizvodnjo, ne za posamezne kose."
+        "body": "Proizvodnja, postavljena za serije, ki se ponavljajo."
       },
       {
         "eyebrow": "Prisotnost",
@@ -295,7 +295,7 @@
     "hero": {
       "eyebrow": "Storitve",
       "title": "CNC struženje in serijska proizvodnja",
-      "intro": "Specializirani smo za precizno CNC struženje kompleksnih kosov in serijsko proizvodnjo od 500 kosov naprej. Prototipe in vzorce izdelamo pred serijo, posameznih kosov brez serije pa ne."
+      "intro": "Specializirani smo za precizno CNC struženje kompleksnih kosov in serijsko proizvodnjo od 500 kosov naprej. Pred serijo izdelamo tudi prototipe in vzorce, da kos preverite in potrdite."
     },
     "capabilities": [
       {
@@ -431,7 +431,7 @@
       "items": [
         {
           "q": "Kakšna je najmanjša velikost serije, ki jo izdelujete?",
-          "a": "Specializirani smo za serije od 500 kosov navzgor. Pred serijo izdelamo tudi prototipe in vzorce za potrditev. Posameznih kosov brez serije ne delamo, da ohranimo stabilno serijsko pretočnost in konkurenčne cene."
+          "a": "Specializirani smo za serije od 500 kosov navzgor. Pred serijo izdelamo tudi prototipe in vzorce za potrditev. Pri posameznih kosih brez nadaljnje serije cenovno nismo konkurenčni, ker je naša proizvodnja postavljena za serije."
         },
         {
           "q": "Imate izkušnje s PPAP dokumentacijo?",
